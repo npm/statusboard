@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T12:31:12.513Z",
+  "checkedAt": "2026-12-08T12:32:31.499Z",
   "cli": [
     {
       "major": 12,
       "branch": "latest",
       "version": "12.2.3",
-      "commit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
-      "committedAt": "2026-12-04T19:28:09Z"
+      "commit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
+      "committedAt": "2026-12-07T19:17:04Z"
     },
     {
       "major": 11,
       "branch": "release/v11",
       "version": "11.21.3",
-      "commit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
-      "committedAt": "2026-11-19T21:10:19Z"
+      "commit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
+      "committedAt": "2026-12-07T20:05:19Z"
     },
     {
       "major": 10,
@@ -1059,7 +1059,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "10.0.5",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/arborist/package.json",
       "published": {
         "version": "10.0.5",
@@ -1099,7 +1099,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "9.9.4",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/arborist/package.json",
       "published": {
         "version": "9.9.4",
@@ -1179,7 +1179,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "11.2.1",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/config/package.json",
       "published": {
         "version": "11.2.1",
@@ -1219,7 +1219,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "10.14.1",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/config/package.json",
       "published": {
         "version": "10.14.1",
@@ -1299,7 +1299,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "11.0.0",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmaccess/package.json",
       "published": {
         "version": "11.0.0",
@@ -1339,7 +1339,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "10.0.3",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmaccess/package.json",
       "published": {
         "version": "10.0.3",
@@ -1419,7 +1419,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.5",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmdiff/package.json",
       "published": {
         "version": "9.0.5",
@@ -1459,7 +1459,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "8.1.15",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmdiff/package.json",
       "published": {
         "version": "8.1.15",
@@ -1539,7 +1539,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "11.0.6",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmexec/package.json",
       "published": {
         "version": "11.0.6",
@@ -1579,7 +1579,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "10.3.6",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmexec/package.json",
       "published": {
         "version": "10.3.6",
@@ -1659,7 +1659,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.5",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmfund/package.json",
       "published": {
         "version": "8.0.5",
@@ -1699,7 +1699,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "7.0.29",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmfund/package.json",
       "published": {
         "version": "7.0.29",
@@ -1819,7 +1819,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.0",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmorg/package.json",
       "published": {
         "version": "9.0.0",
@@ -1859,7 +1859,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.1",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmorg/package.json",
       "published": {
         "version": "8.0.1",
@@ -1939,7 +1939,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "10.0.5",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmpack/package.json",
       "published": {
         "version": "10.0.5",
@@ -1979,7 +1979,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "9.1.16",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmpack/package.json",
       "published": {
         "version": "9.1.16",
@@ -2059,7 +2059,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "12.0.1",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmpublish/package.json",
       "published": {
         "version": "12.0.1",
@@ -2099,7 +2099,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "11.2.1",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmpublish/package.json",
       "published": {
         "version": "11.2.1",
@@ -2179,7 +2179,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "10.0.0",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmsearch/package.json",
       "published": {
         "version": "10.0.0",
@@ -2219,7 +2219,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.1",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmsearch/package.json",
       "published": {
         "version": "9.0.1",
@@ -2299,7 +2299,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.0",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmteam/package.json",
       "published": {
         "version": "9.0.0",
@@ -2339,7 +2339,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.2",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmteam/package.json",
       "published": {
         "version": "8.0.2",
@@ -2419,7 +2419,7 @@
       "branch": "latest",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.0",
-      "branchCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "branchCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "manifestPath": "workspaces/libnpmversion/package.json",
       "published": {
         "version": "9.0.0",
@@ -2459,7 +2459,7 @@
       "branch": "release/v11",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.4",
-      "branchCommit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+      "branchCommit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
       "manifestPath": "workspaces/libnpmversion/package.json",
       "published": {
         "version": "8.0.4",
@@ -4076,7 +4076,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.1",
-      "branchCommit": "c96b4dc5fc84bca32452628d1f43bed1dd31e236",
+      "branchCommit": "8177283ac24c370863231f1c58bfb7e91d0667df",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.1",
@@ -6365,7 +6365,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "22.0.2",
-      "branchCommit": "3b5185d0d0e423507a0823647bf87311d529b432",
+      "branchCommit": "d61072dc501e490a9427d4600586a9daaf3b193e",
       "manifestPath": "package.json",
       "published": {
         "version": "22.0.2",
@@ -6882,16 +6882,16 @@
       "packageMajor": 9,
       "branch": "release/v9",
       "requiredBranch": null,
-      "branchCurrentVersion": "9.0.2",
-      "branchCommit": "ec32355eea9d199b0bdc54acd56e59999474d92e",
+      "branchCurrentVersion": "9.0.3",
+      "branchCommit": "56d1c71a483cb0a2f466bc398e9ba3eac28aeda1",
       "manifestPath": "package.json",
       "published": {
-        "version": "9.0.2",
+        "version": "9.0.3",
         "repository": {
           "url": "git+https://github.com/npm/promise-spawn.git",
           "type": "git"
         },
-        "publishedAt": "2026-10-27T21:59:33.390Z"
+        "publishedAt": "2026-12-08T00:50:11.796Z"
       },
       "integrated": {
         "10": [],
@@ -6902,7 +6902,7 @@
             "locations": [
               "node_modules/@npmcli/promise-spawn"
             ],
-            "behindPublished": false
+            "behindPublished": true
           }
         ],
         "12": []
@@ -8547,7 +8547,7 @@
       "repository": "npm/cli",
       "defaultBranch": "latest",
       "defaultVersion": "12.2.3",
-      "defaultCommit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
+      "defaultCommit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
       "packages": [
         "@npmcli/arborist",
         "@npmcli/config",
@@ -10212,7 +10212,7 @@
       "repository": "npm/minipass-fetch",
       "defaultBranch": "main",
       "defaultVersion": "6.0.1",
-      "defaultCommit": "c96b4dc5fc84bca32452628d1f43bed1dd31e236",
+      "defaultCommit": "8177283ac24c370863231f1c58bfb7e91d0667df",
       "packages": [
         "minipass-fetch"
       ],
@@ -11775,7 +11775,7 @@
       "repository": "npm/pacote",
       "defaultBranch": "main",
       "defaultVersion": "22.0.2",
-      "defaultCommit": "3b5185d0d0e423507a0823647bf87311d529b432",
+      "defaultCommit": "d61072dc501e490a9427d4600586a9daaf3b193e",
       "packages": [
         "pacote"
       ],
@@ -12128,7 +12128,7 @@
                 "locations": [
                   "node_modules/@npmcli/promise-spawn"
                 ],
-                "behindPublished": false
+                "behindPublished": true
               }
             ]
           }
@@ -13086,9 +13086,9 @@
     "packageBranchRows": 189,
     "requiredExistingRepositoryBranches": 61,
     "missingPackageMajorLines": 94,
-    "integrationCellsBehindPublished": 21
+    "integrationCellsBehindPublished": 22
   },
-  "analyzedAt": "2026-12-07T12:36:07.140Z",
+  "analyzedAt": "2026-12-08T12:37:30.407Z",
   "scope": {
     "excludeTemplateOssOnlyTransitives": true,
     "excludedTraversalPackage": "@npmcli/template-oss",
@@ -13126,7 +13126,7 @@
   },
   "checks": {
     "status": "complete",
-    "checkedAt": "2026-12-07T12:36:07.140Z",
+    "checkedAt": "2026-12-08T12:37:30.407Z",
     "branches": {
       "npm/abbrev-js:main": {
         "repository": "npm/abbrev-js",
@@ -13218,7 +13218,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/agent:main": {
         "repository": "npm/agent",
@@ -13310,7 +13310,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/agent:release/v4": {
         "repository": "npm/agent",
@@ -13402,7 +13402,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/bin-links:main": {
         "repository": "npm/bin-links",
@@ -13494,7 +13494,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/bin-links:release/v6": {
         "repository": "npm/bin-links",
@@ -13586,7 +13586,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/bin-links:release/v5": {
         "repository": "npm/bin-links",
@@ -13678,7 +13678,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/cacache:main": {
         "repository": "npm/cacache",
@@ -13770,108 +13770,23 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/cli:latest": {
         "repository": "npm/cli",
         "branch": "latest",
-        "commit": "8322186965ad59ccc5758f6a6f8c8d284050aa61",
-        "rollup": {
-          "state": "FAILURE",
-          "contexts": {
-            "totalCount": 80,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 1
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 3
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 76
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "commit": "3146deba7bed5899b5d1a373d50a7bccbec3e4b9",
+        "rollup": null,
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/cli:release/v11": {
         "repository": "npm/cli",
         "branch": "release/v11",
-        "commit": "ae0528e68635c6bb921f851e9e6700e583f217a6",
+        "commit": "565732d63aaa1e10e25d1f58191afe3ce3aa2dd1",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 318,
+            "totalCount": 58,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -13919,7 +13834,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 315
+                "count": 55
               },
               {
                 "state": "TIMED_OUT",
@@ -13954,7 +13869,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/cli:release/v10": {
         "repository": "npm/cli",
@@ -14046,7 +13961,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/cmd-shim:main": {
         "repository": "npm/cmd-shim",
@@ -14138,7 +14053,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/eslint-config:main": {
         "repository": "npm/eslint-config",
@@ -14230,7 +14145,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/fs:main": {
         "repository": "npm/fs",
@@ -14322,7 +14237,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/git:main": {
         "repository": "npm/git",
@@ -14414,7 +14329,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/hosted-git-info:main": {
         "repository": "npm/hosted-git-info",
@@ -14506,7 +14421,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/ignore-walk:main": {
         "repository": "npm/ignore-walk",
@@ -14515,7 +14430,7 @@
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 13,
+            "totalCount": 15,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -14563,7 +14478,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 10
+                "count": 12
               },
               {
                 "state": "TIMED_OUT",
@@ -14598,7 +14513,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/ini:main": {
         "repository": "npm/ini",
@@ -14690,7 +14605,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/init-package-json:main": {
         "repository": "npm/init-package-json",
@@ -14782,7 +14697,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/installed-package-contents:main": {
         "repository": "npm/installed-package-contents",
@@ -14874,7 +14789,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/json-parse-even-better-errors:main": {
         "repository": "npm/json-parse-even-better-errors",
@@ -14966,7 +14881,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/make-fetch-happen:main": {
         "repository": "npm/make-fetch-happen",
@@ -15058,7 +14973,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/make-fetch-happen:release/v15": {
         "repository": "npm/make-fetch-happen",
@@ -15150,7 +15065,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/map-workspaces:main": {
         "repository": "npm/map-workspaces",
@@ -15242,7 +15157,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/metavuln-calculator:main": {
         "repository": "npm/metavuln-calculator",
@@ -15334,7 +15249,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/minify-registry-metadata:main": {
         "repository": "npm/minify-registry-metadata",
@@ -15426,14 +15341,14 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/minipass-fetch:main": {
         "repository": "npm/minipass-fetch",
         "branch": "main",
-        "commit": "c96b4dc5fc84bca32452628d1f43bed1dd31e236",
+        "commit": "8177283ac24c370863231f1c58bfb7e91d0667df",
         "rollup": {
-          "state": "SUCCESS",
+          "state": "FAILURE",
           "contexts": {
             "totalCount": 27,
             "checkRunCountsByState": [
@@ -15451,7 +15366,7 @@
               },
               {
                 "state": "FAILURE",
-                "count": 0
+                "count": 2
               },
               {
                 "state": "IN_PROGRESS",
@@ -15471,7 +15386,7 @@
               },
               {
                 "state": "SKIPPED",
-                "count": 3
+                "count": 6
               },
               {
                 "state": "STALE",
@@ -15483,7 +15398,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 24
+                "count": 19
               },
               {
                 "state": "TIMED_OUT",
@@ -15518,7 +15433,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/mute-stream:main": {
         "repository": "npm/mute-stream",
@@ -15610,7 +15525,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/name-from-folder:main": {
         "repository": "npm/name-from-folder",
@@ -15702,7 +15617,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/node-gyp:main": {
         "repository": "npm/node-gyp",
@@ -15794,7 +15709,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/node-semver:main": {
         "repository": "npm/node-semver",
@@ -15886,7 +15801,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/node-semver:release/v6": {
         "repository": "npm/node-semver",
@@ -15978,7 +15893,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/node-which:main": {
         "repository": "npm/node-which",
@@ -16070,7 +15985,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/nopt:main": {
         "repository": "npm/nopt",
@@ -16162,7 +16077,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/normalize-package-data:main": {
         "repository": "npm/normalize-package-data",
@@ -16254,7 +16169,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-audit-report:main": {
         "repository": "npm/npm-audit-report",
@@ -16346,7 +16261,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-bundled:main": {
         "repository": "npm/npm-bundled",
@@ -16438,7 +16353,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-install-checks:main": {
         "repository": "npm/npm-install-checks",
@@ -16530,7 +16445,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-normalize-package-bin:main": {
         "repository": "npm/npm-normalize-package-bin",
@@ -16622,7 +16537,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-package-arg:main": {
         "repository": "npm/npm-package-arg",
@@ -16714,7 +16629,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-packlist:main": {
         "repository": "npm/npm-packlist",
@@ -16806,7 +16721,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-pick-manifest:main": {
         "repository": "npm/npm-pick-manifest",
@@ -16898,7 +16813,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-profile:main": {
         "repository": "npm/npm-profile",
@@ -16990,7 +16905,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-profile:release/v12": {
         "repository": "npm/npm-profile",
@@ -17082,7 +16997,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-registry-fetch:main": {
         "repository": "npm/npm-registry-fetch",
@@ -17174,7 +17089,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/npm-user-validate:main": {
         "repository": "npm/npm-user-validate",
@@ -17266,7 +17181,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/package-json:main": {
         "repository": "npm/package-json",
@@ -17358,16 +17273,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/pacote:main": {
         "repository": "npm/pacote",
         "branch": "main",
-        "commit": "3b5185d0d0e423507a0823647bf87311d529b432",
+        "commit": "d61072dc501e490a9427d4600586a9daaf3b193e",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 21,
+            "totalCount": 33,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -17415,7 +17330,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 18
+                "count": 30
               },
               {
                 "state": "TIMED_OUT",
@@ -17450,7 +17365,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/pacote:release/v21": {
         "repository": "npm/pacote",
@@ -17542,7 +17457,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/pacote:release/v20": {
         "repository": "npm/pacote",
@@ -17634,7 +17549,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/pacote:release/v19": {
         "repository": "npm/pacote",
@@ -17726,7 +17641,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/parse-conflict-json:main": {
         "repository": "npm/parse-conflict-json",
@@ -17818,7 +17733,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/proc-log:main": {
         "repository": "npm/proc-log",
@@ -17910,7 +17825,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/proggy:main": {
         "repository": "npm/proggy",
@@ -18002,7 +17917,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/promise-spawn:main": {
         "repository": "npm/promise-spawn",
@@ -18094,12 +18009,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/promise-spawn:release/v9": {
         "repository": "npm/promise-spawn",
         "branch": "release/v9",
-        "commit": "ec32355eea9d199b0bdc54acd56e59999474d92e",
+        "commit": "56d1c71a483cb0a2f466bc398e9ba3eac28aeda1",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -18139,7 +18054,7 @@
               },
               {
                 "state": "SKIPPED",
-                "count": 6
+                "count": 3
               },
               {
                 "state": "STALE",
@@ -18151,7 +18066,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 22
+                "count": 25
               },
               {
                 "state": "TIMED_OUT",
@@ -18186,7 +18101,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/promise-spawn:release/v8": {
         "repository": "npm/promise-spawn",
@@ -18278,7 +18193,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/promzard:main": {
         "repository": "npm/promzard",
@@ -18370,7 +18285,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/query:main": {
         "repository": "npm/query",
@@ -18462,7 +18377,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/read:main": {
         "repository": "npm/read",
@@ -18554,7 +18469,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/read-cmd-shim:main": {
         "repository": "npm/read-cmd-shim",
@@ -18646,7 +18561,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/read-package-json-fast:main": {
         "repository": "npm/read-package-json-fast",
@@ -18738,7 +18653,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/redact:main": {
         "repository": "npm/redact",
@@ -18830,7 +18745,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/run-script:main": {
         "repository": "npm/run-script",
@@ -18922,7 +18837,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/ssri:main": {
         "repository": "npm/ssri",
@@ -19014,7 +18929,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/template-oss:main": {
         "repository": "npm/template-oss",
@@ -19106,7 +19021,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/unique-filename:main": {
         "repository": "npm/unique-filename",
@@ -19198,7 +19113,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/unique-slug:main": {
         "repository": "npm/unique-slug",
@@ -19290,7 +19205,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/validate-npm-package-name:main": {
         "repository": "npm/validate-npm-package-name",
@@ -19382,7 +19297,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       },
       "npm/write-file-atomic:main": {
         "repository": "npm/write-file-atomic",
@@ -19474,7 +19389,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-07T12:36:07.140Z"
+        "checkedAt": "2026-12-08T12:37:30.407Z"
       }
     }
   }
