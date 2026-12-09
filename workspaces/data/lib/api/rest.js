@@ -128,10 +128,22 @@ export default ({ auth }) => {
     })
   }
 
+  // workspace rows and Dependabot health read the same repo workflows
+  const workflowsByRepo = new Map()
+  const getWorkflows = (owner, repo) => {
+    const key = `${owner}/${repo}`
+    if (!workflowsByRepo.has(key)) {
+      const request = REST.paginate(REST.actions.listRepoWorkflows, {
+        owner, repo, per_page: 100,
+      })
+      request.catch(() => workflowsByRepo.delete(key))
+      workflowsByRepo.set(key, request)
+    }
+    return workflowsByRepo.get(key)
+  }
+
   const getDependabotWorkflow = async (owner, repo) => {
-    const workflows = await REST.paginate(REST.actions.listRepoWorkflows, {
-      owner, repo, per_page: 100,
-    })
+    const workflows = await getWorkflows(owner, repo)
     return workflows.find(workflow => workflow.path === 'dynamic/dependabot/dependabot-updates')
   }
 
@@ -152,6 +164,7 @@ export default ({ auth }) => {
     getCommit,
     getStatus,
     getAllIssuesAndPullRequests,
+    getWorkflows,
     getDependabotWorkflow,
     getDependabotRuns,
     getDependabotPulls,
