@@ -32,8 +32,8 @@
   "homepage": "https://github.com/npm/statusboard#readme",
   "devDependencies": {
     "@npmcli/eslint-config": "^7.0.0",
-    "@npmcli/template-oss": "5.1.1",
-    "eslint-import-resolver-typescript": "^4.4.5"
+    "@npmcli/template-oss": "5.2.1",
+    "eslint-import-resolver-typescript": "^4.4.6"
   },
   "files": [
     "bin/",
@@ -61,8 +61,8 @@
     "dotenv": "^17.4.2",
     "esbuild": "^0.28.2",
     "http-server": "^14.1.1",
-    "jquery": "^4.0.0",
+    "jquery": "^4.1.0",
     "normalize.css": "^8.0.1",
-    "semver": "^7.8.5"
+    "semver": "^7.8.6"
   }
 }
