@@ -9302,9 +9302,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
-      "url": "https://github.com/npm/abbrev-js/actions/runs/48156554955",
+      "url": "https://github.com/npm/abbrev-js/actions/runs/48400478194",
       "checks": [
         {
           "branch": "main",
@@ -9312,9 +9312,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-08T20:41:03Z",
+            "date": "2026-12-09T20:41:04Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/abbrev-js/actions/runs/48156554955"
+            "url": "https://github.com/npm/abbrev-js/actions/runs/48400478194"
           }
         }
       ],
@@ -9322,7 +9322,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 1,
+          "age": 2,
           "url": "https://github.com/npm/abbrev-js/pull/128"
         }
       }
@@ -12010,7 +12010,7 @@
       ]
     },
     "prs": {
-      "count": 5,
+      "count": 4,
       "url": "https://github.com/npm/agent/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -13331,7 +13331,7 @@
         5,
         5,
         5,
-        5
+        4
       ]
     },
     "issues": {
@@ -18631,7 +18631,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/agent/actions/runs/36773275640",
       "checks": [
@@ -18660,9 +18660,9 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 1,
         "oldest": {
-          "age": 175,
+          "age": 176,
           "url": "https://github.com/npm/agent/pull/168"
         }
       }
@@ -18702,7 +18702,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -28006,7 +28006,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/bin-links/actions/runs/48202587043",
       "checks": [
@@ -30725,7 +30725,7 @@
       ]
     },
     "prs": {
-      "count": 6,
+      "count": 5,
       "url": "https://github.com/npm/cacache/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -32046,7 +32046,7 @@
         6,
         6,
         6,
-        6
+        5
       ]
     },
     "issues": {
@@ -37346,7 +37346,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/cacache/actions/runs/36653938405",
       "checks": [
@@ -37364,7 +37364,7 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 3,
+        "count": 2,
         "oldest": {
           "age": 183,
           "url": "https://github.com/npm/cacache/pull/341"
@@ -46675,19 +46675,19 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
-      "status": "stale",
-      "url": "https://github.com/npm/cmd-shim/actions/runs/36773257257",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
+      "status": "current",
+      "url": "https://github.com/npm/cmd-shim/actions/runs/48398541461",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-30T20:31:43Z",
+            "date": "2026-12-09T20:30:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/cmd-shim/actions/runs/36773257257"
+            "url": "https://github.com/npm/cmd-shim/actions/runs/48398541461"
           }
         }
       ],
@@ -46695,8 +46695,8 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 159,
-          "url": "https://github.com/npm/cmd-shim/pull/187"
+          "age": 0,
+          "url": "https://github.com/npm/cmd-shim/pull/197"
         }
       }
     }
@@ -46735,7 +46735,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -46756,8 +46756,8 @@
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/documentation/actions",
-      "conclusion": "success"
+      "url": "https://github.com/npm/documentation/actions/runs/48400385053/job/148648156352",
+      "conclusion": "failure"
     },
     "stars": {
       "count": 748,
@@ -56039,7 +56039,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/documentation/actions/runs/34087233023",
       "checks": [
@@ -56059,8 +56059,8 @@
       "backlog": {
         "count": 6,
         "oldest": {
-          "age": 270,
-          "url": "https://github.com/npm/documentation/pull/1911"
+          "age": 205,
+          "url": "https://github.com/npm/documentation/pull/1964"
         }
       }
     }
@@ -58743,7 +58743,7 @@
       ]
     },
     "prs": {
-      "count": 1,
+      "count": 0,
       "url": "https://github.com/npm/eslint-config/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -60062,7 +60062,7 @@
         1,
         1,
         1,
-        1
+        0
       ]
     },
     "issues": {
@@ -65354,7 +65354,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/eslint-config/actions/runs/36758060328",
       "checks": [
@@ -65372,11 +65372,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 159,
-          "url": "https://github.com/npm/eslint-config/pull/157"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -68060,7 +68057,7 @@
       ]
     },
     "prs": {
-      "count": 3,
+      "count": 2,
       "url": "https://github.com/npm/fs/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -69380,7 +69377,7 @@
         3,
         3,
         3,
-        3
+        2
       ]
     },
     "issues": {
@@ -74676,7 +74673,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/fs/actions/runs/36769771034",
       "checks": [
@@ -74694,11 +74691,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 159,
-          "url": "https://github.com/npm/fs/pull/150"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -77384,7 +77378,7 @@
       ]
     },
     "prs": {
-      "count": 4,
+      "count": 3,
       "url": "https://github.com/npm/git/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -78705,7 +78699,7 @@
         4,
         4,
         4,
-        4
+        3
       ]
     },
     "issues": {
@@ -84005,7 +83999,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/git/actions/runs/36793250476",
       "checks": [
@@ -84023,11 +84017,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 159,
-          "url": "https://github.com/npm/git/pull/251"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -93337,7 +93328,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/hosted-git-info/actions/runs/48268129445",
       "checks": [
@@ -96043,7 +96034,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/ignore-walk/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -97363,7 +97354,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -102659,7 +102650,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/ignore-walk/actions/runs/36520459925",
       "checks": [
@@ -102677,11 +102668,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/ignore-walk/pull/160"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -105367,7 +105355,7 @@
       ]
     },
     "prs": {
-      "count": 16,
+      "count": 15,
       "url": "https://github.com/npm/ini/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -106688,7 +106676,7 @@
         16,
         16,
         16,
-        16
+        15
       ]
     },
     "issues": {
@@ -111988,7 +111976,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/ini/actions/runs/36676164168",
       "checks": [
@@ -112006,11 +111994,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/ini/pull/309"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -114696,7 +114681,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/init-package-json/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -116017,7 +116002,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -121317,7 +121302,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/init-package-json/actions/runs/36658699353",
       "checks": [
@@ -121335,10 +121320,10 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 1,
         "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/init-package-json/pull/361"
+          "age": 72,
+          "url": "https://github.com/npm/init-package-json/pull/364"
         }
       }
     }
@@ -124025,7 +124010,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/installed-package-contents/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -125346,7 +125331,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -130646,7 +130631,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/installed-package-contents/actions/runs/36693450417",
       "checks": [
@@ -130664,11 +130649,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/installed-package-contents/pull/117"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -139968,9 +139950,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
-      "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48152745588",
+      "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48396651879",
       "checks": [
         {
           "branch": "main",
@@ -139978,9 +139960,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-08T20:21:08Z",
+            "date": "2026-12-09T20:21:08Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48152745588"
+            "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48396651879"
           }
         }
       ],
@@ -139988,7 +139970,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 1,
+          "age": 2,
           "url": "https://github.com/npm/json-parse-even-better-errors/pull/95"
         }
       }
@@ -140028,7 +140010,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140070,7 +140052,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140112,7 +140094,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140154,7 +140136,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140196,7 +140178,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140238,7 +140220,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140280,7 +140262,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140322,7 +140304,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140364,7 +140346,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -140406,7 +140388,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -149717,7 +149699,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/make-fetch-happen/actions/runs/48241779193",
       "checks": [
@@ -152434,7 +152416,7 @@
       ]
     },
     "prs": {
-      "count": 4,
+      "count": 3,
       "url": "https://github.com/npm/map-workspaces/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -153754,7 +153736,7 @@
         4,
         4,
         4,
-        4
+        3
       ]
     },
     "issues": {
@@ -159050,7 +159032,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/map-workspaces/actions/runs/36665549780",
       "checks": [
@@ -159068,11 +159050,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/map-workspaces/pull/210"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -161756,7 +161735,7 @@
       ]
     },
     "prs": {
-      "count": 7,
+      "count": 5,
       "url": "https://github.com/npm/metavuln-calculator/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -163076,7 +163055,7 @@
         6,
         6,
         6,
-        7
+        5
       ]
     },
     "issues": {
@@ -168372,7 +168351,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/metavuln-calculator/actions/runs/36651568996",
       "checks": [
@@ -168390,10 +168369,10 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 3,
+        "count": 1,
         "oldest": {
           "age": 212,
-          "url": "https://github.com/npm/metavuln-calculator/pull/187"
+          "url": "https://github.com/npm/metavuln-calculator/pull/188"
         }
       }
     }
@@ -171076,7 +171055,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/minify-registry-metadata/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -172395,7 +172374,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -177687,7 +177666,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/minify-registry-metadata/actions/runs/36733763084",
       "checks": [
@@ -177705,11 +177684,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/minify-registry-metadata/pull/93"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -187016,7 +186992,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/minipass-fetch/actions/runs/48222721671",
       "checks": [
@@ -196338,7 +196314,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/mute-stream/actions/runs/48219055084",
       "checks": [
@@ -205667,7 +205643,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/name-from-folder/actions/runs/48192095165",
       "checks": [
@@ -208375,7 +208351,7 @@
       ]
     },
     "prs": {
-      "count": 1,
+      "count": 0,
       "url": "https://github.com/npm/node-gyp/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -209696,7 +209672,7 @@
         1,
         1,
         1,
-        1
+        0
       ]
     },
     "issues": {
@@ -214996,7 +214972,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/node-gyp/actions/runs/36672300185",
       "checks": [
@@ -215014,11 +214990,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/node-gyp/pull/111"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -224325,7 +224298,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/nopt/actions/runs/48292152992",
       "checks": [
@@ -233654,7 +233627,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/normalize-package-data/actions/runs/48185796931",
       "checks": [
@@ -233697,7 +233670,7 @@
       "conclusion": "success"
     },
     "stars": {
-      "count": 10308,
+      "count": 10306,
       "url": "https://github.com/npm/cli/stargazers"
     },
     "pkgPrivate": false,
@@ -242986,7 +242959,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -245676,7 +245649,7 @@
       ]
     },
     "prs": {
-      "count": 4,
+      "count": 3,
       "url": "https://github.com/npm/npm-audit-report/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -246997,7 +246970,7 @@
         4,
         4,
         4,
-        4
+        3
       ]
     },
     "issues": {
@@ -252297,7 +252270,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/npm-audit-report/actions/runs/36660298944",
       "checks": [
@@ -252315,10 +252288,10 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 1,
         "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/npm-audit-report/pull/161"
+          "age": 135,
+          "url": "https://github.com/npm/npm-audit-report/pull/163"
         }
       }
     }
@@ -255005,7 +254978,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/npm-bundled/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -256326,7 +256299,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -261626,7 +261599,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/npm-bundled/actions/runs/36732301433",
       "checks": [
@@ -261644,11 +261617,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/npm-bundled/pull/129"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -264334,7 +264304,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/npm-install-checks/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -265655,7 +265625,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -270955,7 +270925,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/npm-install-checks/actions/runs/36789785557",
       "checks": [
@@ -270973,11 +270943,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 159,
-          "url": "https://github.com/npm/npm-install-checks/pull/147"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -280291,7 +280258,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "not-applicable"
     }
   },
@@ -289598,7 +289565,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/npm-normalize-package-bin/actions/runs/48343596224",
       "checks": [
@@ -292306,7 +292273,7 @@
       ]
     },
     "prs": {
-      "count": 26,
+      "count": 25,
       "url": "https://github.com/npm/npm-package-arg/pulls?q=is%3Aopen",
       "release": {
         "url": "https://github.com/npm/npm-package-arg/pull/261",
@@ -293630,7 +293597,7 @@
         26,
         26,
         26,
-        26
+        25
       ]
     },
     "issues": {
@@ -298930,7 +298897,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/npm-package-arg/actions/runs/36715314530",
       "checks": [
@@ -298948,11 +298915,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/npm-package-arg/pull/233"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -301638,7 +301602,7 @@
       ]
     },
     "prs": {
-      "count": 8,
+      "count": 9,
       "url": "https://github.com/npm/npm-packlist/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -302959,7 +302923,7 @@
         8,
         8,
         8,
-        8
+        9
       ]
     },
     "issues": {
@@ -308259,28 +308223,28 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
-      "status": "stale",
-      "url": "https://github.com/npm/npm-packlist/actions/runs/36752019073",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
+      "status": "current",
+      "url": "https://github.com/npm/npm-packlist/actions/runs/48422757715",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-30T17:31:43Z",
+            "date": "2026-12-09T22:40:45Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-packlist/actions/runs/36752019073"
+            "url": "https://github.com/npm/npm-packlist/actions/runs/48422757715"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 3,
         "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/npm-packlist/pull/296"
+          "age": 0,
+          "url": "https://github.com/npm/npm-packlist/pull/313"
         }
       }
     }
@@ -317581,9 +317545,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48148859811",
+      "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48392728613",
       "checks": [
         {
           "branch": "main",
@@ -317591,9 +317555,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-08T20:01:12Z",
+            "date": "2026-12-09T20:01:15Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48148859811"
+            "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48392728613"
           }
         }
       ],
@@ -317601,7 +317565,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 1,
+          "age": 2,
           "url": "https://github.com/npm/npm-pick-manifest/pull/181"
         }
       }
@@ -320287,7 +320251,7 @@
       ]
     },
     "prs": {
-      "count": 1,
+      "count": 0,
       "url": "https://github.com/npm/npm-profile/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -321607,7 +321571,7 @@
         1,
         1,
         1,
-        1
+        0
       ]
     },
     "issues": {
@@ -326903,7 +326867,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/npm-profile/actions/runs/36724751141",
       "checks": [
@@ -326932,11 +326896,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/npm-profile/pull/198"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -336243,19 +336204,19 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
-      "status": "stale",
-      "url": "https://github.com/npm/npm-registry-fetch/actions/runs/36007429078",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
+      "status": "current",
+      "url": "https://github.com/npm/npm-registry-fetch/actions/runs/48422704454",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-24T13:41:47Z",
+            "date": "2026-12-09T22:40:26Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-registry-fetch/actions/runs/36007429078"
+            "url": "https://github.com/npm/npm-registry-fetch/actions/runs/48422704454"
           }
         }
       ],
@@ -336263,8 +336224,8 @@
       "backlog": {
         "count": 2,
         "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/npm-registry-fetch/pull/305"
+          "age": 0,
+          "url": "https://github.com/npm/npm-registry-fetch/pull/312"
         }
       }
     }
@@ -345572,7 +345533,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/npm-user-validate/actions/runs/48271527296",
       "checks": [
@@ -348280,7 +348241,7 @@
       ]
     },
     "prs": {
-      "count": 6,
+      "count": 5,
       "url": "https://github.com/npm/package-json/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -349601,7 +349562,7 @@
         5,
         5,
         5,
-        6
+        5
       ]
     },
     "issues": {
@@ -354901,7 +354862,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/package-json/actions/runs/36700915384",
       "checks": [
@@ -354919,10 +354880,10 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 1,
         "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/package-json/pull/187"
+          "age": 146,
+          "url": "https://github.com/npm/package-json/pull/188"
         }
       }
     }
@@ -364233,7 +364194,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/pacote/actions/runs/48213706968",
       "checks": [
@@ -366974,7 +366935,7 @@
       ]
     },
     "prs": {
-      "count": 6,
+      "count": 5,
       "url": "https://github.com/npm/parse-conflict-json/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -368295,7 +368256,7 @@
         6,
         6,
         6,
-        6
+        5
       ]
     },
     "issues": {
@@ -373595,7 +373556,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/parse-conflict-json/actions/runs/36770899153",
       "checks": [
@@ -373613,11 +373574,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 159,
-          "url": "https://github.com/npm/parse-conflict-json/pull/127"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -376301,7 +376259,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/proc-log/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -377621,7 +377579,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -382917,7 +382875,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/proc-log/actions/runs/36658705324",
       "checks": [
@@ -382935,11 +382893,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/proc-log/pull/128"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -385625,7 +385580,7 @@
       ]
     },
     "prs": {
-      "count": 2,
+      "count": 1,
       "url": "https://github.com/npm/proggy/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -386946,7 +386901,7 @@
         2,
         2,
         2,
-        2
+        1
       ]
     },
     "issues": {
@@ -392246,7 +392201,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/proggy/actions/runs/36716429940",
       "checks": [
@@ -392264,10 +392219,10 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 1,
         "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/proggy/pull/114"
+          "age": 70,
+          "url": "https://github.com/npm/proggy/pull/116"
         }
       }
     }
@@ -401575,7 +401530,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/promise-spawn/actions/runs/48180705512",
       "checks": [
@@ -404303,7 +404258,7 @@
       ]
     },
     "prs": {
-      "count": 3,
+      "count": 2,
       "url": "https://github.com/npm/promzard/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -405623,7 +405578,7 @@
         2,
         2,
         2,
-        3
+        2
       ]
     },
     "issues": {
@@ -410919,7 +410874,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/promzard/actions/runs/36737536463",
       "checks": [
@@ -410937,11 +410892,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/promzard/pull/122"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -413609,7 +413561,7 @@
       ]
     },
     "prs": {
-      "count": 1,
+      "count": 0,
       "url": "https://github.com/npm/query/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -414921,7 +414873,7 @@
         1,
         1,
         1,
-        1
+        0
       ]
     },
     "issues": {
@@ -420185,7 +420137,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/query/actions/runs/36718755918",
       "checks": [
@@ -420203,11 +420155,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/query/pull/109"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -422893,7 +422842,7 @@
       ]
     },
     "prs": {
-      "count": 5,
+      "count": 6,
       "url": "https://github.com/npm/read/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -424214,7 +424163,7 @@
         5,
         5,
         5,
-        5
+        6
       ]
     },
     "issues": {
@@ -429514,27 +429463,27 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
-      "status": "stale",
-      "url": "https://github.com/npm/read/actions/runs/37530932251",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
+      "status": "current",
+      "url": "https://github.com/npm/read/actions/runs/48422625735",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-10-06T21:02:08Z",
+            "date": "2026-12-09T22:40:00Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/read/actions/runs/37530932251"
+            "url": "https://github.com/npm/read/actions/runs/48422625735"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 3,
         "oldest": {
-          "age": 735,
+          "age": 736,
           "url": "https://github.com/npm/read/pull/128"
         }
       }
@@ -438843,7 +438792,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/read-cmd-shim/actions/runs/48350016132",
       "checks": [
@@ -441551,7 +441500,7 @@
       ]
     },
     "prs": {
-      "count": 1,
+      "count": 0,
       "url": "https://github.com/npm/read-package-json-fast/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -442872,7 +442821,7 @@
         1,
         1,
         1,
-        1
+        0
       ]
     },
     "issues": {
@@ -448172,7 +448121,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/read-package-json-fast/actions/runs/36678686377",
       "checks": [
@@ -448190,11 +448139,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/read-package-json-fast/pull/108"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -449994,7 +449940,7 @@
       ]
     },
     "prs": {
-      "count": 3,
+      "count": 2,
       "url": "https://github.com/npm/redact/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -450872,7 +450818,7 @@
         3,
         3,
         3,
-        3
+        2
       ]
     },
     "issues": {
@@ -454400,7 +454346,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/redact/actions/runs/36571020885",
       "checks": [
@@ -454418,11 +454364,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/redact/pull/56"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -463729,7 +463672,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/rfcs/actions/runs/48234385329",
       "checks": [
@@ -463749,7 +463692,7 @@
       "backlog": {
         "count": 2,
         "oldest": {
-          "age": 39,
+          "age": 40,
           "url": "https://github.com/npm/rfcs/pull/927"
         }
       }
@@ -466437,7 +466380,7 @@
       ]
     },
     "prs": {
-      "count": 5,
+      "count": 4,
       "url": "https://github.com/npm/run-script/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -467758,7 +467701,7 @@
         5,
         5,
         5,
-        5
+        4
       ]
     },
     "issues": {
@@ -473058,7 +473001,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/run-script/actions/runs/36733602963",
       "checks": [
@@ -473076,11 +473019,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/run-script/pull/280"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -475766,7 +475706,7 @@
       ]
     },
     "prs": {
-      "count": 50,
+      "count": 48,
       "url": "https://github.com/npm/node-semver/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -477087,7 +477027,7 @@
         48,
         48,
         49,
-        50
+        48
       ]
     },
     "issues": {
@@ -482387,19 +482327,19 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
-      "url": "https://github.com/npm/node-semver/actions/runs/34936611911",
+      "url": "https://github.com/npm/node-semver/actions/runs/34936612165",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-15T06:22:03Z",
+            "date": "2026-12-09T22:40:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/node-semver/actions/runs/34936611911"
+            "url": "https://github.com/npm/node-semver/actions/runs/48422792840"
           }
         },
         {
@@ -482417,17 +482357,17 @@
           "branch": "release/v6",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-15T06:22:03Z",
+            "date": "2026-12-09T22:41:05Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/node-semver/actions/runs/34936611968"
+            "url": "https://github.com/npm/node-semver/actions/runs/48422817333"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 4,
+        "count": 3,
         "oldest": {
           "age": 264,
           "url": "https://github.com/npm/node-semver/pull/850"
@@ -491738,7 +491678,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/ssri/actions/runs/48368667056",
       "checks": [
@@ -491758,7 +491698,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 1,
+          "age": 2,
           "url": "https://github.com/npm/ssri/pull/177"
         }
       }
@@ -494444,7 +494384,7 @@
       ]
     },
     "prs": {
-      "count": 8,
+      "count": 11,
       "url": "https://github.com/npm/stafftools/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -495764,7 +495704,7 @@
         8,
         8,
         9,
-        8
+        11
       ]
     },
     "issues": {
@@ -501060,25 +501000,25 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
-      "status": "stale",
-      "url": "https://github.com/npm/stafftools/actions/runs/30112049833",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
+      "status": "current",
+      "url": "https://github.com/npm/stafftools/actions/runs/48422522805",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-07-24T17:11:51Z",
+            "date": "2026-12-09T22:39:24Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/stafftools/actions/runs/30112049833"
+            "url": "https://github.com/npm/stafftools/actions/runs/48422522805"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 5,
+        "count": 8,
         "oldest": {
           "age": 211,
           "url": "https://github.com/npm/stafftools/pull/181"
@@ -501094,12 +501034,12 @@
     "defaultBranch": "main",
     "url": "https://github.com/npm/statusboard",
     "lastPush": {
-      "date": "2026-12-09T17:44:48Z",
-      "url": "https://github.com/npm/statusboard/commit/2a0db1f11da484afe0209db4dbeec423b40312b7"
+      "date": "2026-12-09T18:32:02Z",
+      "url": "https://github.com/npm/statusboard/commit/3fbaef7afc669f717ba295de4322f898c8f9d035"
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/statusboard/actions/runs/48367563791/job/148530573409",
+      "url": "https://github.com/npm/statusboard/actions/runs/48420700448/job/148720867909",
       "conclusion": "failure"
     },
     "stars": {
@@ -503768,7 +503708,7 @@
       ]
     },
     "prs": {
-      "count": 5,
+      "count": 6,
       "url": "https://github.com/npm/statusboard/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -505089,7 +505029,7 @@
         5,
         5,
         5,
-        5
+        6
       ]
     },
     "issues": {
@@ -510389,7 +510329,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/statusboard/actions/runs/47793159449",
       "checks": [
@@ -513095,7 +513035,7 @@
       ]
     },
     "prs": {
-      "count": 4,
+      "count": 10,
       "url": "https://github.com/npm/template-oss/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -514415,7 +514355,7 @@
         4,
         4,
         4,
-        4
+        10
       ]
     },
     "issues": {
@@ -519711,25 +519651,25 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
-      "status": "stale",
-      "url": "https://github.com/npm/template-oss/actions/runs/25116114959",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
+      "status": "current",
+      "url": "https://github.com/npm/template-oss/actions/runs/48422499049",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-04-29T14:52:05Z",
+            "date": "2026-12-09T22:39:16Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/template-oss/actions/runs/25116114959"
+            "url": "https://github.com/npm/template-oss/actions/runs/48422499049"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 2,
+        "count": 8,
         "oldest": {
           "age": 240,
           "url": "https://github.com/npm/template-oss/pull/555"
@@ -521817,7 +521757,7 @@
       ]
     },
     "prs": {
-      "count": 10,
+      "count": 11,
       "url": "https://github.com/npm/types/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -522837,7 +522777,7 @@
         10,
         10,
         10,
-        10
+        11
       ]
     },
     "issues": {
@@ -526933,28 +526873,28 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
-      "status": "stale",
-      "url": "https://github.com/npm/types/actions/runs/27934521296",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
+      "status": "current",
+      "url": "https://github.com/npm/types/actions/runs/48422446179",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-06-22T06:41:42Z",
+            "date": "2026-12-09T22:38:58Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/types/actions/runs/27934521296"
+            "url": "https://github.com/npm/types/actions/runs/48422446179"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 4,
+        "count": 5,
         "oldest": {
-          "age": 236,
-          "url": "https://github.com/npm/types/pull/200"
+          "age": 216,
+          "url": "https://github.com/npm/types/pull/201"
         }
       }
     }
@@ -536262,7 +536202,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/unique-filename/actions/runs/48339428720",
       "checks": [
@@ -545591,7 +545531,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/unique-slug/actions/runs/48368666324",
       "checks": [
@@ -545611,7 +545551,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 1,
+          "age": 2,
           "url": "https://github.com/npm/unique-slug/pull/124"
         }
       }
@@ -554920,7 +554860,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/validate-npm-package-name/actions/runs/48196723833",
       "checks": [
@@ -557628,7 +557568,7 @@
       ]
     },
     "prs": {
-      "count": 3,
+      "count": 2,
       "url": "https://github.com/npm/node-which/pulls?q=is%3Aopen",
       "release": null,
       "history": [
@@ -558949,7 +558889,7 @@
         3,
         3,
         3,
-        3
+        2
       ]
     },
     "issues": {
@@ -564249,7 +564189,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "stale",
       "url": "https://github.com/npm/node-which/actions/runs/36664801292",
       "checks": [
@@ -564267,11 +564207,8 @@
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 1,
-        "oldest": {
-          "age": 160,
-          "url": "https://github.com/npm/node-which/pull/181"
-        }
+        "count": 0,
+        "oldest": null
       }
     }
   },
@@ -573571,7 +573508,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-09T17:56:18.908Z",
+      "checkedAt": "2026-12-09T22:29:49.770Z",
       "status": "current",
       "url": "https://github.com/npm/write-file-atomic/actions/runs/48356040490",
       "checks": [
