@@ -21,13 +21,20 @@ const updateMetadata = (el, { 'fetch-data': fetchData, 'fetch-maintained': fetch
   }
 
   if (fetchData) {
-    const { success, error, id } = fetchData
+    const { success, error, id, dependabotErrors } = fetchData
     updateHTML.push({
       type: error ? 'danger' : 'success',
       href: getUrl(id),
       text: `Data: ${icon(error)} ${util.date.fromNow(success)}`,
       title: error || success,
     })
+    if (dependabotErrors) {
+      updateHTML.push({
+        type: 'warning',
+        href: getUrl(id),
+        text: `Dependabot: incomplete data for ${dependabotErrors} repos`,
+      })
+    }
   }
 
   if (fetchMaintained) {

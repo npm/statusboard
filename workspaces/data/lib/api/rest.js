@@ -128,11 +128,32 @@ export default ({ auth }) => {
     })
   }
 
+  const getDependabotWorkflow = async (owner, repo) => {
+    const workflows = await REST.paginate(REST.actions.listRepoWorkflows, {
+      owner, repo, per_page: 100,
+    })
+    return workflows.find(workflow => workflow.path === 'dynamic/dependabot/dependabot-updates')
+  }
+
+  const getDependabotRuns = async (owner, repo, workflowId, branch) => {
+    const { data } = await REST.actions.listWorkflowRuns({
+      owner, repo, workflow_id: workflowId, branch, per_page: 100,
+    })
+    return data.workflow_runs
+  }
+
+  const getDependabotPulls = (owner, repo) => REST.paginate(REST.pulls.list, {
+    owner, repo, state: 'open', per_page: 100,
+  }, ({ data }) => data.filter(pull => pull.user?.login === 'dependabot[bot]'))
+
   return {
     getDependencyLock,
     getRepo,
     getCommit,
     getStatus,
     getAllIssuesAndPullRequests,
+    getDependabotWorkflow,
+    getDependabotRuns,
+    getDependabotPulls,
   }
 }

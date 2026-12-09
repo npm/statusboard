@@ -4,6 +4,7 @@ import pLog from 'proc-log'
 import writeJson from '../lib/write-json.js'
 import Api from '../lib/api/index.js'
 import fetchData from '../lib/project-data.js'
+import collectDependabot from '../lib/dependabot.js'
 import logger from '../lib/logger.js'
 import getProjectsHistory from '../lib/projects-history.js'
 import pAll from '../lib/p-all.js'
@@ -50,17 +51,23 @@ const writeData = async ({ write, ...restConfig }) => {
     filter: (f) => f !== path.basename(dailyFile),
   })
 
-  const projectsData = await pAll(projects.map((project) => () => fetchData({
-    api,
-    project,
-    history: projectsHistory[project.id],
-    ...restConfig,
-  })))
-
-  const contents = projectsData
+  const dependabotByRepo = new Map()
+  const contents = await pAll(projects.map(project => async () => {
+    const data = await fetchData({
+      api, project, history: projectsHistory[project.id], ...restConfig,
+    })
+    const { owner, name, defaultBranch, archived } = data
+    const key = `${owner}/${name}`
+    if (!dependabotByRepo.has(key)) {
+      dependabotByRepo.set(key, await collectDependabot({
+        api, owner, name, defaultBranch, archived, now: metadata.date.valueOf(),
+      }))
+    }
+    return { ...data, dependabot: dependabotByRepo.get(key) }
+  }))
 
   if (!write) {
-    return JSON.stringify(contents, null, 2)
+    return { message: JSON.stringify(contents, null, 2) }
   }
 
   const results = await writeJson([
@@ -70,6 +77,8 @@ const writeData = async ({ write, ...restConfig }) => {
 
   return {
     message: results.map((f) => f.message).join('\n'),
+    dependabotErrors: [...dependabotByRepo.values()]
+      .filter(health => health.collectionFailed).length,
   }
 }
 
@@ -103,11 +112,16 @@ const main = async (currentRun = 0) => {
 }
 
 main()
-  .then((res) => {
-    console.log(res.message)
-    return metadata.save({ status: 'success' })
+  .then(({ message, dependabotErrors }) => {
+    console.log(message)
+    if (dependabotErrors && process.env.GITHUB_ACTIONS === 'true') {
+      console.log(`::warning::Dependabot health collection incomplete for ${dependabotErrors} repositories`)
+    }
+    return config.write ? metadata.save({ status: 'success', dependabotErrors }) : undefined
   })
   .catch(async (err) => {
-    await metadata.save({ status: 'error' })
+    if (config.write) {
+      await metadata.save({ status: 'error' })
+    }
     throw err
   })

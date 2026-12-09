@@ -16,6 +16,11 @@ Refresh locally with `npm run fetch:cli-deps -w data` using `AUTH_TOKEN`, or use
 
 ### Data
 
+The **Dependabot** column tracks npm version-update check freshness on configured branches and shows the queue of open Dependabot PRs separately.
+An aging queue is highlighted starting at 21 days; it does not mean Dependabot is paused.
+**Unknown** means the board could not establish check freshness, not that the repository has no updates.
+The board refreshes these signals daily and measures freshness for daily and weekly Dependabot schedules.
+
 #### Adding a project
 
 [GitHub search query for `org:npm topic:npm-cli fork:true`](https://github.com/search?q=org%3Anpm+topic%3Anpm-cli+fork%3Atrue&type=repositories)
