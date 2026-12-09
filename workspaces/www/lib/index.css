@@ -112,6 +112,17 @@ header a span {
   border-radius: 3px;
 }
 
+.dependabot-health {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.dependabot-health .badge-dt {
+  min-width: 0;
+}
+
 .project-cell {
   display: flex;
   justify-content: space-between;
