@@ -9,6 +9,8 @@ const getVersion = (str = '') => str.match(re[tokens.FULLPLAIN])?.[0]
 const isRootRelease = (str = '') => str.match(new RegExp(`: release ${src[tokens.FULLPLAIN]}$`))
 
 const denyRepoNames = [
+  // archived; the package moved into npm/cli as a workspace
+  'npm/libnpmhook',
   'npm/node',
   'npm/npm-cli-release-please',
   'npm/release-please',
