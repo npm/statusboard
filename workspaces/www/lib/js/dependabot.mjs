@@ -4,7 +4,7 @@ const states = {
   'not-applicable': { text: 'N/A', type: 'info', sort: -1 },
   current: { text: 'Enabled', type: 'success', sort: 0 },
   unknown: { text: 'Unknown', type: 'warning', sort: 1 },
-  'not-configured': { text: 'Not configured', type: 'warning', sort: 2 },
+  'not-configured': { text: 'Not configured', type: 'secondary', sort: 2 },
   stale: { text: 'Stale', type: 'warning', sort: 3 },
   failing: { text: 'Failing', type: 'danger', sort: 4 },
 }
