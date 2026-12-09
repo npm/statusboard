@@ -2,7 +2,7 @@ import * as EL from './html.js'
 
 const states = {
   'not-applicable': { text: 'N/A', type: 'info', sort: -1 },
-  current: { text: 'Current', type: 'success', sort: 0 },
+  current: { text: 'Enabled', type: 'success', sort: 0 },
   unknown: { text: 'Unknown', type: 'warning', sort: 1 },
   'not-configured': { text: 'Not configured', type: 'warning', sort: 2 },
   stale: { text: 'Stale', type: 'warning', sort: 3 },
@@ -26,25 +26,28 @@ export default (health, now = Date.now()) => {
     ...(health?.checks ?? []).map(({ branch, directory, status, run }) =>
       `${branch}:${directory} ${status}${run ? ` (${run.conclusion}, ${run.date})` : ''}`),
   ].filter(Boolean).join('\n')
-  const result = {
-    sort,
-    filter: `Dependabot ${text}`,
-    display: EL.cell({ text, type, title: escapeTitle(title), href: health?.url }),
-  }
+  const badges = [
+    EL.cell({ text, type, title: escapeTitle(title), href: health?.url }),
+  ]
+  const filters = [`Dependabot ${text}`]
   if (health?.backlog === null) {
-    result.display += ' ' + EL.cell({ text: 'PRs unknown', type: 'warning' })
-    result.filter += ' PRs unknown'
+    badges.push(EL.cell({ text: 'PRs unknown', type: 'warning' }))
+    filters.push('PRs unknown')
   } else if (usable && health.backlog) {
     const { count, oldest } = health.backlog
     const backlog = `${count} ${count === 1 ? 'PR' : 'PRs'}${oldest ? ` / ${oldest.age}d` : ''}`
     const warning = oldest?.age >= 90 ? 'danger' : oldest?.age >= 21 ? 'warning' : 'secondary'
-    result.display += ' ' + EL.cell({
+    badges.push(EL.cell({
       text: backlog,
       type: warning,
       href: oldest?.url,
       title: oldest ? 'Open Dependabot PRs / age of oldest open PR' : 'No open Dependabot PRs',
-    })
-    result.filter += ` ${backlog}${oldest?.age >= 21 ? ' aging backlog' : ''}`
+    }))
+    filters.push(`${backlog}${oldest?.age >= 21 ? ' aging backlog' : ''}`)
   }
-  return result
+  return {
+    sort,
+    filter: filters.join(' '),
+    display: `<span class="dependabot-health">${badges.join('')}</span>`,
+  }
 }
