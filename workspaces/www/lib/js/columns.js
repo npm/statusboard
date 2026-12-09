@@ -2,6 +2,7 @@ import * as $$ from './selectors.js'
 import * as EL from './html.js'
 import * as util from './util.js'
 import * as trends from './trends.js'
+import renderDependabot from './dependabot.mjs'
 
 const makeIssueColumns = ({ data: key, title, danger = 20, warning = 1 }) => ({
   [key + $$.keys.count]: {
@@ -119,6 +120,12 @@ const getColumns = (rows) => {
           display: EL.cell({ ...opts, href: row.status.url }),
         }
       },
+    },
+    dependabot: {
+      title: 'Dependabot',
+      type: 'num',
+      defaultContent: '',
+      render: (data) => renderDependabot(data),
     },
     ...issueColumns,
     version: {

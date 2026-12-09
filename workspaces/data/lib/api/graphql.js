@@ -1,4 +1,4 @@
-import path from 'path'
+import { posix as path } from 'path'
 import { graphql as Graphql } from '@octokit/graphql'
 import { glob } from 'glob'
 import lodash from 'lodash'
@@ -61,6 +61,21 @@ export default ({ auth }) => {
       }`,
       { owner, name, query: 'repository.discussions' }
     )
+  }
+
+  const getDependabotConfig = async (owner, name) => {
+    const { repository } = await GRAPHQL(
+      `query ($owner: String!, $name: String!) {
+        repository(owner: $owner, name: $name) {
+          yml: object(expression: "HEAD:.github/dependabot.yml") { ... on Blob { text } }
+          yaml: object(expression: "HEAD:.github/dependabot.yaml") { ... on Blob { text } }
+        }
+      }`, { owner, name })
+    const files = Object.values(repository).filter(file => file !== null)
+    if (files.length > 1 || files.some(file => typeof file.text !== 'string')) {
+      throw new Error('Expected one readable Dependabot configuration')
+    }
+    return files.length ? files[0].text : null
   }
 
   /**
@@ -263,6 +278,7 @@ export default ({ auth }) => {
   return {
     ...cliDeps(GRAPHQL),
     searchReposWithManifests,
+    getDependabotConfig,
     getPkg,
     getDiscussions,
   }

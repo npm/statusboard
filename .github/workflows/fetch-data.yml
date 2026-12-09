@@ -11,7 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     permissions:
+      actions: read
       contents: write
+      pull-requests: read
     outputs:
       has_changes: ${{ steps.status.outputs.has_changes }}
     steps:
