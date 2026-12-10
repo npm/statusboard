@@ -13,6 +13,7 @@ jobs:
     permissions:
       actions: read
       contents: write
+      issues: read
       pull-requests: read
     outputs:
       has_changes: ${{ steps.status.outputs.has_changes }}
