@@ -33,9 +33,16 @@ const fetchAllRepoData = async ({ api, project: p, issueAndPrQuery, discussionQu
   }
 
   result.status = await api.getStatus(p.owner, p.name, result.commit.sha)
+  result.workflows = await api.getWorkflows(p.owner, p.name).catch(() => null)
 
   return result
 }
+
+// GitHub turns off workflows after 60 days without repository activity.
+// Manually disabled workflows (eg duplicate CodeQL) are intentional.
+export const inactiveWorkflows = (workflows, repoUrl) => workflows
+  ?.filter(w => w.state === 'disabled_inactivity' && w.path.startsWith('.github/workflows/'))
+  .map(w => ({ name: w.name, url: `${repoUrl}/actions/workflows/${w.path.split('/').pop()}` }))
 
 export default async ({
   api,
@@ -57,6 +64,7 @@ export default async ({
     packument,
     downloads,
     status,
+    workflows,
     discussions,
   } = await fetchAllRepoData({ api, project, issueAndPrQuery, discussionQuery })
 
@@ -77,6 +85,7 @@ export default async ({
   const fullStatus = status ? {
     url: status.url ?? `${repoUrl}/actions`,
     conclusion: status.conclusion,
+    disabledWorkflows: inactiveWorkflows(workflows, repoUrl) ?? null,
   } : null
 
   return {

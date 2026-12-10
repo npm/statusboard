@@ -3,6 +3,7 @@ import * as EL from './html.js'
 import * as util from './util.js'
 import * as trends from './trends.js'
 import renderDependabot from './dependabot.mjs'
+import renderCiStatus from './ci-status.mjs'
 
 const makeIssueColumns = ({ data: key, title, danger = 20, warning = 1 }) => ({
   [key + $$.keys.count]: {
@@ -93,33 +94,7 @@ const getColumns = (rows) => {
     },
     'status.conclusion': {
       title: 'Status',
-      render: (data, row) => {
-        const opts = {
-          success: {
-            text: EL.icon('check-circle'),
-            type: 'success',
-            sort: 0,
-          },
-          failure: {
-            text: EL.icon('x-circle'),
-            type: 'danger',
-            sort: 2,
-          },
-          neutral: {
-            text: EL.icon('pause-circle'),
-            type: 'info',
-            sort: 1,
-          },
-        }[data] || {
-          text: 'None',
-          type: 'warning',
-          sort: 3,
-        }
-        return {
-          sort: opts.sort,
-          display: EL.cell({ ...opts, href: row.status.url }),
-        }
-      },
+      render: (data, row) => renderCiStatus(data, row.status),
     },
     dependabot: {
       title: 'Dependabot',
