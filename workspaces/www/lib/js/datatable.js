@@ -1,11 +1,12 @@
 import $ from 'jquery'
-import 'datatables.net'
-import 'datatables.net-bs4'
-import 'datatables.net-buttons'
+import DataTable from 'datatables.net-bs4'
 import 'datatables.net-buttons-bs4'
 import 'datatables.net-buttons/js/buttons.colVis.mjs'
 
-$.fn.dataTable.Api.register('sum()', function () {
+// DataTables 3 no longer attaches itself to jQuery automatically
+DataTable.use($)
+
+DataTable.Api.register('sum()', function () {
   return this.flatten().reduce(function (a, b) {
     if (typeof a === 'string') {
       a = a.replace(/[^\d.-]/g, '') * 1

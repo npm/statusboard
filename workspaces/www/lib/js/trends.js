@@ -88,8 +88,8 @@ export default (rows, columns, { default: defaultDay }) => {
       },
     }),
     setState: (visible) => {
-      const btn = dt.button(`${toggle.key}:name`)
-      btn.node().toggleClass('active', visible)
+      const btn = dt.button(`${toggle.key}:name`).node().get(0)
+      btn.classList.toggle('active', visible)
     },
     render: (visible) => {
       for (const col of trendColumns) {
@@ -111,9 +111,10 @@ export default (rows, columns, { default: defaultDay }) => {
       },
     }),
     setState: () => {
-      const toggleBtn = dt.button(`${dates.key}${storage.current}:name`).node()
-      toggleBtn.siblings().removeClass('active')
-      toggleBtn.addClass('active')
+      const toggleBtn = dt.button(`${dates.key}${storage.current}:name`).node().get(0)
+      for (const btn of toggleBtn.parentElement.children) {
+        btn.classList.toggle('active', btn === toggleBtn)
+      }
     },
     render: () => {
       dates.setState()
