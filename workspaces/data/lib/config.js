@@ -1,6 +1,7 @@
 import 'dotenv/config'
 import { parseArgs } from 'util'
 import SemVer from 'semver'
+import isDependencyUpdate from './dependency-update.js'
 
 const { re, src, tokens } = SemVer
 const getVersion = (str = '') => str.match(re[tokens.FULLPLAIN])?.[0]
@@ -73,6 +74,10 @@ export default {
     },
   },
   prFilter: {
+    nonDependency: {
+      filter: (pr) => !isDependencyUpdate(pr),
+      url: 'is:pr -author:app/dependabot -label:Dependencies -label:deps',
+    },
     release: {
       find: (issue) => {
         const match = issue.labels.some(l => l.name === 'autorelease: pending') &&

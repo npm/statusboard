@@ -5,27 +5,29 @@ import * as trends from './trends.js'
 import renderDependabot from './dependabot.mjs'
 import renderCiStatus from './ci-status.mjs'
 
-const makeIssueColumns = ({ data: key, title, danger = 20, warning = 1 }) => ({
+const makeIssueColumns = ({ data: key, title, description, danger = 20, warning = 1 }) => ({
   [key + $$.keys.count]: {
-    title: util.titleCase(title || key),
+    title: title || util.titleCase(key),
     defaultContent: 0,
     render: (data, row) => {
-      if ($$.isWorkspace(row) && data == null) {
+      const rowIssues = key.split('.').reduce((acc, k) => acc?.[k], row)
+      if (rowIssues?.count == null) {
         return {
           sort: -1,
           display: EL.noData({ type: 'info' }),
         }
       }
       const type = data >= danger ? 'danger' : data >= warning ? 'warning' : 'success'
-      const rowIssues = key.split('.').reduce((acc, k) => acc[k], row)
       return {
         sort: data,
-        display: EL.cell({ text: util.num.format(data), type, href: rowIssues.url }),
+        display: EL.cell({
+          text: util.num.format(data), type, href: rowIssues.url, title: description,
+        }),
       }
     },
   },
   [key + $$.keys.trend]: {
-    title: util.titleCase(title || key),
+    title: title || util.titleCase(key),
     visible: false,
     type: 'num',
     defaultContent: 0,
@@ -62,10 +64,20 @@ const getColumns = (rows) => {
     if (rowKey === 'prs' || rowKey === 'issues') {
       Object.assign(acc, makeIssueColumns({ data: rowKey }))
 
-      const countCols = Object.entries(rowValue).filter(([, v]) => v && Object.hasOwn(v, 'count'))
+      if (rowKey === 'prs') {
+        Object.assign(acc, makeIssueColumns({
+          data: 'prs.nonDependency',
+          title: 'Non-deps PRs',
+          description: 'Open PRs excluding dependency updates by author, label, or title. ' +
+            'The linked GitHub list may still include unlabeled, title-only dependency updates.',
+        }))
+      }
+
+      const countCols = Object.entries(rowValue)
+        .filter(([name, v]) => name !== 'nonDependency' && v && Object.hasOwn(v, 'count'))
       for (const [colName] of countCols) {
         const countKey = `${rowKey}.${colName}`
-        Object.assign(acc, makeIssueColumns({ data: countKey, title: colName }))
+        Object.assign(acc, makeIssueColumns({ data: countKey, title: util.titleCase(colName) }))
       }
     }
     return acc
