@@ -10643,9 +10643,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/abbrev-js/actions/runs/48642765932",
+      "url": "https://github.com/npm/abbrev-js/actions/runs/48871377867",
       "checks": [
         {
           "branch": "main",
@@ -10653,9 +10653,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T20:41:03Z",
+            "date": "2026-12-11T20:41:03Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/abbrev-js/actions/runs/48642765932"
+            "url": "https://github.com/npm/abbrev-js/actions/runs/48871377867"
           }
         }
       ],
@@ -10663,7 +10663,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 3,
+          "age": 4,
           "url": "https://github.com/npm/abbrev-js/pull/128"
         }
       }
@@ -21313,9 +21313,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/agent/actions/runs/48640875078",
+      "url": "https://github.com/npm/agent/actions/runs/48869634336",
       "checks": [
         {
           "branch": "main",
@@ -21323,9 +21323,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T20:31:08Z",
+            "date": "2026-12-11T20:31:06Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/agent/actions/runs/48640875078"
+            "url": "https://github.com/npm/agent/actions/runs/48869634336"
           }
         },
         {
@@ -21334,9 +21334,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T20:32:21Z",
+            "date": "2026-12-11T20:32:12Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/agent/actions/runs/48641113779"
+            "url": "https://github.com/npm/agent/actions/runs/48869827395"
           }
         }
       ],
@@ -21385,7 +21385,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -32029,7 +32029,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/bin-links/actions/runs/48688003137",
       "checks": [
@@ -42710,7 +42710,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/cacache/actions/runs/48688003158",
       "checks": [
@@ -53380,9 +53380,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/cmd-shim/actions/runs/48640837655",
+      "url": "https://github.com/npm/cmd-shim/actions/runs/48869606219",
       "checks": [
         {
           "branch": "main",
@@ -53390,9 +53390,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T20:30:57Z",
+            "date": "2026-12-11T20:30:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/cmd-shim/actions/runs/48640837655"
+            "url": "https://github.com/npm/cmd-shim/actions/runs/48869606219"
           }
         }
       ],
@@ -53400,7 +53400,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 1,
+          "age": 2,
           "url": "https://github.com/npm/cmd-shim/pull/197"
         }
       }
@@ -53441,7 +53441,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -53462,8 +53462,8 @@
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/documentation/actions",
-      "conclusion": "success",
+      "url": "https://github.com/npm/documentation/actions/runs/48857233104/job/150238186084",
+      "conclusion": "failure",
       "disabledWorkflows": []
     },
     "stars": {
@@ -64085,19 +64085,19 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
-      "status": "stale",
-      "url": "https://github.com/npm/documentation/actions/runs/34087233023",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
+      "status": "current",
+      "url": "https://github.com/npm/documentation/actions/runs/48857228177",
       "checks": [
         {
           "branch": "main",
           "interval": "weekly",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-07T05:32:55Z",
+            "date": "2026-12-11T19:21:01Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/documentation/actions/runs/34087233023"
+            "url": "https://github.com/npm/documentation/actions/runs/48857228177"
           }
         }
       ],
@@ -66794,7 +66794,7 @@
       ]
     },
     "prs": {
-      "count": 0,
+      "count": 2,
       "url": "https://github.com/npm/eslint-config/pulls?q=is%3Aopen",
       "nonDependency": {
         "count": 0,
@@ -69439,7 +69439,7 @@
         1,
         0,
         0,
-        0
+        2
       ]
     },
     "issues": {
@@ -74739,26 +74739,29 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
-      "status": "stale",
-      "url": "https://github.com/npm/eslint-config/actions/runs/36758060328",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
+      "status": "current",
+      "url": "https://github.com/npm/eslint-config/actions/runs/48857257188",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-30T18:22:03Z",
+            "date": "2026-12-11T19:21:10Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/eslint-config/actions/runs/36758060328"
+            "url": "https://github.com/npm/eslint-config/actions/runs/48857257188"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 0,
-        "oldest": null
+        "count": 2,
+        "oldest": {
+          "age": 0,
+          "url": "https://github.com/npm/eslint-config/pull/158"
+        }
       }
     }
   },
@@ -85398,9 +85401,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/fs/actions/runs/48634983393",
+      "url": "https://github.com/npm/fs/actions/runs/48864333908",
       "checks": [
         {
           "branch": "main",
@@ -85408,9 +85411,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T20:01:15Z",
+            "date": "2026-12-11T20:01:11Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/fs/actions/runs/48634983393"
+            "url": "https://github.com/npm/fs/actions/runs/48864333908"
           }
         }
       ],
@@ -85418,7 +85421,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 0,
+          "age": 1,
           "url": "https://github.com/npm/fs/pull/152"
         }
       }
@@ -88111,7 +88114,7 @@
       ]
     },
     "prs": {
-      "count": 3,
+      "count": 4,
       "url": "https://github.com/npm/git/pulls?q=is%3Aopen",
       "nonDependency": {
         "count": 3,
@@ -90760,7 +90763,7 @@
         4,
         3,
         3,
-        3
+        4
       ]
     },
     "issues": {
@@ -96068,26 +96071,29 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
-      "status": "stale",
-      "url": "https://github.com/npm/git/actions/runs/36793250476",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
+      "status": "current",
+      "url": "https://github.com/npm/git/actions/runs/48857284172",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-30T23:51:43Z",
+            "date": "2026-12-11T19:21:19Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/git/actions/runs/36793250476"
+            "url": "https://github.com/npm/git/actions/runs/48857284172"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 0,
-        "oldest": null
+        "count": 1,
+        "oldest": {
+          "age": 0,
+          "url": "https://github.com/npm/git/pull/254"
+        }
       }
     }
   },
@@ -106738,7 +106744,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/hosted-git-info/actions/runs/48751691890",
       "checks": [
@@ -109449,7 +109455,7 @@
       ]
     },
     "prs": {
-      "count": 1,
+      "count": 2,
       "url": "https://github.com/npm/ignore-walk/pulls?q=is%3Aopen",
       "nonDependency": {
         "count": 1,
@@ -112096,7 +112102,7 @@
         2,
         1,
         1,
-        1
+        2
       ]
     },
     "issues": {
@@ -117400,26 +117406,29 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
-      "status": "stale",
-      "url": "https://github.com/npm/ignore-walk/actions/runs/36520459925",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
+      "status": "current",
+      "url": "https://github.com/npm/ignore-walk/actions/runs/48857336849",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-29T04:10:50Z",
+            "date": "2026-12-11T19:21:36Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/ignore-walk/actions/runs/36520459925"
+            "url": "https://github.com/npm/ignore-walk/actions/runs/48857336849"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 0,
-        "oldest": null
+        "count": 1,
+        "oldest": {
+          "age": 0,
+          "url": "https://github.com/npm/ignore-walk/pull/164"
+        }
       }
     }
   },
@@ -120110,7 +120119,7 @@
       ]
     },
     "prs": {
-      "count": 16,
+      "count": 17,
       "url": "https://github.com/npm/ini/pulls?q=is%3Aopen",
       "nonDependency": {
         "count": 16,
@@ -122759,7 +122768,7 @@
         16,
         15,
         16,
-        16
+        17
       ]
     },
     "issues": {
@@ -128067,26 +128076,29 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
-      "status": "stale",
-      "url": "https://github.com/npm/ini/actions/runs/36676164168",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
+      "status": "current",
+      "url": "https://github.com/npm/ini/actions/runs/48857359052",
       "checks": [
         {
           "branch": "main",
           "interval": "daily",
           "directory": "/",
-          "status": "stale",
+          "status": "current",
           "run": {
-            "date": "2026-09-30T06:01:43Z",
+            "date": "2026-12-11T19:21:44Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/ini/actions/runs/36676164168"
+            "url": "https://github.com/npm/ini/actions/runs/48857359052"
           }
         }
       ],
       "collectionFailed": false,
       "backlog": {
-        "count": 0,
-        "oldest": null
+        "count": 1,
+        "oldest": {
+          "age": 0,
+          "url": "https://github.com/npm/ini/pull/329"
+        }
       }
     }
   },
@@ -138734,7 +138746,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/init-package-json/actions/runs/48696100334",
       "checks": [
@@ -149404,7 +149416,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/installed-package-contents/actions/runs/48750071962",
       "checks": [
@@ -160066,9 +160078,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48638908197",
+      "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48867874679",
       "checks": [
         {
           "branch": "main",
@@ -160076,9 +160088,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T20:21:08Z",
+            "date": "2026-12-11T20:21:08Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48638908197"
+            "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/48867874679"
           }
         }
       ],
@@ -160086,7 +160098,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 3,
+          "age": 4,
           "url": "https://github.com/npm/json-parse-even-better-errors/pull/95"
         }
       }
@@ -160127,7 +160139,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160170,7 +160182,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160213,7 +160225,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160256,7 +160268,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160299,7 +160311,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160342,7 +160354,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160385,7 +160397,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160428,7 +160440,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160471,7 +160483,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -160514,7 +160526,7 @@
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -171166,7 +171178,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/make-fetch-happen/actions/runs/48726282687",
       "checks": [
@@ -181839,7 +181851,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/map-workspaces/actions/runs/48707605851",
       "checks": [
@@ -192501,7 +192513,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/metavuln-calculator/actions/runs/48683724517",
       "checks": [
@@ -203155,7 +203167,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/minify-registry-metadata/actions/runs/48808742743",
       "checks": [
@@ -213825,7 +213837,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/minipass-fetch/actions/runs/48707608006",
       "checks": [
@@ -224484,7 +224496,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/mute-stream/actions/runs/48703854317",
       "checks": [
@@ -235154,7 +235166,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/name-from-folder/actions/runs/48677714910",
       "checks": [
@@ -245824,7 +245836,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/node-gyp/actions/runs/48857377542",
       "checks": [
@@ -256494,7 +256506,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/nopt/actions/runs/48773786832",
       "checks": [
@@ -267164,7 +267176,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/normalize-package-data/actions/runs/48671479720",
       "checks": [
@@ -277837,7 +277849,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -288489,7 +288501,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-audit-report/actions/runs/48698743815",
       "checks": [
@@ -299159,7 +299171,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-bundled/actions/runs/48806817128",
       "checks": [
@@ -309829,7 +309841,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-install-checks/actions/runs/48669841424",
       "checks": [
@@ -320507,7 +320519,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "not-applicable"
     }
   },
@@ -331155,7 +331167,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-normalize-package-bin/actions/runs/48820102154",
       "checks": [
@@ -341828,7 +341840,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-package-arg/actions/runs/48783087532",
       "checks": [
@@ -352498,7 +352510,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-packlist/actions/runs/48837107843",
       "checks": [
@@ -363160,9 +363172,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48634979196",
+      "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48864333771",
       "checks": [
         {
           "branch": "main",
@@ -363170,9 +363182,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T20:01:14Z",
+            "date": "2026-12-11T20:01:10Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48634979196"
+            "url": "https://github.com/npm/npm-pick-manifest/actions/runs/48864333771"
           }
         }
       ],
@@ -363180,7 +363192,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 3,
+          "age": 4,
           "url": "https://github.com/npm/npm-pick-manifest/pull/181"
         }
       }
@@ -373822,7 +373834,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-profile/actions/runs/48796118485",
       "checks": [
@@ -384503,7 +384515,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-registry-fetch/actions/runs/48794442424",
       "checks": [
@@ -395173,7 +395185,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/npm-user-validate/actions/runs/48754799594",
       "checks": [
@@ -405843,7 +405855,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/package-json/actions/runs/48761198199",
       "checks": [
@@ -416516,7 +416528,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/pacote/actions/runs/48698727655",
       "checks": [
@@ -427219,9 +427231,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/parse-conflict-json/actions/runs/48858028026",
+      "url": "https://github.com/npm/parse-conflict-json/actions/runs/48866065642",
       "checks": [
         {
           "branch": "main",
@@ -427229,9 +427241,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-11T19:25:29Z",
+            "date": "2026-12-11T20:10:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/parse-conflict-json/actions/runs/48858028026"
+            "url": "https://github.com/npm/parse-conflict-json/actions/runs/48866065642"
           }
         }
       ],
@@ -437881,7 +437893,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/proc-log/actions/runs/48696115801",
       "checks": [
@@ -448551,7 +448563,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/proggy/actions/runs/48784657420",
       "checks": [
@@ -459221,7 +459233,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/promise-spawn/actions/runs/48666532205",
       "checks": [
@@ -469905,7 +469917,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/promzard/actions/runs/48814441238",
       "checks": [
@@ -480503,7 +480515,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/query/actions/runs/48787890654",
       "checks": [
@@ -491173,9 +491185,9 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
-      "url": "https://github.com/npm/read/actions/runs/48646587054",
+      "url": "https://github.com/npm/read/actions/runs/48874839434",
       "checks": [
         {
           "branch": "main",
@@ -491183,9 +491195,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-10T21:01:24Z",
+            "date": "2026-12-11T21:01:17Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/read/actions/runs/48646587054"
+            "url": "https://github.com/npm/read/actions/runs/48874839434"
           }
         }
       ],
@@ -501843,7 +501855,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/read-cmd-shim/actions/runs/48825825699",
       "checks": [
@@ -512513,7 +512525,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/read-package-json-fast/actions/runs/48728912916",
       "checks": [
@@ -519639,7 +519651,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/redact/actions/runs/48786289770",
       "checks": [
@@ -530309,7 +530321,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/rfcs/actions/runs/48719002764",
       "checks": [
@@ -540979,7 +540991,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/run-script/actions/runs/48808675028",
       "checks": [
@@ -551649,7 +551661,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/node-semver/actions/runs/48727629622",
       "checks": [
@@ -562341,7 +562353,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/ssri/actions/runs/48842608755",
       "checks": [
@@ -573003,7 +573015,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/stafftools/actions/runs/48833371882",
       "checks": [
@@ -573037,12 +573049,12 @@
     "defaultBranch": "main",
     "url": "https://github.com/npm/statusboard",
     "lastPush": {
-      "date": "2026-12-11T19:12:59Z",
-      "url": "https://github.com/npm/statusboard/commit/7b05157afb39f1283c6a15b2e4903bf601444fb3"
+      "date": "2026-12-11T19:48:51Z",
+      "url": "https://github.com/npm/statusboard/commit/3de1306760bb2a0ec94dc0761541522df43a48d4"
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/statusboard/actions/runs/48855861298/job/150233337464",
+      "url": "https://github.com/npm/statusboard/actions/runs/48874235196/job/150298570910",
       "conclusion": "failure",
       "disabledWorkflows": []
     },
@@ -583673,7 +583685,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/statusboard/actions/runs/47793159449",
       "checks": [
@@ -594332,7 +594344,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/template-oss/actions/runs/48806835195",
       "checks": [
@@ -602594,7 +602606,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/types/actions/runs/48730213070",
       "checks": [
@@ -613264,7 +613276,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/unique-filename/actions/runs/48816341286",
       "checks": [
@@ -623934,7 +623946,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/unique-slug/actions/runs/48842608615",
       "checks": [
@@ -634604,7 +634616,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/validate-npm-package-name/actions/runs/48682263020",
       "checks": [
@@ -645274,7 +645286,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/node-which/actions/runs/48706360275",
       "checks": [
@@ -655936,7 +655948,7 @@
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-11T19:14:20.080Z",
+      "checkedAt": "2026-12-11T20:58:35.536Z",
       "status": "current",
       "url": "https://github.com/npm/write-file-atomic/actions/runs/48754797676",
       "checks": [
