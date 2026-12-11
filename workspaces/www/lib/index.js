@@ -43,7 +43,10 @@ $(async () => {
         ]
         for (const totalCol of totalsColumns) {
           const col = dt.column($$.colId(totalCol))
-          col.footer().innerHTML = util.num.format(col.data().sum())
+          const dataPath = col.dataSrc().split('.')
+          const hasData = projects.some(project =>
+            dataPath.reduce((value, key) => value?.[key], project) != null)
+          col.footer().innerHTML = hasData ? util.num.format(col.data().sum()) : EL.na
         }
       },
       buttons: [
