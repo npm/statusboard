@@ -34,25 +34,25 @@
   },
   "homepage": "https://github.com/npm/statusboard#readme",
   "dependencies": {
-    "@npmcli/arborist": "^10.0.4",
+    "@npmcli/arborist": "^10.0.5",
     "@octokit/core": "^7.0.8",
-    "@octokit/graphql": "^9.0.1",
+    "@octokit/graphql": "^9.0.6",
     "@octokit/plugin-retry": "^8.1.1",
     "@octokit/plugin-throttling": "^11.0.5",
     "@octokit/rest": "^22.0.0",
-    "dotenv": "^18.0.9",
-    "eslint-import-resolver-typescript": "^4.4.5",
+    "dotenv": "^18.0.10",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "glob": "^14.0.6",
     "lodash": "^4.18.1",
-    "pacote": "^22.0.1",
+    "pacote": "^22.0.2",
     "proc-log": "^7.0.0",
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "www": "^1.0.0",
-    "yaml": "^2.8.1"
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@npmcli/eslint-config": "^7.0.0",
-    "@npmcli/template-oss": "5.1.1"
+    "@npmcli/template-oss": "5.2.1"
   },
   "files": [
     "bin/",
@@ -63,7 +63,7 @@
   },
   "templateOSS": {
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
-    "version": "5.1.1",
+    "version": "5.2.1",
     "content": "../../scripts/template-oss",
     "testRunner": "node:test",
     "coverageThreshold": 0
