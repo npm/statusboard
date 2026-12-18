@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T12:31:00.543Z",
+  "checkedAt": "2026-12-18T12:31:40.303Z",
   "cli": [
     {
       "major": 12,
@@ -170,12 +170,12 @@
       "publishedAt": "2026-11-17T17:39:20.300Z"
     },
     "@npmcli/template-oss": {
-      "version": "5.3.0",
+      "version": "5.4.0",
       "repository": {
         "url": "git+https://github.com/npm/template-oss.git",
         "type": "git"
       },
-      "publishedAt": "2026-12-15T20:51:18.936Z"
+      "publishedAt": "2026-12-18T00:10:26.095Z"
     },
     "abbrev": {
       "version": "5.0.0",
@@ -591,7 +591,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "5.0.0",
-      "branchCommit": "1e7fd033fc98bfb29bf80f32950efc48b3b6c6ff",
+      "branchCommit": "22edfc589d3db35d54103e15f7c5419d8ad16e86",
       "manifestPath": "package.json",
       "published": {
         "version": "5.0.0",
@@ -708,7 +708,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "5.0.2",
-      "branchCommit": "d9d4e954125022f42221f75ee55cf0856e22ea18",
+      "branchCommit": "1725c2d87023696e76a8b0b26626205dfe0cd0b9",
       "manifestPath": "package.json",
       "published": {
         "version": "5.0.2",
@@ -747,7 +747,7 @@
       "branch": "release/v4",
       "requiredBranch": null,
       "branchCurrentVersion": "4.0.2",
-      "branchCommit": "d2fd952a53dc9b693f0045aed01b1f705134dd5c",
+      "branchCommit": "ab50bfe72984faf25d28b5b1cc7d41739b2758d3",
       "manifestPath": "package.json",
       "published": {
         "version": "4.0.2",
@@ -864,7 +864,7 @@
       "branch": "release/v6",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.3",
-      "branchCommit": "cc2c1f23fa8737924ab9cd9b2c1e507b528f3cfd",
+      "branchCommit": "70b1274b19a5d0bb0c60dc6544506ba62264e592",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.3",
@@ -903,7 +903,7 @@
       "branch": "release/v5",
       "requiredBranch": null,
       "branchCurrentVersion": "5.0.1",
-      "branchCommit": "ea85b2186f429e16214ef86db32bd4cd657dc959",
+      "branchCommit": "52b76ac73d00a48e16e7126231a1df147f11af41",
       "manifestPath": "package.json",
       "published": {
         "version": "5.0.1",
@@ -942,7 +942,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "21.0.2",
-      "branchCommit": "b7d1b801f31cd65b760560b1f5a5505590a12a04",
+      "branchCommit": "e518ff9fc3aea1a0f4e5fef8676f724d985583a0",
       "manifestPath": "package.json",
       "published": {
         "version": "21.0.2",
@@ -2539,7 +2539,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.2",
-      "branchCommit": "a777978f26ac7bdec4d774a4dd048ac4a95707f2",
+      "branchCommit": "05919f187564377b0ba8b2e33395f905e7e097cd",
       "manifestPath": "package.json",
       "published": {
         "version": "9.0.2",
@@ -2717,7 +2717,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.0",
-      "branchCommit": "2cb73d2715e7c173d9d9537a4db8d25e88bb5bd1",
+      "branchCommit": "95b0cfff986f278b7938d96b0ed6a56458cba59f",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.0",
@@ -2834,7 +2834,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.0",
-      "branchCommit": "1e6c8f89b712b4199df45e6a58d44a8848e75568",
+      "branchCommit": "f07089e57fbd583c6ae46cb84531d3c2cf7d499f",
       "manifestPath": "package.json",
       "published": {
         "version": "8.0.0",
@@ -2951,7 +2951,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "10.1.1",
-      "branchCommit": "95c5b00675deaca1d48786df522b7a0a98e1ff81",
+      "branchCommit": "b7e0fb6c27f333f834ffe1cae2783d5e2a120314",
       "manifestPath": "package.json",
       "published": {
         "version": "10.1.1",
@@ -3068,7 +3068,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.1",
-      "branchCommit": "4748cef59f20eccc7f7d4b15f49b00cb781185a2",
+      "branchCommit": "7016e3e0ea75251d64716e946cb86cf00a88df5c",
       "manifestPath": "package.json",
       "published": {
         "version": "9.0.1",
@@ -3196,7 +3196,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "7.0.0",
-      "branchCommit": "32e3342dd40ba9aec50b37fe0886e6ee222669dc",
+      "branchCommit": "d2c4dc321084d06ff31bcea34e2a44d64ec99ced",
       "manifestPath": "package.json",
       "published": {
         "version": "7.0.0",
@@ -3313,7 +3313,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.1",
-      "branchCommit": "7af08d1594b7f1e9993b4e834694aeecc8ac51d5",
+      "branchCommit": "f80a273769d30b7f343150567068863ae6cc8bee",
       "manifestPath": "package.json",
       "published": {
         "version": "9.0.1",
@@ -3430,7 +3430,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "5.0.0",
-      "branchCommit": "0f11bd49f57c58a33a7622d6b9894c2d12c56f7f",
+      "branchCommit": "1e408b48118f60f04072df5defa5d43b805a25f9",
       "manifestPath": "package.json",
       "published": {
         "version": "5.0.0",
@@ -3547,7 +3547,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.0",
-      "branchCommit": "098f9811fdcb8dd44feeedf315e4e1471c2dc85c",
+      "branchCommit": "0bd812fbab6f1f857ca1f21477bba8a58f3b9655",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.0",
@@ -3664,7 +3664,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "16.0.2",
-      "branchCommit": "be83f178e62df719384fb191964c12a283b2d164",
+      "branchCommit": "6f56085de21b01591e24d81bd83ac75dbd6b7623",
       "manifestPath": "package.json",
       "published": {
         "version": "16.0.2",
@@ -3703,7 +3703,7 @@
       "branch": "release/v15",
       "requiredBranch": null,
       "branchCurrentVersion": "15.0.6",
-      "branchCommit": "b56b98f7a48bdb360cef0a1df9f4f80e142e3124",
+      "branchCommit": "89fe0a6b8d0d7bf25bcc37de4dea426070a47aca",
       "manifestPath": "package.json",
       "published": {
         "version": "15.0.6",
@@ -3781,7 +3781,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.1",
-      "branchCommit": "868f3dedc44c00673a328ba0a0ffe95d55a75564",
+      "branchCommit": "ce07a7520cfab2c2f82c0b2508b6ab3ec10f676a",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.1",
@@ -3898,7 +3898,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "10.0.1",
-      "branchCommit": "97832255d59deac3477d8374c962435f67954ccf",
+      "branchCommit": "705bcc2a6204ab8c3c056d39974d4e63bcd08d50",
       "manifestPath": "package.json",
       "published": {
         "version": "10.0.1",
@@ -4076,7 +4076,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.1",
-      "branchCommit": "d06c0d57d83c22eaa3bd3a4c2927b2436ad2781a",
+      "branchCommit": "d78649615fd1d1bbc8655cef4244ffa5ec24eb8a",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.1",
@@ -4193,7 +4193,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "4.0.0",
-      "branchCommit": "d56552813801ebcbd6014ebad5f9f4b4db8406a0",
+      "branchCommit": "70440d59ee7075726347f47af49fca48e0869679",
       "manifestPath": "package.json",
       "published": {
         "version": "4.0.0",
@@ -4310,7 +4310,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "5.0.0",
-      "branchCommit": "9ef35ff768c96b9ca5ccf830ed85d4ea616a573b",
+      "branchCommit": "84b5b6466d45b4b6d526e832bd6ec1ff359b66f0",
       "manifestPath": "package.json",
       "published": {
         "version": "5.0.0",
@@ -4427,7 +4427,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.0",
-      "branchCommit": "14837dfedb69b81b962974dafdd02360ed669ab8",
+      "branchCommit": "b2147c29f23bef8c4ae43241b490bb6819b7ea98",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.0",
@@ -4544,7 +4544,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "7.8.6",
-      "branchCommit": "baa8b91bf035da7d3e88631a8bbaee067c9c5f5a",
+      "branchCommit": "b475a28147da664faa92d80c9cae96e793fe841a",
       "manifestPath": "package.json",
       "published": {
         "version": "7.8.6",
@@ -4605,7 +4605,7 @@
       "branch": "release/v6",
       "requiredBranch": null,
       "branchCurrentVersion": "6.3.2",
-      "branchCommit": "ec0d784b62ac7930f98c96d411494b8ea5c0ba81",
+      "branchCommit": "19bdfc5dc5b7d5cb36f36612b881d3f475f6b348",
       "manifestPath": "package.json",
       "published": {
         "version": "6.3.2",
@@ -4706,7 +4706,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "7.0.0",
-      "branchCommit": "92e5fcee8b99c6bad4c3fa8fb209c5b470a78197",
+      "branchCommit": "e8abe3eae5513163aff5178174013b552ede8889",
       "manifestPath": "package.json",
       "published": {
         "version": "7.0.0",
@@ -4918,7 +4918,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "10.0.1",
-      "branchCommit": "f4cdfbe8c25c98a8b5e63bb213886f30e1b3052b",
+      "branchCommit": "f9e8fb5cd0253ef5fbc8d8631763fd23a01506c7",
       "manifestPath": "package.json",
       "published": {
         "version": "10.0.1",
@@ -5074,7 +5074,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.0",
-      "branchCommit": "f4712122018e0ada1ea1086ef9c7273c8fd729f8",
+      "branchCommit": "0f56aee9309b8e1266dc3204349f66857937d1b9",
       "manifestPath": "package.json",
       "published": {
         "version": "8.0.0",
@@ -5191,7 +5191,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.0",
-      "branchCommit": "655e28a493b6cc0d6fd70793bd95b91df1d186a6",
+      "branchCommit": "4c1e85183e4d81437957f2d7a8ea4b88a0d17bc8",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.0",
@@ -5308,7 +5308,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.0",
-      "branchCommit": "7bbe9e9074ded91fa110280364fec5377cb032dd",
+      "branchCommit": "25a9399873878c2a7d7a185ad2389a086e8ea827",
       "manifestPath": "package.json",
       "published": {
         "version": "9.0.0",
@@ -5425,7 +5425,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.0",
-      "branchCommit": "0f1a7690d9b9ae08eca8cd15b62c03794b05e4db",
+      "branchCommit": "d6c84b6303c2cb97905602cf7b77cea4712be080",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.0",
@@ -5546,7 +5546,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "14.0.0",
-      "branchCommit": "9aed81a0a0fa128ea1d544b4f60160bfd24a8075",
+      "branchCommit": "dcb17256b058eb3cdcccf84ac08575c70e8b1bf3",
       "manifestPath": "package.json",
       "published": {
         "version": "14.0.0",
@@ -5663,7 +5663,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "11.3.2",
-      "branchCommit": "1f3acacc6e2529e33394c826639bb29cb65752da",
+      "branchCommit": "dfc2bf4babb755c42521fa70ea7697f40422cca5",
       "manifestPath": "package.json",
       "published": {
         "version": "11.3.2",
@@ -5780,7 +5780,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "12.0.0",
-      "branchCommit": "7bc108b9d02032a38f1caffd742cda2fec9d576b",
+      "branchCommit": "1e7ac41ee5d0f5e2e6352b9c3469c709a42ddcdd",
       "manifestPath": "package.json",
       "published": {
         "version": "12.0.0",
@@ -5897,7 +5897,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "13.0.2",
-      "branchCommit": "18b5cda57c5e121a5c74d4e460eec84c077b1a19",
+      "branchCommit": "d9fd5406bc52db66b9d8e2adb414e31ac4081735",
       "manifestPath": "package.json",
       "published": {
         "version": "13.0.2",
@@ -5936,7 +5936,7 @@
       "branch": "release/v12",
       "requiredBranch": null,
       "branchCurrentVersion": "12.0.2",
-      "branchCommit": "8c0c0f4dd365167d4f4418bf1a056c22e008c4f0",
+      "branchCommit": "4623ddf626951fb9987c782353e8a1106b8a7bb5",
       "manifestPath": "package.json",
       "published": {
         "version": "12.0.2",
@@ -6014,7 +6014,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "20.0.2",
-      "branchCommit": "e6f5a344de05ef05848a3e04fbb20f1f893b8fd7",
+      "branchCommit": "3fe883ffc623a504cd082116d16131a19127f205",
       "manifestPath": "package.json",
       "published": {
         "version": "20.0.2",
@@ -6131,7 +6131,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "5.0.0",
-      "branchCommit": "fa288574abb04325cbb93566429fe62e7e59d2fb",
+      "branchCommit": "1700c30dc8802fc2474bc8d7d8665d12d00473e4",
       "manifestPath": "package.json",
       "published": {
         "version": "5.0.0",
@@ -6248,7 +6248,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.1",
-      "branchCommit": "a26d861bb14bd593bd2ce70d779503c455d8471f",
+      "branchCommit": "4ee2d121cab54ba2ff8fd36851fdffeb565b21ec",
       "manifestPath": "package.json",
       "published": {
         "version": "8.0.1",
@@ -6365,7 +6365,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "22.0.2",
-      "branchCommit": "dc17525b49d21baf9944679f36d20d096a9a0dfa",
+      "branchCommit": "b7c79ccaf2e7b29d4bdf85acf7ca073fb691f150",
       "manifestPath": "package.json",
       "published": {
         "version": "22.0.2",
@@ -6443,7 +6443,7 @@
       "branch": "release/v20",
       "requiredBranch": null,
       "branchCurrentVersion": "20.0.2",
-      "branchCommit": "722a9924c9bd0dbd28dfecb4b9568aa52fc4b912",
+      "branchCommit": "eeb96b687ecf7c90608f502942d49bcea04c8dbe",
       "manifestPath": "package.json",
       "published": {
         "version": "20.0.2",
@@ -6482,7 +6482,7 @@
       "branch": "release/v19",
       "requiredBranch": null,
       "branchCurrentVersion": "19.0.3",
-      "branchCommit": "012063dfb046ae8482ffeccb19eb47205292deb9",
+      "branchCommit": "2168b09e4a08f7d9d8008427be9b2c6437b80e9a",
       "manifestPath": "package.json",
       "published": {
         "version": "19.0.3",
@@ -6521,7 +6521,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.0",
-      "branchCommit": "83170add24472ed9af3bc0adccfb82470d5bad1a",
+      "branchCommit": "87015df49c2d01d34da9964e61799061193d5486",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.0",
@@ -6638,7 +6638,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "7.0.0",
-      "branchCommit": "e068c8644b37dfe542b3ff9abd07b14bfc3ad5d1",
+      "branchCommit": "6040944d3a4a5df9efabb951a0c43ef1ddb85e95",
       "manifestPath": "package.json",
       "published": {
         "version": "7.0.0",
@@ -6844,7 +6844,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "10.0.2",
-      "branchCommit": "908839d6b82a8d81bc190acf217b0e6bc383db37",
+      "branchCommit": "e0f95333d576f04e80cf9d5b92aab4f771ed4cf3",
       "manifestPath": "package.json",
       "published": {
         "version": "10.0.2",
@@ -6883,7 +6883,7 @@
       "branch": "release/v9",
       "requiredBranch": null,
       "branchCurrentVersion": "9.0.3",
-      "branchCommit": "56d1c71a483cb0a2f466bc398e9ba3eac28aeda1",
+      "branchCommit": "010427ad59e795e617c83941c984b51b4667ea1d",
       "manifestPath": "package.json",
       "published": {
         "version": "9.0.3",
@@ -6922,7 +6922,7 @@
       "branch": "release/v8",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.4",
-      "branchCommit": "5f5e8909914e7c084005aabe12d3302bdcec9eb9",
+      "branchCommit": "6c1ed487c0ad8256b1723eaa779e3dbaa779c2be",
       "manifestPath": "package.json",
       "published": {
         "version": "8.0.4",
@@ -6961,7 +6961,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "4.0.0",
-      "branchCommit": "6a7a60ced25a9ad983ea79ceb71c47a88a9688ab",
+      "branchCommit": "0eb1a02e014bd058f23a0b35243d5b2fc32796a4",
       "manifestPath": "package.json",
       "published": {
         "version": "4.0.0",
@@ -7167,7 +7167,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "6.0.0",
-      "branchCommit": "c08af8400157020135b3891e76b8c72c59a85d7c",
+      "branchCommit": "1cd40327cd17619b346c540d4e421ed58bcc30e2",
       "manifestPath": "package.json",
       "published": {
         "version": "6.0.0",
@@ -7284,7 +7284,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "7.0.1",
-      "branchCommit": "da59c6168645d06d53cd44142e077042cbda50f0",
+      "branchCommit": "f442d28016404641e4734bd317455ea7202cb0aa",
       "manifestPath": "package.json",
       "published": {
         "version": "7.0.1",
@@ -7440,7 +7440,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "5.0.0",
-      "branchCommit": "6bb796b9359ad5f664dd8511023ecc3381ed4c68",
+      "branchCommit": "895c3bba8047b078cbcfb7226ff7d0004d1bb161",
       "manifestPath": "package.json",
       "published": {
         "version": "5.0.0",
@@ -7674,7 +7674,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "14.0.0",
-      "branchCommit": "5c0199dfea1f55da44e767bd06c97849b4c7a497",
+      "branchCommit": "8aa091148bda88a0904326cf311b94e8f369ed17",
       "manifestPath": "package.json",
       "published": {
         "version": "14.0.0",
@@ -7790,16 +7790,16 @@
       "packageMajor": 5,
       "branch": "main",
       "requiredBranch": null,
-      "branchCurrentVersion": "5.3.0",
-      "branchCommit": "4262547b7614c4c9d9ff04b227dd7d69f1624e16",
+      "branchCurrentVersion": "5.4.0",
+      "branchCommit": "1c7a544ab71cf0b0948d5689bac6b46143d5f116",
       "manifestPath": "package.json",
       "published": {
-        "version": "5.3.0",
+        "version": "5.4.0",
         "repository": {
           "url": "git+https://github.com/npm/template-oss.git",
           "type": "git"
         },
-        "publishedAt": "2026-12-15T20:51:18.936Z"
+        "publishedAt": "2026-12-18T00:10:26.095Z"
       },
       "integrated": {
         "10": [],
@@ -7811,7 +7811,7 @@
             "locations": [
               "node_modules/@npmcli/template-oss"
             ],
-            "behindPublished": false
+            "behindPublished": true
           }
         ]
       },
@@ -7958,7 +7958,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.0",
-      "branchCommit": "78b586132684c9bef3448083ad54f4899b5a931f",
+      "branchCommit": "d67c1c7f78fddc0dfa4f46a3278f559cc7426304",
       "manifestPath": "package.json",
       "published": {
         "version": "8.0.0",
@@ -8075,7 +8075,7 @@
       "branch": "main",
       "requiredBranch": null,
       "branchCurrentVersion": "8.0.0",
-      "branchCommit": "17c2720d5679bb84a83d5a417d963179e101a2f2",
+      "branchCommit": "edc45e04b3a963740b019449db8c05ecb054c9c7",
       "manifestPath": "package.json",
       "published": {
         "version": "8.0.0",
@@ -8252,7 +8252,7 @@
       "repository": "npm/abbrev-js",
       "defaultBranch": "main",
       "defaultVersion": "5.0.0",
-      "defaultCommit": "1e7fd033fc98bfb29bf80f32950efc48b3b6c6ff",
+      "defaultCommit": "22edfc589d3db35d54103e15f7c5419d8ad16e86",
       "packages": [
         "abbrev"
       ],
@@ -8329,7 +8329,7 @@
       "repository": "npm/agent",
       "defaultBranch": "main",
       "defaultVersion": "5.0.2",
-      "defaultCommit": "d9d4e954125022f42221f75ee55cf0856e22ea18",
+      "defaultCommit": "1725c2d87023696e76a8b0b26626205dfe0cd0b9",
       "packages": [
         "@npmcli/agent"
       ],
@@ -8470,7 +8470,7 @@
       "repository": "npm/cacache",
       "defaultBranch": "main",
       "defaultVersion": "21.0.2",
-      "defaultCommit": "b7d1b801f31cd65b760560b1f5a5505590a12a04",
+      "defaultCommit": "e518ff9fc3aea1a0f4e5fef8676f724d985583a0",
       "packages": [
         "cacache"
       ],
@@ -9137,7 +9137,7 @@
       "repository": "npm/cmd-shim",
       "defaultBranch": "main",
       "defaultVersion": "9.0.2",
-      "defaultCommit": "a777978f26ac7bdec4d774a4dd048ac4a95707f2",
+      "defaultCommit": "05919f187564377b0ba8b2e33395f905e7e097cd",
       "packages": [
         "cmd-shim"
       ],
@@ -9214,7 +9214,7 @@
       "repository": "npm/eslint-config",
       "defaultBranch": "main",
       "defaultVersion": "7.0.0",
-      "defaultCommit": "04e1be603417f31b06976d9c037fbc0cd73bbfaf",
+      "defaultCommit": "2e066c4164b868d085ed05d565b104f29f7cf7ac",
       "packages": [
         "@npmcli/eslint-config"
       ],
@@ -9284,7 +9284,7 @@
       "repository": "npm/fs",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "2cb73d2715e7c173d9d9537a4db8d25e88bb5bd1",
+      "defaultCommit": "95b0cfff986f278b7938d96b0ed6a56458cba59f",
       "packages": [
         "@npmcli/fs"
       ],
@@ -9361,7 +9361,7 @@
       "repository": "npm/git",
       "defaultBranch": "main",
       "defaultVersion": "8.0.0",
-      "defaultCommit": "1e6c8f89b712b4199df45e6a58d44a8848e75568",
+      "defaultCommit": "f07089e57fbd583c6ae46cb84531d3c2cf7d499f",
       "packages": [
         "@npmcli/git"
       ],
@@ -9438,7 +9438,7 @@
       "repository": "npm/hosted-git-info",
       "defaultBranch": "main",
       "defaultVersion": "10.1.1",
-      "defaultCommit": "95c5b00675deaca1d48786df522b7a0a98e1ff81",
+      "defaultCommit": "b7e0fb6c27f333f834ffe1cae2783d5e2a120314",
       "packages": [
         "hosted-git-info"
       ],
@@ -9515,7 +9515,7 @@
       "repository": "npm/ignore-walk",
       "defaultBranch": "main",
       "defaultVersion": "9.0.1",
-      "defaultCommit": "4748cef59f20eccc7f7d4b15f49b00cb781185a2",
+      "defaultCommit": "7016e3e0ea75251d64716e946cb86cf00a88df5c",
       "packages": [
         "ignore-walk"
       ],
@@ -9607,7 +9607,7 @@
       "repository": "npm/ini",
       "defaultBranch": "main",
       "defaultVersion": "7.0.0",
-      "defaultCommit": "32e3342dd40ba9aec50b37fe0886e6ee222669dc",
+      "defaultCommit": "d2c4dc321084d06ff31bcea34e2a44d64ec99ced",
       "packages": [
         "ini"
       ],
@@ -9684,7 +9684,7 @@
       "repository": "npm/init-package-json",
       "defaultBranch": "main",
       "defaultVersion": "9.0.1",
-      "defaultCommit": "7af08d1594b7f1e9993b4e834694aeecc8ac51d5",
+      "defaultCommit": "f80a273769d30b7f343150567068863ae6cc8bee",
       "packages": [
         "init-package-json"
       ],
@@ -9761,7 +9761,7 @@
       "repository": "npm/installed-package-contents",
       "defaultBranch": "main",
       "defaultVersion": "5.0.0",
-      "defaultCommit": "0f11bd49f57c58a33a7622d6b9894c2d12c56f7f",
+      "defaultCommit": "1e408b48118f60f04072df5defa5d43b805a25f9",
       "packages": [
         "@npmcli/installed-package-contents"
       ],
@@ -9838,7 +9838,7 @@
       "repository": "npm/json-parse-even-better-errors",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "098f9811fdcb8dd44feeedf315e4e1471c2dc85c",
+      "defaultCommit": "0bd812fbab6f1f857ca1f21477bba8a58f3b9655",
       "packages": [
         "json-parse-even-better-errors"
       ],
@@ -9915,7 +9915,7 @@
       "repository": "npm/make-fetch-happen",
       "defaultBranch": "main",
       "defaultVersion": "16.0.2",
-      "defaultCommit": "be83f178e62df719384fb191964c12a283b2d164",
+      "defaultCommit": "6f56085de21b01591e24d81bd83ac75dbd6b7623",
       "packages": [
         "make-fetch-happen"
       ],
@@ -9988,7 +9988,7 @@
       "repository": "npm/map-workspaces",
       "defaultBranch": "main",
       "defaultVersion": "6.0.1",
-      "defaultCommit": "868f3dedc44c00673a328ba0a0ffe95d55a75564",
+      "defaultCommit": "ce07a7520cfab2c2f82c0b2508b6ab3ec10f676a",
       "packages": [
         "@npmcli/map-workspaces"
       ],
@@ -10065,7 +10065,7 @@
       "repository": "npm/metavuln-calculator",
       "defaultBranch": "main",
       "defaultVersion": "10.0.1",
-      "defaultCommit": "97832255d59deac3477d8374c962435f67954ccf",
+      "defaultCommit": "705bcc2a6204ab8c3c056d39974d4e63bcd08d50",
       "packages": [
         "@npmcli/metavuln-calculator"
       ],
@@ -10142,7 +10142,7 @@
       "repository": "npm/minify-registry-metadata",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "f8affa5fc5904ebebecb629e4740d191b87bc932",
+      "defaultCommit": "fe5d3b9bec88cf321eb427225f36e31cb8885a48",
       "packages": [
         "minify-registry-metadata"
       ],
@@ -10212,7 +10212,7 @@
       "repository": "npm/minipass-fetch",
       "defaultBranch": "main",
       "defaultVersion": "6.0.1",
-      "defaultCommit": "d06c0d57d83c22eaa3bd3a4c2927b2436ad2781a",
+      "defaultCommit": "d78649615fd1d1bbc8655cef4244ffa5ec24eb8a",
       "packages": [
         "minipass-fetch"
       ],
@@ -10289,7 +10289,7 @@
       "repository": "npm/mute-stream",
       "defaultBranch": "main",
       "defaultVersion": "4.0.0",
-      "defaultCommit": "d56552813801ebcbd6014ebad5f9f4b4db8406a0",
+      "defaultCommit": "70440d59ee7075726347f47af49fca48e0869679",
       "packages": [
         "mute-stream"
       ],
@@ -10366,7 +10366,7 @@
       "repository": "npm/name-from-folder",
       "defaultBranch": "main",
       "defaultVersion": "5.0.0",
-      "defaultCommit": "9ef35ff768c96b9ca5ccf830ed85d4ea616a573b",
+      "defaultCommit": "84b5b6466d45b4b6d526e832bd6ec1ff359b66f0",
       "packages": [
         "@npmcli/name-from-folder"
       ],
@@ -10443,7 +10443,7 @@
       "repository": "npm/node-gyp",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "14837dfedb69b81b962974dafdd02360ed669ab8",
+      "defaultCommit": "b2147c29f23bef8c4ae43241b490bb6819b7ea98",
       "packages": [
         "@npmcli/node-gyp"
       ],
@@ -10520,7 +10520,7 @@
       "repository": "npm/node-semver",
       "defaultBranch": "main",
       "defaultVersion": "7.8.6",
-      "defaultCommit": "baa8b91bf035da7d3e88631a8bbaee067c9c5f5a",
+      "defaultCommit": "b475a28147da664faa92d80c9cae96e793fe841a",
       "packages": [
         "semver"
       ],
@@ -10652,7 +10652,7 @@
       "repository": "npm/node-which",
       "defaultBranch": "main",
       "defaultVersion": "7.0.0",
-      "defaultCommit": "92e5fcee8b99c6bad4c3fa8fb209c5b470a78197",
+      "defaultCommit": "e8abe3eae5513163aff5178174013b552ede8889",
       "packages": [
         "which"
       ],
@@ -10815,7 +10815,7 @@
       "repository": "npm/nopt",
       "defaultBranch": "main",
       "defaultVersion": "10.0.1",
-      "defaultCommit": "f4cdfbe8c25c98a8b5e63bb213886f30e1b3052b",
+      "defaultCommit": "f9e8fb5cd0253ef5fbc8d8631763fd23a01506c7",
       "packages": [
         "nopt"
       ],
@@ -10892,7 +10892,7 @@
       "repository": "npm/normalize-package-data",
       "defaultBranch": "main",
       "defaultVersion": "9.0.0",
-      "defaultCommit": "ba617f204f04a70c4783039acff9201697f08ebc",
+      "defaultCommit": "d17d61e0b86039b811a5c52b16f703d1f236fd01",
       "packages": [
         "normalize-package-data"
       ],
@@ -10930,7 +10930,7 @@
       "repository": "npm/npm-audit-report",
       "defaultBranch": "main",
       "defaultVersion": "8.0.0",
-      "defaultCommit": "f4712122018e0ada1ea1086ef9c7273c8fd729f8",
+      "defaultCommit": "0f56aee9309b8e1266dc3204349f66857937d1b9",
       "packages": [
         "npm-audit-report"
       ],
@@ -11007,7 +11007,7 @@
       "repository": "npm/npm-bundled",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "655e28a493b6cc0d6fd70793bd95b91df1d186a6",
+      "defaultCommit": "4c1e85183e4d81437957f2d7a8ea4b88a0d17bc8",
       "packages": [
         "npm-bundled"
       ],
@@ -11084,7 +11084,7 @@
       "repository": "npm/npm-install-checks",
       "defaultBranch": "main",
       "defaultVersion": "9.0.0",
-      "defaultCommit": "7bbe9e9074ded91fa110280364fec5377cb032dd",
+      "defaultCommit": "25a9399873878c2a7d7a185ad2389a086e8ea827",
       "packages": [
         "npm-install-checks"
       ],
@@ -11161,7 +11161,7 @@
       "repository": "npm/npm-normalize-package-bin",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "0f1a7690d9b9ae08eca8cd15b62c03794b05e4db",
+      "defaultCommit": "d6c84b6303c2cb97905602cf7b77cea4712be080",
       "packages": [
         "npm-normalize-package-bin"
       ],
@@ -11240,7 +11240,7 @@
       "repository": "npm/npm-package-arg",
       "defaultBranch": "main",
       "defaultVersion": "14.0.0",
-      "defaultCommit": "9aed81a0a0fa128ea1d544b4f60160bfd24a8075",
+      "defaultCommit": "dcb17256b058eb3cdcccf84ac08575c70e8b1bf3",
       "packages": [
         "npm-package-arg"
       ],
@@ -11317,7 +11317,7 @@
       "repository": "npm/npm-packlist",
       "defaultBranch": "main",
       "defaultVersion": "11.3.2",
-      "defaultCommit": "1f3acacc6e2529e33394c826639bb29cb65752da",
+      "defaultCommit": "dfc2bf4babb755c42521fa70ea7697f40422cca5",
       "packages": [
         "npm-packlist"
       ],
@@ -11394,7 +11394,7 @@
       "repository": "npm/npm-pick-manifest",
       "defaultBranch": "main",
       "defaultVersion": "12.0.0",
-      "defaultCommit": "7bc108b9d02032a38f1caffd742cda2fec9d576b",
+      "defaultCommit": "1e7ac41ee5d0f5e2e6352b9c3469c709a42ddcdd",
       "packages": [
         "npm-pick-manifest"
       ],
@@ -11471,7 +11471,7 @@
       "repository": "npm/npm-profile",
       "defaultBranch": "main",
       "defaultVersion": "13.0.2",
-      "defaultCommit": "18b5cda57c5e121a5c74d4e460eec84c077b1a19",
+      "defaultCommit": "d9fd5406bc52db66b9d8e2adb414e31ac4081735",
       "packages": [
         "npm-profile"
       ],
@@ -11544,7 +11544,7 @@
       "repository": "npm/npm-registry-fetch",
       "defaultBranch": "main",
       "defaultVersion": "20.0.2",
-      "defaultCommit": "e6f5a344de05ef05848a3e04fbb20f1f893b8fd7",
+      "defaultCommit": "3fe883ffc623a504cd082116d16131a19127f205",
       "packages": [
         "npm-registry-fetch"
       ],
@@ -11621,7 +11621,7 @@
       "repository": "npm/npm-user-validate",
       "defaultBranch": "main",
       "defaultVersion": "5.0.0",
-      "defaultCommit": "fa288574abb04325cbb93566429fe62e7e59d2fb",
+      "defaultCommit": "1700c30dc8802fc2474bc8d7d8665d12d00473e4",
       "packages": [
         "npm-user-validate"
       ],
@@ -11698,7 +11698,7 @@
       "repository": "npm/package-json",
       "defaultBranch": "main",
       "defaultVersion": "8.0.1",
-      "defaultCommit": "a26d861bb14bd593bd2ce70d779503c455d8471f",
+      "defaultCommit": "4ee2d121cab54ba2ff8fd36851fdffeb565b21ec",
       "packages": [
         "@npmcli/package-json"
       ],
@@ -11775,7 +11775,7 @@
       "repository": "npm/pacote",
       "defaultBranch": "main",
       "defaultVersion": "22.0.2",
-      "defaultCommit": "dc17525b49d21baf9944679f36d20d096a9a0dfa",
+      "defaultCommit": "b7c79ccaf2e7b29d4bdf85acf7ca073fb691f150",
       "packages": [
         "pacote"
       ],
@@ -11859,7 +11859,7 @@
       "repository": "npm/parse-conflict-json",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "83170add24472ed9af3bc0adccfb82470d5bad1a",
+      "defaultCommit": "87015df49c2d01d34da9964e61799061193d5486",
       "packages": [
         "parse-conflict-json"
       ],
@@ -11936,7 +11936,7 @@
       "repository": "npm/proc-log",
       "defaultBranch": "main",
       "defaultVersion": "7.0.0",
-      "defaultCommit": "e068c8644b37dfe542b3ff9abd07b14bfc3ad5d1",
+      "defaultCommit": "6040944d3a4a5df9efabb951a0c43ef1ddb85e95",
       "packages": [
         "proc-log"
       ],
@@ -12013,7 +12013,7 @@
       "repository": "npm/proggy",
       "defaultBranch": "main",
       "defaultVersion": "5.0.0",
-      "defaultCommit": "d6e3ecd450335e44a523ff778a3b842c603f6cf0",
+      "defaultCommit": "b3b36ea31993f4b1211c3fd4f4f6ca03264ac2b3",
       "packages": [
         "proggy"
       ],
@@ -12088,7 +12088,7 @@
       "repository": "npm/promise-spawn",
       "defaultBranch": "main",
       "defaultVersion": "10.0.2",
-      "defaultCommit": "908839d6b82a8d81bc190acf217b0e6bc383db37",
+      "defaultCommit": "e0f95333d576f04e80cf9d5b92aab4f771ed4cf3",
       "packages": [
         "@npmcli/promise-spawn"
       ],
@@ -12156,7 +12156,7 @@
       "repository": "npm/promzard",
       "defaultBranch": "main",
       "defaultVersion": "4.0.0",
-      "defaultCommit": "6a7a60ced25a9ad983ea79ceb71c47a88a9688ab",
+      "defaultCommit": "0eb1a02e014bd058f23a0b35243d5b2fc32796a4",
       "packages": [
         "promzard"
       ],
@@ -12233,7 +12233,7 @@
       "repository": "npm/query",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "8b822e8ccbdd9c036367570cc5492276ec0e8e6f",
+      "defaultCommit": "a6fd3d457bd1e92afca902f6c8647d55725dcba6",
       "packages": [
         "@npmcli/query"
       ],
@@ -12308,7 +12308,7 @@
       "repository": "npm/read",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "c08af8400157020135b3891e76b8c72c59a85d7c",
+      "defaultCommit": "1cd40327cd17619b346c540d4e421ed58bcc30e2",
       "packages": [
         "read"
       ],
@@ -12385,7 +12385,7 @@
       "repository": "npm/read-cmd-shim",
       "defaultBranch": "main",
       "defaultVersion": "7.0.1",
-      "defaultCommit": "da59c6168645d06d53cd44142e077042cbda50f0",
+      "defaultCommit": "f442d28016404641e4734bd317455ea7202cb0aa",
       "packages": [
         "read-cmd-shim"
       ],
@@ -12462,7 +12462,7 @@
       "repository": "npm/read-package-json-fast",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "6636c8f12d6fac30413c7550e8d4f6ea28121151",
+      "defaultCommit": "b9c796ee2cfab62d09090beafb58ec2d2d41ea2e",
       "packages": [
         "read-package-json-fast"
       ],
@@ -12500,7 +12500,7 @@
       "repository": "npm/redact",
       "defaultBranch": "main",
       "defaultVersion": "5.0.0",
-      "defaultCommit": "6bb796b9359ad5f664dd8511023ecc3381ed4c68",
+      "defaultCommit": "895c3bba8047b078cbcfb7226ff7d0004d1bb161",
       "packages": [
         "@npmcli/redact"
       ],
@@ -12654,7 +12654,7 @@
       "repository": "npm/ssri",
       "defaultBranch": "main",
       "defaultVersion": "14.0.0",
-      "defaultCommit": "5c0199dfea1f55da44e767bd06c97849b4c7a497",
+      "defaultCommit": "8aa091148bda88a0904326cf311b94e8f369ed17",
       "packages": [
         "ssri"
       ],
@@ -12730,8 +12730,8 @@
     {
       "repository": "npm/template-oss",
       "defaultBranch": "main",
-      "defaultVersion": "5.3.0",
-      "defaultCommit": "4262547b7614c4c9d9ff04b227dd7d69f1624e16",
+      "defaultVersion": "5.4.0",
+      "defaultCommit": "1c7a544ab71cf0b0948d5689bac6b46143d5f116",
       "packages": [
         "@npmcli/template-oss"
       ],
@@ -12792,7 +12792,7 @@
                 "locations": [
                   "node_modules/@npmcli/template-oss"
                 ],
-                "behindPublished": false
+                "behindPublished": true
               }
             ]
           }
@@ -12803,7 +12803,7 @@
       "repository": "npm/unique-filename",
       "defaultBranch": "main",
       "defaultVersion": "6.0.0",
-      "defaultCommit": "4589e8b7d10ae5419cd9e7651e863a93f97f826b",
+      "defaultCommit": "039790e57ca75cc85d1929b18d8961e9a26acd2e",
       "packages": [
         "unique-filename"
       ],
@@ -12841,7 +12841,7 @@
       "repository": "npm/unique-slug",
       "defaultBranch": "main",
       "defaultVersion": "7.0.0",
-      "defaultCommit": "d2400991841aac46ddb4c99b040fe2b0019a388a",
+      "defaultCommit": "bd5f176a807402608a51344738c949cfef762e96",
       "packages": [
         "unique-slug"
       ],
@@ -12879,7 +12879,7 @@
       "repository": "npm/validate-npm-package-name",
       "defaultBranch": "main",
       "defaultVersion": "8.0.0",
-      "defaultCommit": "78b586132684c9bef3448083ad54f4899b5a931f",
+      "defaultCommit": "d67c1c7f78fddc0dfa4f46a3278f559cc7426304",
       "packages": [
         "validate-npm-package-name"
       ],
@@ -12956,7 +12956,7 @@
       "repository": "npm/write-file-atomic",
       "defaultBranch": "main",
       "defaultVersion": "8.0.0",
-      "defaultCommit": "17c2720d5679bb84a83d5a417d963179e101a2f2",
+      "defaultCommit": "edc45e04b3a963740b019449db8c05ecb054c9c7",
       "packages": [
         "write-file-atomic"
       ],
@@ -13086,9 +13086,9 @@
     "packageBranchRows": 189,
     "requiredExistingRepositoryBranches": 61,
     "missingPackageMajorLines": 94,
-    "integrationCellsBehindPublished": 21
+    "integrationCellsBehindPublished": 22
   },
-  "analyzedAt": "2026-12-17T12:35:52.887Z",
+  "analyzedAt": "2026-12-18T12:36:31.607Z",
   "scope": {
     "excludeTemplateOssOnlyTransitives": true,
     "excludedTraversalPackage": "@npmcli/template-oss",
@@ -13126,12 +13126,104 @@
   },
   "checks": {
     "status": "complete",
-    "checkedAt": "2026-12-17T12:35:52.887Z",
+    "checkedAt": "2026-12-18T12:36:31.607Z",
     "branches": {
       "npm/abbrev-js:main": {
         "repository": "npm/abbrev-js",
         "branch": "main",
-        "commit": "1e7fd033fc98bfb29bf80f32950efc48b3b6c6ff",
+        "commit": "22edfc589d3db35d54103e15f7c5419d8ad16e86",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/agent:main": {
+        "repository": "npm/agent",
+        "branch": "main",
+        "commit": "1725c2d87023696e76a8b0b26626205dfe0cd0b9",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -13218,108 +13310,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/agent:main": {
-        "repository": "npm/agent",
-        "branch": "main",
-        "commit": "d9d4e954125022f42221f75ee55cf0856e22ea18",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/agent:release/v4": {
         "repository": "npm/agent",
         "branch": "release/v4",
-        "commit": "d2fd952a53dc9b693f0045aed01b1f705134dd5c",
+        "commit": "ab50bfe72984faf25d28b5b1cc7d41739b2758d3",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 24,
+            "totalCount": 25,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -13367,7 +13367,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 18
+                "count": 19
               },
               {
                 "state": "TIMED_OUT",
@@ -13402,7 +13402,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/bin-links:main": {
         "repository": "npm/bin-links",
@@ -13494,16 +13494,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/bin-links:release/v6": {
         "repository": "npm/bin-links",
         "branch": "release/v6",
-        "commit": "cc2c1f23fa8737924ab9cd9b2c1e507b528f3cfd",
+        "commit": "70b1274b19a5d0bb0c60dc6544506ba62264e592",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 19,
+            "totalCount": 20,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -13551,7 +13551,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 13
+                "count": 14
               },
               {
                 "state": "TIMED_OUT",
@@ -13586,16 +13586,108 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/bin-links:release/v5": {
         "repository": "npm/bin-links",
         "branch": "release/v5",
-        "commit": "ea85b2186f429e16214ef86db32bd4cd657dc959",
+        "commit": "52b76ac73d00a48e16e7126231a1df147f11af41",
+        "rollup": {
+          "state": "FAILURE",
+          "contexts": {
+            "totalCount": 24,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 1
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 17
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/cacache:main": {
+        "repository": "npm/cacache",
+        "branch": "main",
+        "commit": "e518ff9fc3aea1a0f4e5fef8676f724d985583a0",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 19,
+            "totalCount": 22,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -13631,7 +13723,7 @@
               },
               {
                 "state": "SKIPPED",
-                "count": 3
+                "count": 6
               },
               {
                 "state": "STALE",
@@ -13678,99 +13770,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/cacache:main": {
-        "repository": "npm/cacache",
-        "branch": "main",
-        "commit": "b7d1b801f31cd65b760560b1f5a5505590a12a04",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 21,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 15
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/cli:latest": {
         "repository": "npm/cli",
@@ -13862,7 +13862,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/cli:release/v11": {
         "repository": "npm/cli",
@@ -13954,7 +13954,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/cli:release/v10": {
         "repository": "npm/cli",
@@ -14046,16 +14046,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/cmd-shim:main": {
         "repository": "npm/cmd-shim",
         "branch": "main",
-        "commit": "a777978f26ac7bdec4d774a4dd048ac4a95707f2",
+        "commit": "05919f187564377b0ba8b2e33395f905e7e097cd",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 27,
+            "totalCount": 28,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -14103,7 +14103,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 21
+                "count": 22
               },
               {
                 "state": "TIMED_OUT",
@@ -14138,12 +14138,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/eslint-config:main": {
         "repository": "npm/eslint-config",
         "branch": "main",
-        "commit": "04e1be603417f31b06976d9c037fbc0cd73bbfaf",
+        "commit": "2e066c4164b868d085ed05d565b104f29f7cf7ac",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -14230,12 +14230,932 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/fs:main": {
         "repository": "npm/fs",
         "branch": "main",
-        "commit": "2cb73d2715e7c173d9d9537a4db8d25e88bb5bd1",
+        "commit": "95b0cfff986f278b7938d96b0ed6a56458cba59f",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/git:main": {
+        "repository": "npm/git",
+        "branch": "main",
+        "commit": "f07089e57fbd583c6ae46cb84531d3c2cf7d499f",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/hosted-git-info:main": {
+        "repository": "npm/hosted-git-info",
+        "branch": "main",
+        "commit": "b7e0fb6c27f333f834ffe1cae2783d5e2a120314",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 46,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 3
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 43
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/ignore-walk:main": {
+        "repository": "npm/ignore-walk",
+        "branch": "main",
+        "commit": "7016e3e0ea75251d64716e946cb86cf00a88df5c",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/ini:main": {
+        "repository": "npm/ini",
+        "branch": "main",
+        "commit": "d2c4dc321084d06ff31bcea34e2a44d64ec99ced",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/init-package-json:main": {
+        "repository": "npm/init-package-json",
+        "branch": "main",
+        "commit": "f80a273769d30b7f343150567068863ae6cc8bee",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/installed-package-contents:main": {
+        "repository": "npm/installed-package-contents",
+        "branch": "main",
+        "commit": "1e408b48118f60f04072df5defa5d43b805a25f9",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/json-parse-even-better-errors:main": {
+        "repository": "npm/json-parse-even-better-errors",
+        "branch": "main",
+        "commit": "0bd812fbab6f1f857ca1f21477bba8a58f3b9655",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/make-fetch-happen:main": {
+        "repository": "npm/make-fetch-happen",
+        "branch": "main",
+        "commit": "6f56085de21b01591e24d81bd83ac75dbd6b7623",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/make-fetch-happen:release/v15": {
+        "repository": "npm/make-fetch-happen",
+        "branch": "release/v15",
+        "commit": "89fe0a6b8d0d7bf25bcc37de4dea426070a47aca",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/map-workspaces:main": {
+        "repository": "npm/map-workspaces",
+        "branch": "main",
+        "commit": "ce07a7520cfab2c2f82c0b2508b6ab3ec10f676a",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -14322,936 +15242,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/git:main": {
-        "repository": "npm/git",
-        "branch": "main",
-        "commit": "1e6c8f89b712b4199df45e6a58d44a8848e75568",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/hosted-git-info:main": {
-        "repository": "npm/hosted-git-info",
-        "branch": "main",
-        "commit": "95c5b00675deaca1d48786df522b7a0a98e1ff81",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 45,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 3
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 42
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/ignore-walk:main": {
-        "repository": "npm/ignore-walk",
-        "branch": "main",
-        "commit": "4748cef59f20eccc7f7d4b15f49b00cb781185a2",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 28,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 22
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/ini:main": {
-        "repository": "npm/ini",
-        "branch": "main",
-        "commit": "32e3342dd40ba9aec50b37fe0886e6ee222669dc",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/init-package-json:main": {
-        "repository": "npm/init-package-json",
-        "branch": "main",
-        "commit": "7af08d1594b7f1e9993b4e834694aeecc8ac51d5",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/installed-package-contents:main": {
-        "repository": "npm/installed-package-contents",
-        "branch": "main",
-        "commit": "0f11bd49f57c58a33a7622d6b9894c2d12c56f7f",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 29,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 23
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/json-parse-even-better-errors:main": {
-        "repository": "npm/json-parse-even-better-errors",
-        "branch": "main",
-        "commit": "098f9811fdcb8dd44feeedf315e4e1471c2dc85c",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 29,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 23
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/make-fetch-happen:main": {
-        "repository": "npm/make-fetch-happen",
-        "branch": "main",
-        "commit": "be83f178e62df719384fb191964c12a283b2d164",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/make-fetch-happen:release/v15": {
-        "repository": "npm/make-fetch-happen",
-        "branch": "release/v15",
-        "commit": "b56b98f7a48bdb360cef0a1df9f4f80e142e3124",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/map-workspaces:main": {
-        "repository": "npm/map-workspaces",
-        "branch": "main",
-        "commit": "868f3dedc44c00673a328ba0a0ffe95d55a75564",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 28,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 22
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/metavuln-calculator:main": {
         "repository": "npm/metavuln-calculator",
         "branch": "main",
-        "commit": "97832255d59deac3477d8374c962435f67954ccf",
+        "commit": "705bcc2a6204ab8c3c056d39974d4e63bcd08d50",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 28,
+            "totalCount": 29,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -15299,7 +15299,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 22
+                "count": 23
               },
               {
                 "state": "TIMED_OUT",
@@ -15334,12 +15334,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/minify-registry-metadata:main": {
         "repository": "npm/minify-registry-metadata",
         "branch": "main",
-        "commit": "f8affa5fc5904ebebecb629e4740d191b87bc932",
+        "commit": "fe5d3b9bec88cf321eb427225f36e31cb8885a48",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -15426,104 +15426,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/minipass-fetch:main": {
         "repository": "npm/minipass-fetch",
         "branch": "main",
-        "commit": "d06c0d57d83c22eaa3bd3a4c2927b2436ad2781a",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/mute-stream:main": {
-        "repository": "npm/mute-stream",
-        "branch": "main",
-        "commit": "d56552813801ebcbd6014ebad5f9f4b4db8406a0",
+        "commit": "d78649615fd1d1bbc8655cef4244ffa5ec24eb8a",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -15610,12 +15518,104 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/mute-stream:main": {
+        "repository": "npm/mute-stream",
+        "branch": "main",
+        "commit": "70440d59ee7075726347f47af49fca48e0869679",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/name-from-folder:main": {
         "repository": "npm/name-from-folder",
         "branch": "main",
-        "commit": "9ef35ff768c96b9ca5ccf830ed85d4ea616a573b",
+        "commit": "84b5b6466d45b4b6d526e832bd6ec1ff359b66f0",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -15702,12 +15702,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/node-gyp:main": {
         "repository": "npm/node-gyp",
         "branch": "main",
-        "commit": "14837dfedb69b81b962974dafdd02360ed669ab8",
+        "commit": "b2147c29f23bef8c4ae43241b490bb6819b7ea98",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -15794,16 +15794,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/node-semver:main": {
         "repository": "npm/node-semver",
         "branch": "main",
-        "commit": "baa8b91bf035da7d3e88631a8bbaee067c9c5f5a",
+        "commit": "b475a28147da664faa92d80c9cae96e793fe841a",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 39,
+            "totalCount": 40,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -15851,7 +15851,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 33
+                "count": 34
               },
               {
                 "state": "TIMED_OUT",
@@ -15886,12 +15886,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/node-semver:release/v6": {
         "repository": "npm/node-semver",
         "branch": "release/v6",
-        "commit": "ec0d784b62ac7930f98c96d411494b8ea5c0ba81",
+        "commit": "19bdfc5dc5b7d5cb36f36612b881d3f475f6b348",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -15978,16 +15978,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/node-which:main": {
         "repository": "npm/node-which",
         "branch": "main",
-        "commit": "92e5fcee8b99c6bad4c3fa8fb209c5b470a78197",
+        "commit": "e8abe3eae5513163aff5178174013b552ede8889",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 27,
+            "totalCount": 28,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -16035,7 +16035,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 21
+                "count": 22
               },
               {
                 "state": "TIMED_OUT",
@@ -16070,16 +16070,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/nopt:main": {
         "repository": "npm/nopt",
         "branch": "main",
-        "commit": "f4cdfbe8c25c98a8b5e63bb213886f30e1b3052b",
+        "commit": "f9e8fb5cd0253ef5fbc8d8631763fd23a01506c7",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 21,
+            "totalCount": 22,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -16127,7 +16127,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 15
+                "count": 16
               },
               {
                 "state": "TIMED_OUT",
@@ -16162,16 +16162,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/normalize-package-data:main": {
         "repository": "npm/normalize-package-data",
         "branch": "main",
-        "commit": "ba617f204f04a70c4783039acff9201697f08ebc",
+        "commit": "d17d61e0b86039b811a5c52b16f703d1f236fd01",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 27,
+            "totalCount": 28,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -16219,7 +16219,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 21
+                "count": 22
               },
               {
                 "state": "TIMED_OUT",
@@ -16254,12 +16254,196 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/npm-audit-report:main": {
         "repository": "npm/npm-audit-report",
         "branch": "main",
-        "commit": "f4712122018e0ada1ea1086ef9c7273c8fd729f8",
+        "commit": "0f56aee9309b8e1266dc3204349f66857937d1b9",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/npm-bundled:main": {
+        "repository": "npm/npm-bundled",
+        "branch": "main",
+        "commit": "4c1e85183e4d81437957f2d7a8ea4b88a0d17bc8",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/npm-install-checks:main": {
+        "repository": "npm/npm-install-checks",
+        "branch": "main",
+        "commit": "25a9399873878c2a7d7a185ad2389a086e8ea827",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -16346,196 +16530,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/npm-bundled:main": {
-        "repository": "npm/npm-bundled",
-        "branch": "main",
-        "commit": "655e28a493b6cc0d6fd70793bd95b91df1d186a6",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 29,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 23
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/npm-install-checks:main": {
-        "repository": "npm/npm-install-checks",
-        "branch": "main",
-        "commit": "7bbe9e9074ded91fa110280364fec5377cb032dd",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 28,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 22
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/npm-normalize-package-bin:main": {
         "repository": "npm/npm-normalize-package-bin",
         "branch": "main",
-        "commit": "0f1a7690d9b9ae08eca8cd15b62c03794b05e4db",
+        "commit": "d6c84b6303c2cb97905602cf7b77cea4712be080",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -16622,16 +16622,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/npm-package-arg:main": {
         "repository": "npm/npm-package-arg",
         "branch": "main",
-        "commit": "9aed81a0a0fa128ea1d544b4f60160bfd24a8075",
+        "commit": "dcb17256b058eb3cdcccf84ac08575c70e8b1bf3",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 45,
+            "totalCount": 46,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -16679,7 +16679,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 42
+                "count": 43
               },
               {
                 "state": "TIMED_OUT",
@@ -16714,16 +16714,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/npm-packlist:main": {
         "repository": "npm/npm-packlist",
         "branch": "main",
-        "commit": "1f3acacc6e2529e33394c826639bb29cb65752da",
+        "commit": "dfc2bf4babb755c42521fa70ea7697f40422cca5",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 27,
+            "totalCount": 28,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -16771,7 +16771,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 21
+                "count": 22
               },
               {
                 "state": "TIMED_OUT",
@@ -16806,12 +16806,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/npm-pick-manifest:main": {
         "repository": "npm/npm-pick-manifest",
         "branch": "main",
-        "commit": "7bc108b9d02032a38f1caffd742cda2fec9d576b",
+        "commit": "1e7ac41ee5d0f5e2e6352b9c3469c709a42ddcdd",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -16898,288 +16898,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/npm-profile:main": {
         "repository": "npm/npm-profile",
         "branch": "main",
-        "commit": "18b5cda57c5e121a5c74d4e460eec84c077b1a19",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 28,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 22
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/npm-profile:release/v12": {
-        "repository": "npm/npm-profile",
-        "branch": "release/v12",
-        "commit": "8c0c0f4dd365167d4f4418bf1a056c22e008c4f0",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 28,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 22
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/npm-registry-fetch:main": {
-        "repository": "npm/npm-registry-fetch",
-        "branch": "main",
-        "commit": "e6f5a344de05ef05848a3e04fbb20f1f893b8fd7",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/npm-user-validate:main": {
-        "repository": "npm/npm-user-validate",
-        "branch": "main",
-        "commit": "fa288574abb04325cbb93566429fe62e7e59d2fb",
+        "commit": "d9fd5406bc52db66b9d8e2adb414e31ac4081735",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -17266,16 +16990,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
-      "npm/package-json:main": {
-        "repository": "npm/package-json",
-        "branch": "main",
-        "commit": "a26d861bb14bd593bd2ce70d779503c455d8471f",
+      "npm/npm-profile:release/v12": {
+        "repository": "npm/npm-profile",
+        "branch": "release/v12",
+        "commit": "4623ddf626951fb9987c782353e8a1106b8a7bb5",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 27,
+            "totalCount": 29,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -17323,7 +17047,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 21
+                "count": 23
               },
               {
                 "state": "TIMED_OUT",
@@ -17358,16 +17082,292 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/npm-registry-fetch:main": {
+        "repository": "npm/npm-registry-fetch",
+        "branch": "main",
+        "commit": "3fe883ffc623a504cd082116d16131a19127f205",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/npm-user-validate:main": {
+        "repository": "npm/npm-user-validate",
+        "branch": "main",
+        "commit": "1700c30dc8802fc2474bc8d7d8665d12d00473e4",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/package-json:main": {
+        "repository": "npm/package-json",
+        "branch": "main",
+        "commit": "4ee2d121cab54ba2ff8fd36851fdffeb565b21ec",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/pacote:main": {
         "repository": "npm/pacote",
         "branch": "main",
-        "commit": "dc17525b49d21baf9944679f36d20d096a9a0dfa",
+        "commit": "b7c79ccaf2e7b29d4bdf85acf7ca073fb691f150",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 33,
+            "totalCount": 34,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -17415,7 +17415,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 30
+                "count": 31
               },
               {
                 "state": "TIMED_OUT",
@@ -17450,7 +17450,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/pacote:release/v21": {
         "repository": "npm/pacote",
@@ -17542,16 +17542,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/pacote:release/v20": {
         "repository": "npm/pacote",
         "branch": "release/v20",
-        "commit": "722a9924c9bd0dbd28dfecb4b9568aa52fc4b912",
+        "commit": "eeb96b687ecf7c90608f502942d49bcea04c8dbe",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 23,
+            "totalCount": 24,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -17599,7 +17599,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 17
+                "count": 18
               },
               {
                 "state": "TIMED_OUT",
@@ -17634,16 +17634,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/pacote:release/v19": {
         "repository": "npm/pacote",
         "branch": "release/v19",
-        "commit": "012063dfb046ae8482ffeccb19eb47205292deb9",
+        "commit": "2168b09e4a08f7d9d8008427be9b2c6437b80e9a",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 37,
+            "totalCount": 38,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -17691,7 +17691,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 34
+                "count": 35
               },
               {
                 "state": "TIMED_OUT",
@@ -17726,12 +17726,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/parse-conflict-json:main": {
         "repository": "npm/parse-conflict-json",
         "branch": "main",
-        "commit": "83170add24472ed9af3bc0adccfb82470d5bad1a",
+        "commit": "87015df49c2d01d34da9964e61799061193d5486",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -17818,12 +17818,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/proc-log:main": {
         "repository": "npm/proc-log",
         "branch": "main",
-        "commit": "e068c8644b37dfe542b3ff9abd07b14bfc3ad5d1",
+        "commit": "6040944d3a4a5df9efabb951a0c43ef1ddb85e95",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -17910,12 +17910,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/proggy:main": {
         "repository": "npm/proggy",
         "branch": "main",
-        "commit": "d6e3ecd450335e44a523ff778a3b842c603f6cf0",
+        "commit": "b3b36ea31993f4b1211c3fd4f4f6ca03264ac2b3",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -18002,12 +18002,196 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/promise-spawn:main": {
         "repository": "npm/promise-spawn",
         "branch": "main",
-        "commit": "908839d6b82a8d81bc190acf217b0e6bc383db37",
+        "commit": "e0f95333d576f04e80cf9d5b92aab4f771ed4cf3",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/promise-spawn:release/v9": {
+        "repository": "npm/promise-spawn",
+        "branch": "release/v9",
+        "commit": "010427ad59e795e617c83941c984b51b4667ea1d",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/promise-spawn:release/v8": {
+        "repository": "npm/promise-spawn",
+        "branch": "release/v8",
+        "commit": "6c1ed487c0ad8256b1723eaa779e3dbaa779c2be",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -18047,190 +18231,6 @@
               },
               {
                 "state": "SKIPPED",
-                "count": 3
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 29
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/promise-spawn:release/v9": {
-        "repository": "npm/promise-spawn",
-        "branch": "release/v9",
-        "commit": "56d1c71a483cb0a2f466bc398e9ba3eac28aeda1",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 28,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 3
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 25
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/promise-spawn:release/v8": {
-        "repository": "npm/promise-spawn",
-        "branch": "release/v8",
-        "commit": "5f5e8909914e7c084005aabe12d3302bdcec9eb9",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 31,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
                 "count": 6
               },
               {
@@ -18243,7 +18243,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 25
+                "count": 26
               },
               {
                 "state": "TIMED_OUT",
@@ -18278,12 +18278,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/promzard:main": {
         "repository": "npm/promzard",
         "branch": "main",
-        "commit": "6a7a60ced25a9ad983ea79ceb71c47a88a9688ab",
+        "commit": "0eb1a02e014bd058f23a0b35243d5b2fc32796a4",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -18370,16 +18370,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/query:main": {
         "repository": "npm/query",
         "branch": "main",
-        "commit": "8b822e8ccbdd9c036367570cc5492276ec0e8e6f",
+        "commit": "a6fd3d457bd1e92afca902f6c8647d55725dcba6",
         "rollup": {
-          "state": "SUCCESS",
+          "state": "FAILURE",
           "contexts": {
-            "totalCount": 46,
+            "totalCount": 49,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -18395,7 +18395,7 @@
               },
               {
                 "state": "FAILURE",
-                "count": 0
+                "count": 1
               },
               {
                 "state": "IN_PROGRESS",
@@ -18427,7 +18427,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 43
+                "count": 45
               },
               {
                 "state": "TIMED_OUT",
@@ -18462,16 +18462,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/read:main": {
         "repository": "npm/read",
         "branch": "main",
-        "commit": "c08af8400157020135b3891e76b8c72c59a85d7c",
+        "commit": "1cd40327cd17619b346c540d4e421ed58bcc30e2",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 27,
+            "totalCount": 28,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -18519,7 +18519,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 21
+                "count": 22
               },
               {
                 "state": "TIMED_OUT",
@@ -18554,16 +18554,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/read-cmd-shim:main": {
         "repository": "npm/read-cmd-shim",
         "branch": "main",
-        "commit": "da59c6168645d06d53cd44142e077042cbda50f0",
+        "commit": "f442d28016404641e4734bd317455ea7202cb0aa",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 28,
+            "totalCount": 29,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -18611,7 +18611,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 22
+                "count": 23
               },
               {
                 "state": "TIMED_OUT",
@@ -18646,16 +18646,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/read-package-json-fast:main": {
         "repository": "npm/read-package-json-fast",
         "branch": "main",
-        "commit": "6636c8f12d6fac30413c7550e8d4f6ea28121151",
+        "commit": "b9c796ee2cfab62d09090beafb58ec2d2d41ea2e",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 31,
+            "totalCount": 29,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -18703,7 +18703,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 25
+                "count": 23
               },
               {
                 "state": "TIMED_OUT",
@@ -18738,16 +18738,16 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/redact:main": {
         "repository": "npm/redact",
         "branch": "main",
-        "commit": "6bb796b9359ad5f664dd8511023ecc3381ed4c68",
+        "commit": "895c3bba8047b078cbcfb7226ff7d0004d1bb161",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
-            "totalCount": 28,
+            "totalCount": 29,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -18795,7 +18795,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 22
+                "count": 23
               },
               {
                 "state": "TIMED_OUT",
@@ -18830,7 +18830,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/run-script:main": {
         "repository": "npm/run-script",
@@ -18922,288 +18922,12 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/ssri:main": {
         "repository": "npm/ssri",
         "branch": "main",
-        "commit": "5c0199dfea1f55da44e767bd06c97849b4c7a497",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 21
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/template-oss:main": {
-        "repository": "npm/template-oss",
-        "branch": "main",
-        "commit": "4262547b7614c4c9d9ff04b227dd7d69f1624e16",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 27,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 3
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 24
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/unique-filename:main": {
-        "repository": "npm/unique-filename",
-        "branch": "main",
-        "commit": "4589e8b7d10ae5419cd9e7651e863a93f97f826b",
-        "rollup": {
-          "state": "SUCCESS",
-          "contexts": {
-            "totalCount": 29,
-            "checkRunCountsByState": [
-              {
-                "state": "ACTION_REQUIRED",
-                "count": 0
-              },
-              {
-                "state": "CANCELLED",
-                "count": 0
-              },
-              {
-                "state": "COMPLETED",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "IN_PROGRESS",
-                "count": 0
-              },
-              {
-                "state": "NEUTRAL",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "QUEUED",
-                "count": 0
-              },
-              {
-                "state": "SKIPPED",
-                "count": 6
-              },
-              {
-                "state": "STALE",
-                "count": 0
-              },
-              {
-                "state": "STARTUP_FAILURE",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 23
-              },
-              {
-                "state": "TIMED_OUT",
-                "count": 0
-              },
-              {
-                "state": "WAITING",
-                "count": 0
-              }
-            ],
-            "statusContextCountsByState": [
-              {
-                "state": "EXPECTED",
-                "count": 0
-              },
-              {
-                "state": "ERROR",
-                "count": 0
-              },
-              {
-                "state": "FAILURE",
-                "count": 0
-              },
-              {
-                "state": "PENDING",
-                "count": 0
-              },
-              {
-                "state": "SUCCESS",
-                "count": 0
-              }
-            ]
-          }
-        },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
-      },
-      "npm/unique-slug:main": {
-        "repository": "npm/unique-slug",
-        "branch": "main",
-        "commit": "d2400991841aac46ddb4c99b040fe2b0019a388a",
+        "commit": "8aa091148bda88a0904326cf311b94e8f369ed17",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -19290,16 +19014,108 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
-      "npm/validate-npm-package-name:main": {
-        "repository": "npm/validate-npm-package-name",
+      "npm/template-oss:main": {
+        "repository": "npm/template-oss",
         "branch": "main",
-        "commit": "78b586132684c9bef3448083ad54f4899b5a931f",
+        "commit": "1c7a544ab71cf0b0948d5689bac6b46143d5f116",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
             "totalCount": 27,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 3
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 24
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/unique-filename:main": {
+        "repository": "npm/unique-filename",
+        "branch": "main",
+        "commit": "039790e57ca75cc85d1929b18d8961e9a26acd2e",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
             "checkRunCountsByState": [
               {
                 "state": "ACTION_REQUIRED",
@@ -19347,7 +19163,7 @@
               },
               {
                 "state": "SUCCESS",
-                "count": 21
+                "count": 23
               },
               {
                 "state": "TIMED_OUT",
@@ -19382,12 +19198,196 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/unique-slug:main": {
+        "repository": "npm/unique-slug",
+        "branch": "main",
+        "commit": "bd5f176a807402608a51344738c949cfef762e96",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 29,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 23
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
+      },
+      "npm/validate-npm-package-name:main": {
+        "repository": "npm/validate-npm-package-name",
+        "branch": "main",
+        "commit": "d67c1c7f78fddc0dfa4f46a3278f559cc7426304",
+        "rollup": {
+          "state": "SUCCESS",
+          "contexts": {
+            "totalCount": 28,
+            "checkRunCountsByState": [
+              {
+                "state": "ACTION_REQUIRED",
+                "count": 0
+              },
+              {
+                "state": "CANCELLED",
+                "count": 0
+              },
+              {
+                "state": "COMPLETED",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "IN_PROGRESS",
+                "count": 0
+              },
+              {
+                "state": "NEUTRAL",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "QUEUED",
+                "count": 0
+              },
+              {
+                "state": "SKIPPED",
+                "count": 6
+              },
+              {
+                "state": "STALE",
+                "count": 0
+              },
+              {
+                "state": "STARTUP_FAILURE",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 22
+              },
+              {
+                "state": "TIMED_OUT",
+                "count": 0
+              },
+              {
+                "state": "WAITING",
+                "count": 0
+              }
+            ],
+            "statusContextCountsByState": [
+              {
+                "state": "EXPECTED",
+                "count": 0
+              },
+              {
+                "state": "ERROR",
+                "count": 0
+              },
+              {
+                "state": "FAILURE",
+                "count": 0
+              },
+              {
+                "state": "PENDING",
+                "count": 0
+              },
+              {
+                "state": "SUCCESS",
+                "count": 0
+              }
+            ]
+          }
+        },
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       },
       "npm/write-file-atomic:main": {
         "repository": "npm/write-file-atomic",
         "branch": "main",
-        "commit": "17c2720d5679bb84a83d5a417d963179e101a2f2",
+        "commit": "edc45e04b3a963740b019449db8c05ecb054c9c7",
         "rollup": {
           "state": "SUCCESS",
           "contexts": {
@@ -19474,7 +19474,7 @@
             ]
           }
         },
-        "checkedAt": "2026-12-17T12:35:52.887Z"
+        "checkedAt": "2026-12-18T12:36:31.607Z"
       }
     }
   }
