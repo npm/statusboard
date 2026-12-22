@@ -32,7 +32,7 @@
   "homepage": "https://github.com/npm/statusboard#readme",
   "devDependencies": {
     "@npmcli/eslint-config": "^7.0.0",
-    "@npmcli/template-oss": "5.3.0",
+    "@npmcli/template-oss": "5.4.0",
     "eslint-import-resolver-typescript": "^4.4.6"
   },
   "files": [
@@ -44,7 +44,7 @@
   },
   "templateOSS": {
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
-    "version": "5.3.0",
+    "version": "5.4.0",
     "content": "../../scripts/template-oss",
     "testRunner": "node:test",
     "coverageThreshold": 80
