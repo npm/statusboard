@@ -32,7 +32,7 @@
     "size": 5221,
     "pkgUrl": "https://www.npmjs.com/package/abbrev",
     "deprecated": false,
-    "downloads": 431832610,
+    "downloads": 424176454,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/abbrev-js/discussions?discussions_q=",
@@ -1379,6 +1379,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -1387,6 +1388,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -4071,6 +4073,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -5411,6 +5414,7 @@
         0,
         0,
         0,
+        1,
         1,
         1,
         1,
@@ -6764,6 +6768,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -6771,6 +6776,7 @@
         "count": 0,
         "url": "https://github.com/npm/abbrev-js/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -9456,6 +9462,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -10799,13 +10806,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/abbrev-js/actions/runs/52835849236",
+      "url": "https://github.com/npm/abbrev-js/actions/runs/53035060118",
       "checks": [
         {
           "branch": "main",
@@ -10813,9 +10821,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:41:03Z",
+            "date": "2026-12-31T20:41:02Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/abbrev-js/actions/runs/52835849236"
+            "url": "https://github.com/npm/abbrev-js/actions/runs/53035060118"
           }
         }
       ],
@@ -10859,7 +10867,7 @@
     "size": 19985,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/agent",
     "deprecated": false,
-    "downloads": 102298200,
+    "downloads": 99573775,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/agent/discussions?discussions_q=",
@@ -12206,6 +12214,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -12214,6 +12223,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -14898,6 +14908,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -16229,6 +16240,7 @@
         6,
         6,
         5,
+        4,
         4,
         4,
         4,
@@ -17591,6 +17603,7 @@
           6,
           6,
           6,
+          6,
           6
         ]
       },
@@ -17598,6 +17611,7 @@
         "count": 0,
         "url": "https://github.com/npm/agent/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -20283,6 +20297,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -21626,13 +21641,14 @@
         6,
         6,
         6,
+        6,
         6
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/agent/actions/runs/52834189707",
+      "url": "https://github.com/npm/agent/actions/runs/53033765758",
       "checks": [
         {
           "branch": "main",
@@ -21640,9 +21656,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:31:06Z",
+            "date": "2026-12-31T20:31:06Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/agent/actions/runs/52834189707"
+            "url": "https://github.com/npm/agent/actions/runs/53033765758"
           }
         },
         {
@@ -21651,9 +21667,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:32:11Z",
+            "date": "2026-12-31T20:32:18Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/agent/actions/runs/52834373699"
+            "url": "https://github.com/npm/agent/actions/runs/53033926119"
           }
         }
       ],
@@ -21661,7 +21677,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 21,
+          "age": 22,
           "url": "https://github.com/npm/agent/pull/180"
         }
       }
@@ -21697,12 +21713,12 @@
     "size": 603639,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/arborist",
     "deprecated": false,
-    "downloads": 36260901,
+    "downloads": 35310860,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -21743,7 +21759,7 @@
     "size": 19893,
     "pkgUrl": "https://www.npmjs.com/package/bin-links",
     "deprecated": false,
-    "downloads": 43547128,
+    "downloads": 42434329,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/bin-links/discussions?discussions_q=",
@@ -23089,6 +23105,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -23097,6 +23114,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -25779,6 +25797,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -27119,6 +27138,7 @@
         2,
         2,
         2,
+        3,
         3,
         3,
         3,
@@ -28470,6 +28490,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -28477,6 +28498,7 @@
         "count": 0,
         "url": "https://github.com/npm/bin-links/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -31160,6 +31182,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -32502,13 +32525,14 @@
         2,
         2,
         2,
+        2,
         2
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/bin-links/actions/runs/52876506467",
+      "url": "https://github.com/npm/bin-links/actions/runs/53068049112",
       "checks": [
         {
           "branch": "main",
@@ -32516,9 +32540,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T01:10:58Z",
+            "date": "2027-01-01T01:17:45Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/bin-links/actions/runs/52876506467"
+            "url": "https://github.com/npm/bin-links/actions/runs/53068049112"
           }
         },
         {
@@ -32527,9 +32551,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T01:13:37Z",
+            "date": "2027-01-01T01:25:36Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/bin-links/actions/runs/52876867479"
+            "url": "https://github.com/npm/bin-links/actions/runs/53068957437"
           }
         },
         {
@@ -32538,9 +32562,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T01:12:10Z",
+            "date": "2027-01-01T01:20:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/bin-links/actions/runs/52876668568"
+            "url": "https://github.com/npm/bin-links/actions/runs/53068411064"
           }
         }
       ],
@@ -32584,7 +32608,7 @@
     "size": 64916,
     "pkgUrl": "https://www.npmjs.com/package/cacache",
     "deprecated": false,
-    "downloads": 181030408,
+    "downloads": 176485908,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/cacache/discussions?discussions_q=",
@@ -33931,6 +33955,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -33939,6 +33964,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -36623,6 +36649,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -37956,6 +37983,7 @@
         8,
         8,
         8,
+        9,
         9,
         9,
         9,
@@ -39316,6 +39344,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -39323,6 +39352,7 @@
         "count": 0,
         "url": "https://github.com/npm/cacache/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -42008,6 +42038,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -43351,13 +43382,14 @@
         4,
         4,
         4,
+        4,
         4
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/cacache/actions/runs/52876506493",
+      "url": "https://github.com/npm/cacache/actions/runs/53068049270",
       "checks": [
         {
           "branch": "main",
@@ -43365,9 +43397,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T01:10:58Z",
+            "date": "2027-01-01T01:17:46Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/cacache/actions/runs/52876506493"
+            "url": "https://github.com/npm/cacache/actions/runs/53068049270"
           }
         }
       ],
@@ -43375,7 +43407,7 @@
       "backlog": {
         "count": 3,
         "oldest": {
-          "age": 205,
+          "age": 206,
           "url": "https://github.com/npm/cacache/pull/341"
         }
       }
@@ -43414,7 +43446,7 @@
     "size": 13440,
     "pkgUrl": "https://www.npmjs.com/package/cmd-shim",
     "deprecated": false,
-    "downloads": 46360610,
+    "downloads": 45212354,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/cmd-shim/discussions?discussions_q=",
@@ -44761,6 +44793,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -44769,6 +44802,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -47453,6 +47487,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -48797,6 +48832,7 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
@@ -50125,6 +50161,7 @@
           4,
           4,
           0,
+          4,
           4,
           4,
           4,
@@ -51492,6 +51529,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -52817,6 +52855,7 @@
           5,
           5,
           0,
+          5,
           5,
           5,
           5,
@@ -54181,13 +54220,14 @@
         10,
         10,
         10,
+        10,
         10
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/cmd-shim/actions/runs/52834161510",
+      "url": "https://github.com/npm/cmd-shim/actions/runs/53033741472",
       "checks": [
         {
           "branch": "main",
@@ -54195,9 +54235,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:30:56Z",
+            "date": "2026-12-31T20:30:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/cmd-shim/actions/runs/52834161510"
+            "url": "https://github.com/npm/cmd-shim/actions/runs/53033741472"
           }
         }
       ],
@@ -54238,12 +54278,12 @@
     "size": 167235,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/config",
     "deprecated": false,
-    "downloads": 14926048,
+    "downloads": 14616186,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -55630,6 +55670,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -55638,6 +55679,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -58320,6 +58362,7 @@
           33,
           33,
           33,
+          33,
           33
         ]
       },
@@ -59659,6 +59702,7 @@
         39,
         39,
         39,
+        40,
         40,
         40,
         40,
@@ -61011,6 +61055,7 @@
           65,
           67,
           68,
+          69,
           69
         ]
       },
@@ -61018,6 +61063,7 @@
         "count": 0,
         "url": "https://github.com/npm/documentation/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -63701,6 +63747,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -65043,11 +65090,12 @@
         81,
         83,
         84,
+        85,
         85
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
       "url": "https://github.com/npm/documentation/actions/runs/52909083238",
       "checks": [
@@ -65067,7 +65115,7 @@
       "backlog": {
         "count": 6,
         "oldest": {
-          "age": 227,
+          "age": 228,
           "url": "https://github.com/npm/documentation/pull/1964"
         }
       }
@@ -65106,7 +65154,7 @@
     "size": 11877,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/eslint-config",
     "deprecated": false,
-    "downloads": 59879,
+    "downloads": 60478,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/eslint-config/discussions?discussions_q=",
@@ -66451,6 +66499,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -66459,6 +66508,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -69139,6 +69189,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -70468,6 +70519,7 @@
         2,
         2,
         1,
+        0,
         0,
         0,
         0,
@@ -71828,6 +71880,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -71835,6 +71888,7 @@
         "count": 0,
         "url": "https://github.com/npm/eslint-config/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -74516,6 +74570,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -75857,13 +75912,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/eslint-config/actions/runs/52811892757",
+      "url": "https://github.com/npm/eslint-config/actions/runs/53016036248",
       "checks": [
         {
           "branch": "main",
@@ -75871,9 +75927,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T18:21:04Z",
+            "date": "2026-12-31T18:21:02Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/eslint-config/actions/runs/52811892757"
+            "url": "https://github.com/npm/eslint-config/actions/runs/53016036248"
           }
         }
       ],
@@ -75917,7 +75973,7 @@
     "size": 26606,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/fs",
     "deprecated": false,
-    "downloads": 157234942,
+    "downloads": 153186643,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/fs/discussions?discussions_q=",
@@ -77263,6 +77319,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -77271,6 +77328,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -79953,6 +80011,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -81283,6 +81342,7 @@
         3,
         3,
         3,
+        2,
         2,
         2,
         2,
@@ -82644,6 +82704,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -82651,6 +82712,7 @@
         "count": 0,
         "url": "https://github.com/npm/fs/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -85334,6 +85396,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -86676,13 +86739,14 @@
         4,
         4,
         4,
+        4,
         4
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/fs/actions/runs/52829139261",
+      "url": "https://github.com/npm/fs/actions/runs/53029769071",
       "checks": [
         {
           "branch": "main",
@@ -86690,9 +86754,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:01:12Z",
+            "date": "2026-12-31T20:01:12Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/fs/actions/runs/52829139261"
+            "url": "https://github.com/npm/fs/actions/runs/53029769071"
           }
         }
       ],
@@ -86736,7 +86800,7 @@
     "size": 22961,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/git",
     "deprecated": false,
-    "downloads": 78423341,
+    "downloads": 76450891,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/git/discussions?discussions_q=",
@@ -88083,6 +88147,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -88091,6 +88156,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -90775,6 +90841,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -92106,6 +92173,7 @@
         4,
         4,
         4,
+        3,
         3,
         3,
         3,
@@ -93468,6 +93536,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -93475,6 +93544,7 @@
         "count": 0,
         "url": "https://github.com/npm/git/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -96160,6 +96230,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -97503,13 +97574,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/git/actions/runs/52865372508",
+      "url": "https://github.com/npm/git/actions/runs/53057997426",
       "checks": [
         {
           "branch": "main",
@@ -97517,9 +97589,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T23:50:56Z",
+            "date": "2026-12-31T23:50:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/git/actions/runs/52865372508"
+            "url": "https://github.com/npm/git/actions/runs/53057997426"
           }
         }
       ],
@@ -97563,7 +97635,7 @@
     "size": 28402,
     "pkgUrl": "https://www.npmjs.com/package/hosted-git-info",
     "deprecated": false,
-    "downloads": 613302763,
+    "downloads": 603065837,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/hosted-git-info/discussions?discussions_q=",
@@ -97575,6 +97647,7 @@
           null,
           null,
           null,
+          0,
           0,
           0,
           0,
@@ -100253,14 +100326,15 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "prs": {
-      "count": 12,
+      "count": 13,
       "url": "https://github.com/npm/hosted-git-info/pulls?q=is%3Aopen",
       "nonDependency": {
-        "count": 12,
+        "count": 13,
         "url": "https://github.com/npm/hosted-git-info/pulls?q=is%3Aopen+is%3Apr+-author%3Aapp%2Fdependabot+-label%3ADependencies+-label%3Adeps",
         "history": [
           null,
@@ -101602,7 +101676,8 @@
           12,
           12,
           12,
-          12
+          12,
+          13
         ]
       },
       "release": {
@@ -102949,7 +103024,8 @@
         12,
         12,
         12,
-        12
+        12,
+        13
       ]
     },
     "issues": {
@@ -104298,6 +104374,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -104305,6 +104382,7 @@
         "count": 0,
         "url": "https://github.com/npm/hosted-git-info/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -106990,6 +107068,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -108333,13 +108412,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/hosted-git-info/actions/runs/52937312140",
+      "url": "https://github.com/npm/hosted-git-info/actions/runs/53120548595",
       "checks": [
         {
           "branch": "main",
@@ -108347,9 +108427,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T09:11:09Z",
+            "date": "2027-01-01T09:39:30Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/hosted-git-info/actions/runs/52937312140"
+            "url": "https://github.com/npm/hosted-git-info/actions/runs/53120548595"
           }
         }
       ],
@@ -108393,7 +108473,7 @@
     "size": 13249,
     "pkgUrl": "https://www.npmjs.com/package/ignore-walk",
     "deprecated": false,
-    "downloads": 82729452,
+    "downloads": 80685794,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/ignore-walk/discussions?discussions_q=",
@@ -109739,6 +109819,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -109747,6 +109828,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -112429,6 +112511,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -113760,6 +113843,7 @@
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -115120,6 +115204,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -115127,6 +115212,7 @@
         "count": 0,
         "url": "https://github.com/npm/ignore-walk/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -117810,6 +117896,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -119152,13 +119239,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/ignore-walk/actions/runs/52899300473",
+      "url": "https://github.com/npm/ignore-walk/actions/runs/53087625859",
       "checks": [
         {
           "branch": "main",
@@ -119166,9 +119254,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T04:10:56Z",
+            "date": "2027-01-01T04:19:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/ignore-walk/actions/runs/52899300473"
+            "url": "https://github.com/npm/ignore-walk/actions/runs/53087625859"
           }
         }
       ],
@@ -119212,7 +119300,7 @@
     "size": 12140,
     "pkgUrl": "https://www.npmjs.com/package/ini",
     "deprecated": false,
-    "downloads": 928301014,
+    "downloads": 912668614,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/ini/discussions?discussions_q=",
@@ -120559,6 +120647,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -120567,6 +120656,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -123251,6 +123341,7 @@
           20,
           20,
           20,
+          20,
           20
         ]
       },
@@ -124589,6 +124680,7 @@
         17,
         19,
         19,
+        20,
         20,
         20,
         20,
@@ -125944,6 +126036,7 @@
           13,
           13,
           13,
+          13,
           13
         ]
       },
@@ -125951,6 +126044,7 @@
         "count": 0,
         "url": "https://github.com/npm/ini/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -128636,6 +128730,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -129979,13 +130074,14 @@
         18,
         18,
         18,
+        18,
         18
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/ini/actions/runs/52912600900",
+      "url": "https://github.com/npm/ini/actions/runs/53099074326",
       "checks": [
         {
           "branch": "main",
@@ -129993,9 +130089,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:00:58Z",
+            "date": "2027-01-01T06:13:11Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/ini/actions/runs/52912600900"
+            "url": "https://github.com/npm/ini/actions/runs/53099074326"
           }
         }
       ],
@@ -130039,7 +130135,7 @@
     "size": 14431,
     "pkgUrl": "https://www.npmjs.com/package/init-package-json",
     "deprecated": false,
-    "downloads": 12102685,
+    "downloads": 11838434,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/init-package-json/discussions?discussions_q=",
@@ -131386,6 +131482,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -131394,6 +131491,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -134078,6 +134176,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -135413,6 +135512,7 @@
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -136774,6 +136874,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -136781,6 +136882,7 @@
         "count": 0,
         "url": "https://github.com/npm/init-package-json/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -139466,6 +139568,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -140809,13 +140912,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/init-package-json/actions/runs/52884278951",
+      "url": "https://github.com/npm/init-package-json/actions/runs/53074410142",
       "checks": [
         {
           "branch": "main",
@@ -140823,9 +140927,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T02:10:56Z",
+            "date": "2027-01-01T02:14:33Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/init-package-json/actions/runs/52884278951"
+            "url": "https://github.com/npm/init-package-json/actions/runs/53074410142"
           }
         }
       ],
@@ -140869,7 +140973,7 @@
     "size": 12361,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/installed-package-contents",
     "deprecated": false,
-    "downloads": 60960863,
+    "downloads": 59406637,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/installed-package-contents/discussions?discussions_q=",
@@ -142216,6 +142320,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -142224,6 +142329,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -144908,6 +145014,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -146240,6 +146347,7 @@
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -147601,6 +147709,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -147608,6 +147717,7 @@
         "count": 0,
         "url": "https://github.com/npm/installed-package-contents/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -150293,6 +150403,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -151636,13 +151747,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/installed-package-contents/actions/runs/52935866185",
+      "url": "https://github.com/npm/installed-package-contents/actions/runs/53118305613",
       "checks": [
         {
           "branch": "main",
@@ -151650,9 +151762,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T09:00:58Z",
+            "date": "2027-01-01T09:18:12Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/installed-package-contents/actions/runs/52935866185"
+            "url": "https://github.com/npm/installed-package-contents/actions/runs/53118305613"
           }
         }
       ],
@@ -151696,7 +151808,7 @@
     "size": 10230,
     "pkgUrl": "https://www.npmjs.com/package/json-parse-even-better-errors",
     "deprecated": false,
-    "downloads": 669304399,
+    "downloads": 656958652,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/json-parse-even-better-errors/discussions?discussions_q=",
@@ -153042,6 +153154,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -153049,6 +153162,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -155732,6 +155846,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -157062,6 +157177,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -158423,6 +158539,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -158430,6 +158547,7 @@
         "count": 0,
         "url": "https://github.com/npm/json-parse-even-better-errors/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -161113,6 +161231,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -162455,13 +162574,14 @@
         2,
         2,
         2,
+        2,
         2
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/52832512545",
+      "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/53032457025",
       "checks": [
         {
           "branch": "main",
@@ -162469,9 +162589,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:21:06Z",
+            "date": "2026-12-31T20:21:07Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/52832512545"
+            "url": "https://github.com/npm/json-parse-even-better-errors/actions/runs/53032457025"
           }
         }
       ],
@@ -162512,12 +162632,12 @@
     "size": 8616,
     "pkgUrl": "https://www.npmjs.com/package/libnpmaccess",
     "deprecated": false,
-    "downloads": 11279715,
+    "downloads": 11026644,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162555,12 +162675,12 @@
     "size": 15175,
     "pkgUrl": "https://www.npmjs.com/package/libnpmdiff",
     "deprecated": false,
-    "downloads": 3042723,
+    "downloads": 2932702,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162598,12 +162718,12 @@
     "size": 28820,
     "pkgUrl": "https://www.npmjs.com/package/libnpmexec",
     "deprecated": false,
-    "downloads": 3040642,
+    "downloads": 2931167,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162641,12 +162761,12 @@
     "size": 11134,
     "pkgUrl": "https://www.npmjs.com/package/libnpmfund",
     "deprecated": false,
-    "downloads": 3043129,
+    "downloads": 2933008,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162684,12 +162804,12 @@
     "size": 8122,
     "pkgUrl": "https://www.npmjs.com/package/libnpmorg",
     "deprecated": false,
-    "downloads": 3341643,
+    "downloads": 3228658,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162727,12 +162847,12 @@
     "size": 8192,
     "pkgUrl": "https://www.npmjs.com/package/libnpmpack",
     "deprecated": false,
-    "downloads": 3068084,
+    "downloads": 2957973,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162770,12 +162890,12 @@
     "size": 29156,
     "pkgUrl": "https://www.npmjs.com/package/libnpmpublish",
     "deprecated": false,
-    "downloads": 11747079,
+    "downloads": 11491295,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162813,12 +162933,12 @@
     "size": 8937,
     "pkgUrl": "https://www.npmjs.com/package/libnpmsearch",
     "deprecated": false,
-    "downloads": 3405127,
+    "downloads": 3292152,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162856,12 +162976,12 @@
     "size": 8756,
     "pkgUrl": "https://www.npmjs.com/package/libnpmteam",
     "deprecated": false,
-    "downloads": 3340496,
+    "downloads": 3227530,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162899,12 +163019,12 @@
     "size": 15211,
     "pkgUrl": "https://www.npmjs.com/package/libnpmversion",
     "deprecated": false,
-    "downloads": 3003909,
+    "downloads": 2896223,
     "discussions": null,
     "prs": null,
     "issues": null,
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -162945,7 +163065,7 @@
     "size": 53177,
     "pkgUrl": "https://www.npmjs.com/package/make-fetch-happen",
     "deprecated": false,
-    "downloads": 149902017,
+    "downloads": 145992671,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/make-fetch-happen/discussions?discussions_q=",
@@ -164292,6 +164412,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -164300,6 +164421,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -166984,6 +167106,7 @@
           4,
           4,
           4,
+          4,
           4
         ]
       },
@@ -168316,6 +168439,7 @@
         9,
         8,
         9,
+        7,
         7,
         7,
         7,
@@ -169677,6 +169801,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -169684,6 +169809,7 @@
         "count": 0,
         "url": "https://github.com/npm/make-fetch-happen/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -172369,6 +172495,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -173712,13 +173839,14 @@
         10,
         10,
         10,
+        10,
         10
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/make-fetch-happen/actions/runs/52913810069",
+      "url": "https://github.com/npm/make-fetch-happen/actions/runs/53101616294",
       "checks": [
         {
           "branch": "main",
@@ -173726,9 +173854,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:10:42Z",
+            "date": "2027-01-01T06:37:14Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/make-fetch-happen/actions/runs/52913810069"
+            "url": "https://github.com/npm/make-fetch-happen/actions/runs/53101616294"
           }
         },
         {
@@ -173737,9 +173865,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:11:47Z",
+            "date": "2027-01-01T06:40:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/make-fetch-happen/actions/runs/52913948140"
+            "url": "https://github.com/npm/make-fetch-happen/actions/runs/53102001061"
           }
         }
       ],
@@ -173747,7 +173875,7 @@
       "backlog": {
         "count": 3,
         "oldest": {
-          "age": 205,
+          "age": 206,
           "url": "https://github.com/npm/make-fetch-happen/pull/367"
         }
       }
@@ -173786,7 +173914,7 @@
     "size": 10977,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/map-workspaces",
     "deprecated": false,
-    "downloads": 44536438,
+    "downloads": 43482620,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/map-workspaces/discussions?discussions_q=",
@@ -175132,6 +175260,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -175140,6 +175269,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -177822,6 +177952,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -179153,6 +179284,7 @@
         5,
         5,
         5,
+        4,
         4,
         4,
         4,
@@ -180513,6 +180645,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -180520,6 +180653,7 @@
         "count": 0,
         "url": "https://github.com/npm/map-workspaces/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -183203,6 +183337,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -184545,13 +184680,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/map-workspaces/actions/runs/52895621931",
+      "url": "https://github.com/npm/map-workspaces/actions/runs/53083942023",
       "checks": [
         {
           "branch": "main",
@@ -184559,9 +184695,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T03:40:57Z",
+            "date": "2027-01-01T03:44:08Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/map-workspaces/actions/runs/52895621931"
+            "url": "https://github.com/npm/map-workspaces/actions/runs/53083942023"
           }
         }
       ],
@@ -184569,8 +184705,8 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 1,
-          "url": "https://github.com/npm/map-workspaces/pull/228"
+          "age": 0,
+          "url": "https://github.com/npm/map-workspaces/pull/229"
         }
       }
     }
@@ -184608,7 +184744,7 @@
     "size": 30321,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/metavuln-calculator",
     "deprecated": false,
-    "downloads": 34811713,
+    "downloads": 33934047,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/metavuln-calculator/discussions?discussions_q=",
@@ -185954,6 +186090,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -185962,6 +186099,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -188644,6 +188782,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -189981,6 +190120,7 @@
         5,
         5,
         5,
+        6,
         6,
         6,
         6,
@@ -191335,6 +191475,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -191342,6 +191483,7 @@
         "count": 0,
         "url": "https://github.com/npm/metavuln-calculator/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -194025,6 +194167,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -195367,13 +195510,14 @@
         3,
         3,
         3,
+        3,
         3
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/metavuln-calculator/actions/runs/52872429682",
+      "url": "https://github.com/npm/metavuln-calculator/actions/runs/53064579284",
       "checks": [
         {
           "branch": "main",
@@ -195381,9 +195525,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T00:41:02Z",
+            "date": "2027-01-01T00:47:52Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/metavuln-calculator/actions/runs/52872429682"
+            "url": "https://github.com/npm/metavuln-calculator/actions/runs/53064579284"
           }
         }
       ],
@@ -195391,7 +195535,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 234,
+          "age": 235,
           "url": "https://github.com/npm/metavuln-calculator/pull/188"
         }
       }
@@ -195430,7 +195574,7 @@
     "size": 4961,
     "pkgUrl": "https://www.npmjs.com/package/minify-registry-metadata",
     "deprecated": false,
-    "downloads": 10468,
+    "downloads": 10883,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/minify-registry-metadata/discussions?discussions_q=",
@@ -196775,6 +196919,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -196782,6 +196927,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -199463,6 +199609,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -200792,6 +200939,7 @@
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -202152,6 +202300,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -202159,6 +202308,7 @@
         "count": 0,
         "url": "https://github.com/npm/minify-registry-metadata/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -204840,6 +204990,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -206181,13 +206332,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/minify-registry-metadata/actions/runs/52775956402",
+      "url": "https://github.com/npm/minify-registry-metadata/actions/runs/52986638390",
       "checks": [
         {
           "branch": "main",
@@ -206195,9 +206347,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T15:01:20Z",
+            "date": "2026-12-31T15:01:22Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/minify-registry-metadata/actions/runs/52775956402"
+            "url": "https://github.com/npm/minify-registry-metadata/actions/runs/52986638390"
           }
         }
       ],
@@ -206241,7 +206393,7 @@
     "size": 47868,
     "pkgUrl": "https://www.npmjs.com/package/minipass-fetch",
     "deprecated": false,
-    "downloads": 144225936,
+    "downloads": 140373632,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/minipass-fetch/discussions?discussions_q=",
@@ -207588,6 +207740,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -207596,6 +207749,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -210280,6 +210434,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -211622,6 +211777,7 @@
         3,
         3,
         3,
+        4,
         4,
         4,
         4
@@ -212973,6 +213129,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -212980,6 +213137,7 @@
         "count": 0,
         "url": "https://github.com/npm/minipass-fetch/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -215665,6 +215823,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -217008,13 +217167,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/minipass-fetch/actions/runs/52895621208",
+      "url": "https://github.com/npm/minipass-fetch/actions/runs/53083941259",
       "checks": [
         {
           "branch": "main",
@@ -217022,9 +217182,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T03:40:56Z",
+            "date": "2027-01-01T03:44:07Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/minipass-fetch/actions/runs/52895621208"
+            "url": "https://github.com/npm/minipass-fetch/actions/runs/53083941259"
           }
         }
       ],
@@ -217032,7 +217192,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 2,
+          "age": 3,
           "url": "https://github.com/npm/minipass-fetch/pull/209"
         }
       }
@@ -217071,7 +217231,7 @@
     "size": 6678,
     "pkgUrl": "https://www.npmjs.com/package/mute-stream",
     "deprecated": false,
-    "downloads": 617116431,
+    "downloads": 606400796,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/mute-stream/discussions?discussions_q=",
@@ -218417,6 +218577,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -218425,6 +218586,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -221107,6 +221269,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -222438,6 +222601,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -223798,6 +223962,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -223805,6 +223970,7 @@
         "count": 0,
         "url": "https://github.com/npm/mute-stream/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -226488,6 +226654,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -227830,13 +227997,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/mute-stream/actions/runs/52891871613",
+      "url": "https://github.com/npm/mute-stream/actions/runs/53081029640",
       "checks": [
         {
           "branch": "main",
@@ -227844,9 +228012,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T03:10:56Z",
+            "date": "2027-01-01T03:16:22Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/mute-stream/actions/runs/52891871613"
+            "url": "https://github.com/npm/mute-stream/actions/runs/53081029640"
           }
         }
       ],
@@ -227890,7 +228058,7 @@
     "size": 2711,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/name-from-folder",
     "deprecated": false,
-    "downloads": 46034432,
+    "downloads": 44937789,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/name-from-folder/discussions?discussions_q=",
@@ -229237,6 +229405,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -229245,6 +229414,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -231929,6 +232099,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -233263,6 +233434,7 @@
         0,
         0,
         0,
+        1,
         1,
         1,
         1,
@@ -234622,6 +234794,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -234629,6 +234802,7 @@
         "count": 0,
         "url": "https://github.com/npm/name-from-folder/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -237314,6 +237488,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -238657,13 +238832,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/name-from-folder/actions/runs/52866763092",
+      "url": "https://github.com/npm/name-from-folder/actions/runs/53059083262",
       "checks": [
         {
           "branch": "main",
@@ -238671,9 +238847,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T00:00:59Z",
+            "date": "2027-01-01T00:01:00Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/name-from-folder/actions/runs/52866763092"
+            "url": "https://github.com/npm/name-from-folder/actions/runs/53059083262"
           }
         }
       ],
@@ -238681,7 +238857,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 10,
+          "age": 11,
           "url": "https://github.com/npm/name-from-folder/pull/85"
         }
       }
@@ -238720,7 +238896,7 @@
     "size": 2692,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/node-gyp",
     "deprecated": false,
-    "downloads": 62618137,
+    "downloads": 61022282,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/node-gyp/discussions?discussions_q=",
@@ -240067,6 +240243,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -240075,6 +240252,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -242759,6 +242937,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -244091,6 +244270,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -245452,6 +245632,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -245459,6 +245640,7 @@
         "count": 0,
         "url": "https://github.com/npm/node-gyp/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -248144,6 +248326,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -249487,13 +249670,14 @@
         2,
         2,
         2,
+        2,
         2
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/node-gyp/actions/runs/52906843460",
+      "url": "https://github.com/npm/node-gyp/actions/runs/53095010074",
       "checks": [
         {
           "branch": "main",
@@ -249501,9 +249685,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T05:12:51Z",
+            "date": "2027-01-01T05:32:34Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/node-gyp/actions/runs/52906843460"
+            "url": "https://github.com/npm/node-gyp/actions/runs/53095010074"
           }
         }
       ],
@@ -249547,7 +249731,7 @@
     "size": 26511,
     "pkgUrl": "https://www.npmjs.com/package/nopt",
     "deprecated": false,
-    "downloads": 456453119,
+    "downloads": 448023340,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/nopt/discussions?discussions_q=",
@@ -249559,6 +249743,7 @@
           null,
           null,
           null,
+          0,
           0,
           0,
           0,
@@ -252237,14 +252422,15 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "prs": {
-      "count": 4,
+      "count": 5,
       "url": "https://github.com/npm/nopt/pulls?q=is%3Aopen",
       "nonDependency": {
-        "count": 4,
+        "count": 5,
         "url": "https://github.com/npm/nopt/pulls?q=is%3Aopen+is%3Apr+-author%3Aapp%2Fdependabot+-label%3ADependencies+-label%3Adeps",
         "history": [
           null,
@@ -253586,7 +253772,8 @@
           4,
           4,
           4,
-          4
+          4,
+          5
         ]
       },
       "release": null,
@@ -254930,7 +255117,8 @@
         4,
         4,
         4,
-        4
+        4,
+        5
       ]
     },
     "issues": {
@@ -256279,6 +256467,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -256286,6 +256475,7 @@
         "count": 0,
         "url": "https://github.com/npm/nopt/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -258971,6 +259161,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -260314,13 +260505,14 @@
         12,
         12,
         12,
+        12,
         12
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/nopt/actions/runs/52956765279",
+      "url": "https://github.com/npm/nopt/actions/runs/53134855682",
       "checks": [
         {
           "branch": "main",
@@ -260328,9 +260520,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T11:30:57Z",
+            "date": "2027-01-01T11:55:00Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/nopt/actions/runs/52956765279"
+            "url": "https://github.com/npm/nopt/actions/runs/53134855682"
           }
         }
       ],
@@ -260374,7 +260566,7 @@
     "size": 28469,
     "pkgUrl": "https://www.npmjs.com/package/normalize-package-data",
     "deprecated": false,
-    "downloads": 333075703,
+    "downloads": 325766859,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/normalize-package-data/discussions?discussions_q=",
@@ -261721,6 +261913,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -261729,6 +261922,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -264413,6 +264607,7 @@
           6,
           6,
           6,
+          7,
           7
         ]
       },
@@ -265757,6 +265952,7 @@
         7,
         7,
         7,
+        8,
         8
       ]
     },
@@ -267106,6 +267302,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -267113,6 +267310,7 @@
         "count": 0,
         "url": "https://github.com/npm/normalize-package-data/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -269798,6 +269996,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -271141,13 +271340,14 @@
         18,
         18,
         18,
+        18,
         18
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/normalize-package-data/actions/runs/52861036766",
+      "url": "https://github.com/npm/normalize-package-data/actions/runs/53054652503",
       "checks": [
         {
           "branch": "main",
@@ -271155,9 +271355,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T23:20:57Z",
+            "date": "2026-12-31T23:20:55Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/normalize-package-data/actions/runs/52861036766"
+            "url": "https://github.com/npm/normalize-package-data/actions/runs/53054652503"
           }
         }
       ],
@@ -271165,7 +271365,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 37,
+          "age": 38,
           "url": "https://github.com/npm/normalize-package-data/pull/271"
         }
       }
@@ -271189,7 +271389,7 @@
       "disabledWorkflows": []
     },
     "stars": {
-      "count": 10337,
+      "count": 10340,
       "url": "https://github.com/npm/cli/stargazers"
     },
     "pkgPrivate": false,
@@ -271204,7 +271404,7 @@
     "size": 12467986,
     "pkgUrl": "https://www.npmjs.com/package/npm",
     "deprecated": false,
-    "downloads": 104748755,
+    "downloads": 103211862,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/cli/discussions?discussions_q=",
@@ -272551,6 +272751,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -273894,14 +274095,15 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "prs": {
-      "count": 392,
+      "count": 399,
       "url": "https://github.com/npm/cli/pulls?q=is%3Aopen",
       "nonDependency": {
-        "count": 387,
+        "count": 394,
         "url": "https://github.com/npm/cli/pulls?q=is%3Aopen+is%3Apr+-author%3Aapp%2Fdependabot+-label%3ADependencies+-label%3Adeps",
         "history": [
           null,
@@ -275243,7 +275445,8 @@
           372,
           376,
           380,
-          387
+          387,
+          394
         ]
       },
       "release": {
@@ -276590,14 +276793,15 @@
         377,
         381,
         385,
-        392
+        392,
+        399
       ]
     },
     "issues": {
-      "count": 604,
+      "count": 608,
       "url": "https://github.com/npm/cli/issues?q=is%3Aopen",
       "unlabeled": {
-        "count": 30,
+        "count": 36,
         "url": "https://github.com/npm/cli/issues?q=is%3Aopen+no%3Alabel",
         "history": [
           7,
@@ -277939,7 +278143,8 @@
           32,
           31,
           31,
-          30
+          30,
+          36
         ]
       },
       "priority": {
@@ -279285,11 +279490,12 @@
           28,
           28,
           28,
+          28,
           28
         ]
       },
       "triage": {
-        "count": 88,
+        "count": 86,
         "url": "https://github.com/npm/cli/issues?q=is%3Aopen+label%3A%22Needs+Triage%22",
         "history": [
           124,
@@ -280631,7 +280837,8 @@
           89,
           86,
           86,
-          88
+          88,
+          86
         ]
       },
       "history": [
@@ -281974,11 +282181,12 @@
         603,
         602,
         602,
-        604
+        604,
+        608
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-configured",
       "backlog": {
         "count": 0,
@@ -282019,7 +282227,7 @@
     "size": 11917,
     "pkgUrl": "https://www.npmjs.com/package/npm-audit-report",
     "deprecated": false,
-    "downloads": 3298667,
+    "downloads": 3186349,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-audit-report/discussions?discussions_q=",
@@ -282031,6 +282239,7 @@
           null,
           null,
           null,
+          0,
           0,
           0,
           0,
@@ -284709,14 +284918,15 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "prs": {
-      "count": 3,
+      "count": 4,
       "url": "https://github.com/npm/npm-audit-report/pulls?q=is%3Aopen",
       "nonDependency": {
-        "count": 1,
+        "count": 2,
         "url": "https://github.com/npm/npm-audit-report/pulls?q=is%3Aopen+is%3Apr+-author%3Aapp%2Fdependabot+-label%3ADependencies+-label%3Adeps",
         "history": [
           null,
@@ -286058,7 +286268,8 @@
           1,
           1,
           1,
-          1
+          1,
+          2
         ]
       },
       "release": null,
@@ -287402,7 +287613,8 @@
         3,
         3,
         3,
-        3
+        3,
+        4
       ]
     },
     "issues": {
@@ -288751,6 +288963,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -288758,6 +288971,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-audit-report/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -291443,6 +291657,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -292786,13 +293001,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-audit-report/actions/runs/52886867311",
+      "url": "https://github.com/npm/npm-audit-report/actions/runs/53076287085",
       "checks": [
         {
           "branch": "main",
@@ -292800,9 +293016,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T02:31:04Z",
+            "date": "2027-01-01T02:31:22Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-audit-report/actions/runs/52886867311"
+            "url": "https://github.com/npm/npm-audit-report/actions/runs/53076287085"
           }
         }
       ],
@@ -292810,7 +293026,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 21,
+          "age": 22,
           "url": "https://github.com/npm/npm-audit-report/pull/164"
         }
       }
@@ -292849,7 +293065,7 @@
     "size": 10264,
     "pkgUrl": "https://www.npmjs.com/package/npm-bundled",
     "deprecated": false,
-    "downloads": 79071714,
+    "downloads": 77091587,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-bundled/discussions?discussions_q=",
@@ -294196,6 +294412,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -294204,6 +294421,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -296888,6 +297106,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -298219,6 +298438,7 @@
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -299581,6 +299801,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -299588,6 +299809,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-bundled/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -302273,6 +302495,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -303616,13 +303839,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-bundled/actions/runs/52774114804",
+      "url": "https://github.com/npm/npm-bundled/actions/runs/52985127879",
       "checks": [
         {
           "branch": "main",
@@ -303630,9 +303854,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T14:50:57Z",
+            "date": "2026-12-31T14:50:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-bundled/actions/runs/52774114804"
+            "url": "https://github.com/npm/npm-bundled/actions/runs/52985127879"
           }
         }
       ],
@@ -303676,7 +303900,7 @@
     "size": 12123,
     "pkgUrl": "https://www.npmjs.com/package/npm-install-checks",
     "deprecated": false,
-    "downloads": 81923756,
+    "downloads": 79962813,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-install-checks/discussions?discussions_q=",
@@ -305023,6 +305247,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -305031,6 +305256,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -307715,6 +307941,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -309059,6 +309286,7 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
@@ -309069,6 +309297,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-install-checks/issues?q=is%3Aopen+no%3Alabel",
         "history": [
+          0,
           0,
           0,
           0,
@@ -311754,6 +311983,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -311761,6 +311991,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-install-checks/issues?q=is%3Aopen+label%3A%22Needs+Triage%22",
         "history": [
+          0,
           0,
           0,
           0,
@@ -314443,13 +314674,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-install-checks/actions/runs/52859540895",
+      "url": "https://github.com/npm/npm-install-checks/actions/runs/53053500629",
       "checks": [
         {
           "branch": "main",
@@ -314457,9 +314689,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T23:10:57Z",
+            "date": "2026-12-31T23:10:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-install-checks/actions/runs/52859540895"
+            "url": "https://github.com/npm/npm-install-checks/actions/runs/53053500629"
           }
         }
       ],
@@ -315851,6 +316083,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -315859,6 +316092,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -318545,11 +318779,13 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
       "release": null,
       "history": [
+        0,
         0,
         0,
         0,
@@ -321240,6 +321476,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -321247,6 +321484,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-install-script/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -323934,6 +324172,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -325278,11 +325517,12 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "not-applicable"
     }
   },
@@ -325319,7 +325559,7 @@
     "size": 3886,
     "pkgUrl": "https://www.npmjs.com/package/npm-normalize-package-bin",
     "deprecated": false,
-    "downloads": 138485132,
+    "downloads": 135227543,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-normalize-package-bin/discussions?discussions_q=",
@@ -326666,6 +326906,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -326674,6 +326915,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -329358,6 +329600,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -330689,6 +330932,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -332051,6 +332295,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -332058,6 +332303,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-normalize-package-bin/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -334743,6 +334989,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -336086,13 +336333,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-normalize-package-bin/actions/runs/52786762862",
+      "url": "https://github.com/npm/npm-normalize-package-bin/actions/runs/52995506366",
       "checks": [
         {
           "branch": "main",
@@ -336100,9 +336348,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T16:00:57Z",
+            "date": "2026-12-31T16:00:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-normalize-package-bin/actions/runs/52786762862"
+            "url": "https://github.com/npm/npm-normalize-package-bin/actions/runs/52995506366"
           }
         }
       ],
@@ -336146,7 +336394,7 @@
     "size": 21753,
     "pkgUrl": "https://www.npmjs.com/package/npm-package-arg",
     "deprecated": false,
-    "downloads": 214049725,
+    "downloads": 210416859,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-package-arg/discussions?discussions_q=",
@@ -337493,6 +337741,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -337501,6 +337750,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -340185,6 +340435,7 @@
           25,
           25,
           25,
+          25,
           25
         ]
       },
@@ -341519,6 +341770,7 @@
         26,
         26,
         26,
+        25,
         25,
         25,
         25,
@@ -342881,6 +343133,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -342888,6 +343141,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-package-arg/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -345573,6 +345827,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -346916,13 +347171,14 @@
         3,
         3,
         3,
+        3,
         3
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-package-arg/actions/runs/52750408911",
+      "url": "https://github.com/npm/npm-package-arg/actions/runs/52965017359",
       "checks": [
         {
           "branch": "main",
@@ -346930,9 +347186,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T12:30:57Z",
+            "date": "2026-12-31T12:30:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-package-arg/actions/runs/52750408911"
+            "url": "https://github.com/npm/npm-package-arg/actions/runs/52965017359"
           }
         }
       ],
@@ -346976,7 +347232,7 @@
     "size": 27137,
     "pkgUrl": "https://www.npmjs.com/package/npm-packlist",
     "deprecated": false,
-    "downloads": 78833224,
+    "downloads": 76899418,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-packlist/discussions?discussions_q=",
@@ -348323,6 +348579,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -348331,6 +348588,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -351015,6 +351273,7 @@
           6,
           6,
           6,
+          6,
           6
         ]
       },
@@ -352359,6 +352618,7 @@
         8,
         8,
         8,
+        8,
         8
       ]
     },
@@ -353687,6 +353947,7 @@
           2,
           2,
           0,
+          2,
           2,
           2,
           2,
@@ -355054,6 +355315,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -356400,6 +356662,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -357743,13 +358006,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-packlist/actions/runs/52803043897",
+      "url": "https://github.com/npm/npm-packlist/actions/runs/53008862174",
       "checks": [
         {
           "branch": "main",
@@ -357757,9 +358021,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T17:30:58Z",
+            "date": "2026-12-31T17:30:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-packlist/actions/runs/52803043897"
+            "url": "https://github.com/npm/npm-packlist/actions/runs/53008862174"
           }
         }
       ],
@@ -357767,7 +358031,7 @@
       "backlog": {
         "count": 2,
         "oldest": {
-          "age": 21,
+          "age": 22,
           "url": "https://github.com/npm/npm-packlist/pull/313"
         }
       }
@@ -357806,7 +358070,7 @@
     "size": 16714,
     "pkgUrl": "https://www.npmjs.com/package/npm-pick-manifest",
     "deprecated": false,
-    "downloads": 84099355,
+    "downloads": 82087856,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-pick-manifest/discussions?discussions_q=",
@@ -359152,6 +359416,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -359159,6 +359424,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -361842,6 +362108,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -363172,6 +363439,7 @@
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -364533,6 +364801,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -364540,6 +364809,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-pick-manifest/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -367223,6 +367493,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -368565,13 +368836,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-pick-manifest/actions/runs/52829139326",
+      "url": "https://github.com/npm/npm-pick-manifest/actions/runs/53029766013",
       "checks": [
         {
           "branch": "main",
@@ -368579,9 +368851,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:01:12Z",
+            "date": "2026-12-31T20:01:10Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-pick-manifest/actions/runs/52829139326"
+            "url": "https://github.com/npm/npm-pick-manifest/actions/runs/53029766013"
           }
         }
       ],
@@ -368625,7 +368897,7 @@
     "size": 24021,
     "pkgUrl": "https://www.npmjs.com/package/npm-profile",
     "deprecated": false,
-    "downloads": 3421480,
+    "downloads": 3307385,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-profile/discussions?discussions_q=",
@@ -369971,6 +370243,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -369979,6 +370252,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -372661,6 +372935,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -373998,6 +374273,7 @@
         0,
         0,
         0,
+        1,
         1,
         1,
         1,
@@ -375352,6 +375628,7 @@
           4,
           4,
           4,
+          4,
           4
         ]
       },
@@ -375359,6 +375636,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-profile/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -378042,6 +378320,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -379384,13 +379663,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-profile/actions/runs/52763639525",
+      "url": "https://github.com/npm/npm-profile/actions/runs/52976362411",
       "checks": [
         {
           "branch": "main",
@@ -379398,9 +379678,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T13:50:56Z",
+            "date": "2026-12-31T13:50:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-profile/actions/runs/52763639525"
+            "url": "https://github.com/npm/npm-profile/actions/runs/52976362411"
           }
         },
         {
@@ -379409,9 +379689,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T13:52:19Z",
+            "date": "2026-12-31T13:52:17Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-profile/actions/runs/52763869789"
+            "url": "https://github.com/npm/npm-profile/actions/runs/52976550924"
           }
         }
       ],
@@ -379455,7 +379735,7 @@
     "size": 44541,
     "pkgUrl": "https://www.npmjs.com/package/npm-registry-fetch",
     "deprecated": false,
-    "downloads": 66806920,
+    "downloads": 65153375,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-registry-fetch/discussions?discussions_q=",
@@ -380802,6 +381082,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -380810,6 +381091,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -383494,6 +383776,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -384825,6 +385108,7 @@
         4,
         4,
         4,
+        3,
         3,
         3,
         3,
@@ -386187,6 +386471,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -386194,6 +386479,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-registry-fetch/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -388879,6 +389165,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -390222,13 +390509,14 @@
         6,
         6,
         6,
+        6,
         6
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-registry-fetch/actions/runs/52761978344",
+      "url": "https://github.com/npm/npm-registry-fetch/actions/runs/52974949143",
       "checks": [
         {
           "branch": "main",
@@ -390236,9 +390524,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T13:41:03Z",
+            "date": "2026-12-31T13:41:01Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-registry-fetch/actions/runs/52761978344"
+            "url": "https://github.com/npm/npm-registry-fetch/actions/runs/52974949143"
           }
         }
       ],
@@ -390246,7 +390534,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 21,
+          "age": 22,
           "url": "https://github.com/npm/npm-registry-fetch/pull/313"
         }
       }
@@ -390285,7 +390573,7 @@
     "size": 4497,
     "pkgUrl": "https://www.npmjs.com/package/npm-user-validate",
     "deprecated": false,
-    "downloads": 3562728,
+    "downloads": 3447480,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/npm-user-validate/discussions?discussions_q=",
@@ -391632,6 +391920,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -391640,6 +391929,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -394324,6 +394614,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -395656,6 +395947,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -397017,6 +397309,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -397024,6 +397317,7 @@
         "count": 0,
         "url": "https://github.com/npm/npm-user-validate/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -399709,6 +400003,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -401052,13 +401347,14 @@
         2,
         2,
         2,
+        2,
         2
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/npm-user-validate/actions/runs/52940109729",
+      "url": "https://github.com/npm/npm-user-validate/actions/runs/53122303621",
       "checks": [
         {
           "branch": "main",
@@ -401066,9 +401362,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T09:30:57Z",
+            "date": "2027-01-01T09:56:28Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/npm-user-validate/actions/runs/52940109729"
+            "url": "https://github.com/npm/npm-user-validate/actions/runs/53122303621"
           }
         }
       ],
@@ -401112,7 +401408,7 @@
     "size": 54020,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/package-json",
     "deprecated": false,
-    "downloads": 73025871,
+    "downloads": 71201320,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/package-json/discussions?discussions_q=",
@@ -402459,6 +402755,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -402467,6 +402764,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -405151,6 +405449,7 @@
           4,
           5,
           5,
+          5,
           5
         ]
       },
@@ -406493,6 +406792,7 @@
         6,
         6,
         6,
+        7,
         7,
         7,
         7
@@ -407844,6 +408144,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -407851,6 +408152,7 @@
         "count": 0,
         "url": "https://github.com/npm/package-json/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -410536,6 +410838,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -411879,13 +412182,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/package-json/actions/runs/52945688893",
+      "url": "https://github.com/npm/package-json/actions/runs/53126550246",
       "checks": [
         {
           "branch": "main",
@@ -411893,9 +412197,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T10:11:02Z",
+            "date": "2027-01-01T10:36:30Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/package-json/actions/runs/52945688893"
+            "url": "https://github.com/npm/package-json/actions/runs/53126550246"
           }
         }
       ],
@@ -411903,7 +412207,7 @@
       "backlog": {
         "count": 2,
         "oldest": {
-          "age": 168,
+          "age": 169,
           "url": "https://github.com/npm/package-json/pull/188"
         }
       }
@@ -411942,7 +412246,7 @@
     "size": 82685,
     "pkgUrl": "https://www.npmjs.com/package/pacote",
     "deprecated": false,
-    "downloads": 65353976,
+    "downloads": 63778391,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/pacote/discussions?discussions_q=",
@@ -413289,6 +413593,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -413297,6 +413602,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -415981,6 +416287,7 @@
           14,
           14,
           14,
+          14,
           14
         ]
       },
@@ -417324,6 +417631,7 @@
         18,
         18,
         18,
+        19,
         19,
         19,
         19,
@@ -418677,6 +418985,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -418684,6 +418993,7 @@
         "count": 0,
         "url": "https://github.com/npm/pacote/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -421369,6 +421679,7 @@
           9,
           9,
           9,
+          9,
           9
         ]
       },
@@ -422712,13 +423023,14 @@
         19,
         19,
         19,
+        19,
         19
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/pacote/actions/runs/52886850505",
+      "url": "https://github.com/npm/pacote/actions/runs/53076271668",
       "checks": [
         {
           "branch": "main",
@@ -422726,9 +423038,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T02:30:56Z",
+            "date": "2027-01-01T02:31:14Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/pacote/actions/runs/52886850505"
+            "url": "https://github.com/npm/pacote/actions/runs/53076271668"
           }
         },
         {
@@ -422737,9 +423049,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T02:32:06Z",
+            "date": "2027-01-01T02:33:32Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/pacote/actions/runs/52886999088"
+            "url": "https://github.com/npm/pacote/actions/runs/53076521161"
           }
         },
         {
@@ -422748,9 +423060,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T02:32:06Z",
+            "date": "2027-01-01T02:33:32Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/pacote/actions/runs/52886999046"
+            "url": "https://github.com/npm/pacote/actions/runs/53076521377"
           }
         },
         {
@@ -422759,9 +423071,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T02:32:18Z",
+            "date": "2027-01-01T02:33:58Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/pacote/actions/runs/52887025760"
+            "url": "https://github.com/npm/pacote/actions/runs/53076565405"
           }
         }
       ],
@@ -422769,7 +423081,7 @@
       "backlog": {
         "count": 4,
         "oldest": {
-          "age": 182,
+          "age": 183,
           "url": "https://github.com/npm/pacote/pull/509"
         }
       }
@@ -422808,7 +423120,7 @@
     "size": 6408,
     "pkgUrl": "https://www.npmjs.com/package/parse-conflict-json",
     "deprecated": false,
-    "downloads": 36801311,
+    "downloads": 35905171,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/parse-conflict-json/discussions?discussions_q=",
@@ -424155,6 +424467,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -424163,6 +424476,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -426847,6 +427161,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -428178,6 +428493,7 @@
         6,
         6,
         6,
+        5,
         5,
         5,
         5,
@@ -429540,6 +429856,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -429547,6 +429864,7 @@
         "count": 0,
         "url": "https://github.com/npm/parse-conflict-json/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -432232,6 +432550,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -433575,13 +433894,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/parse-conflict-json/actions/runs/52830775517",
+      "url": "https://github.com/npm/parse-conflict-json/actions/runs/53031086379",
       "checks": [
         {
           "branch": "main",
@@ -433589,9 +433909,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T20:10:56Z",
+            "date": "2026-12-31T20:10:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/parse-conflict-json/actions/runs/52830775517"
+            "url": "https://github.com/npm/parse-conflict-json/actions/runs/53031086379"
           }
         }
       ],
@@ -433635,7 +433955,7 @@
     "size": 12583,
     "pkgUrl": "https://www.npmjs.com/package/proc-log",
     "deprecated": false,
-    "downloads": 388652597,
+    "downloads": 382351618,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/proc-log/discussions?discussions_q=",
@@ -434981,6 +435301,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -434989,6 +435310,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -437671,6 +437993,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -439002,6 +439325,7 @@
         2,
         2,
         3,
+        2,
         2,
         2,
         2,
@@ -440362,6 +440686,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -440369,6 +440694,7 @@
         "count": 0,
         "url": "https://github.com/npm/proc-log/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -443052,6 +443378,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -444394,13 +444721,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/proc-log/actions/runs/52884293504",
+      "url": "https://github.com/npm/proc-log/actions/runs/53074424543",
       "checks": [
         {
           "branch": "main",
@@ -444408,9 +444736,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T02:11:02Z",
+            "date": "2027-01-01T02:14:41Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/proc-log/actions/runs/52884293504"
+            "url": "https://github.com/npm/proc-log/actions/runs/53074424543"
           }
         }
       ],
@@ -444454,7 +444782,7 @@
     "size": 13057,
     "pkgUrl": "https://www.npmjs.com/package/proggy",
     "deprecated": false,
-    "downloads": 31068093,
+    "downloads": 30300085,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/proggy/discussions?discussions_q=",
@@ -445801,6 +446129,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -445809,6 +446138,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -448493,6 +448823,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -449824,6 +450155,7 @@
         2,
         2,
         2,
+        1,
         1,
         1,
         1,
@@ -451186,6 +451518,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -451193,6 +451526,7 @@
         "count": 0,
         "url": "https://github.com/npm/proggy/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -453878,6 +454212,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -455221,13 +455556,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/proggy/actions/runs/52752048795",
+      "url": "https://github.com/npm/proggy/actions/runs/52966436066",
       "checks": [
         {
           "branch": "main",
@@ -455235,9 +455571,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T12:41:03Z",
+            "date": "2026-12-31T12:41:02Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/proggy/actions/runs/52752048795"
+            "url": "https://github.com/npm/proggy/actions/runs/52966436066"
           }
         }
       ],
@@ -455245,7 +455581,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 91,
+          "age": 92,
           "url": "https://github.com/npm/proggy/pull/116"
         }
       }
@@ -455284,7 +455620,7 @@
     "size": 17692,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/promise-spawn",
     "deprecated": false,
-    "downloads": 83673826,
+    "downloads": 81669291,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/promise-spawn/discussions?discussions_q=",
@@ -456631,6 +456967,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -456639,6 +456976,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -459323,6 +459661,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -460661,6 +461000,7 @@
         5,
         5,
         5,
+        6,
         6,
         6,
         6,
@@ -462016,6 +462356,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -462023,6 +462364,7 @@
         "count": 0,
         "url": "https://github.com/npm/promise-spawn/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -464708,6 +465050,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -466051,13 +466394,14 @@
         5,
         5,
         5,
+        5,
         5
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/promise-spawn/actions/runs/52856550595",
+      "url": "https://github.com/npm/promise-spawn/actions/runs/53051191589",
       "checks": [
         {
           "branch": "main",
@@ -466065,9 +466409,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T22:50:55Z",
+            "date": "2026-12-31T22:50:57Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/promise-spawn/actions/runs/52856550595"
+            "url": "https://github.com/npm/promise-spawn/actions/runs/53051191589"
           }
         },
         {
@@ -466076,9 +466420,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T22:53:21Z",
+            "date": "2026-12-31T22:53:22Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/promise-spawn/actions/runs/52856912826"
+            "url": "https://github.com/npm/promise-spawn/actions/runs/53051466622"
           }
         },
         {
@@ -466087,9 +466431,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T22:53:21Z",
+            "date": "2026-12-31T22:53:22Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/promise-spawn/actions/runs/52856912632"
+            "url": "https://github.com/npm/promise-spawn/actions/runs/53051466493"
           }
         }
       ],
@@ -466097,7 +466441,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 181,
+          "age": 182,
           "url": "https://github.com/npm/promise-spawn/pull/164"
         }
       }
@@ -466136,7 +466480,7 @@
     "size": 10970,
     "pkgUrl": "https://www.npmjs.com/package/promzard",
     "deprecated": false,
-    "downloads": 11961391,
+    "downloads": 11710044,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/promzard/discussions?discussions_q=",
@@ -467482,6 +467826,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -467490,6 +467835,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -470172,6 +470518,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -471502,6 +471849,7 @@
         3,
         3,
         3,
+        2,
         2,
         2,
         2,
@@ -472863,6 +473211,7 @@
           4,
           4,
           4,
+          4,
           4
         ]
       },
@@ -472870,6 +473219,7 @@
         "count": 0,
         "url": "https://github.com/npm/promzard/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -475553,6 +475903,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -476895,13 +477246,14 @@
         4,
         4,
         4,
+        4,
         4
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/promzard/actions/runs/52781404192",
+      "url": "https://github.com/npm/promzard/actions/runs/52991117681",
       "checks": [
         {
           "branch": "main",
@@ -476909,9 +477261,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T15:31:07Z",
+            "date": "2026-12-31T15:31:08Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/promzard/actions/runs/52781404192"
+            "url": "https://github.com/npm/promzard/actions/runs/52991117681"
           }
         }
       ],
@@ -476955,7 +477307,7 @@
     "size": 11035,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/query",
     "deprecated": false,
-    "downloads": 32563521,
+    "downloads": 31764349,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/query/discussions?discussions_q=",
@@ -478293,6 +478645,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -479627,14 +479980,15 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "prs": {
-      "count": 1,
+      "count": 2,
       "url": "https://github.com/npm/query/pulls?q=is%3Aopen",
       "nonDependency": {
-        "count": 1,
+        "count": 2,
         "url": "https://github.com/npm/query/pulls?q=is%3Aopen+is%3Apr+-author%3Aapp%2Fdependabot+-label%3ADependencies+-label%3Adeps",
         "history": [
           null,
@@ -480967,7 +481321,8 @@
           1,
           1,
           1,
-          1
+          1,
+          2
         ]
       },
       "release": {
@@ -482305,7 +482660,8 @@
         1,
         1,
         1,
-        1
+        1,
+        2
       ]
     },
     "issues": {
@@ -483645,6 +484001,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -483652,6 +484009,7 @@
         "count": 0,
         "url": "https://github.com/npm/query/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -486319,6 +486677,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -487653,13 +488012,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/query/actions/runs/52755313374",
+      "url": "https://github.com/npm/query/actions/runs/52969242914",
       "checks": [
         {
           "branch": "main",
@@ -487667,9 +488027,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T13:01:17Z",
+            "date": "2026-12-31T13:01:16Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/query/actions/runs/52755313374"
+            "url": "https://github.com/npm/query/actions/runs/52969242914"
           }
         }
       ],
@@ -487713,7 +488073,7 @@
     "size": 25768,
     "pkgUrl": "https://www.npmjs.com/package/read",
     "deprecated": false,
-    "downloads": 33724434,
+    "downloads": 33185812,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/read/discussions?discussions_q=",
@@ -489060,6 +489420,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -489068,6 +489429,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -491752,6 +492114,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -493074,6 +493437,7 @@
         5,
         5,
         5,
+        6,
         6,
         6,
         6,
@@ -494445,6 +494809,7 @@
           11,
           11,
           11,
+          11,
           11
         ]
       },
@@ -494452,6 +494817,7 @@
         "count": 0,
         "url": "https://github.com/npm/read/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -497137,6 +497503,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -498480,13 +498847,14 @@
         11,
         11,
         11,
+        11,
         11
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/read/actions/runs/52839117488",
+      "url": "https://github.com/npm/read/actions/runs/53037657596",
       "checks": [
         {
           "branch": "main",
@@ -498494,9 +498862,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T21:01:20Z",
+            "date": "2026-12-31T21:01:20Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/read/actions/runs/52839117488"
+            "url": "https://github.com/npm/read/actions/runs/53037657596"
           }
         }
       ],
@@ -498504,7 +498872,7 @@
       "backlog": {
         "count": 3,
         "oldest": {
-          "age": 757,
+          "age": 758,
           "url": "https://github.com/npm/read/pull/128"
         }
       }
@@ -498543,7 +498911,7 @@
     "size": 5450,
     "pkgUrl": "https://www.npmjs.com/package/read-cmd-shim",
     "deprecated": false,
-    "downloads": 46994045,
+    "downloads": 45850490,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/read-cmd-shim/discussions?discussions_q=",
@@ -499890,6 +500258,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -499898,6 +500267,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -502582,6 +502952,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -503913,6 +504284,7 @@
         4,
         4,
         4,
+        3,
         3,
         3,
         3,
@@ -505275,6 +505647,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -505282,6 +505655,7 @@
         "count": 0,
         "url": "https://github.com/npm/read-cmd-shim/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -507967,6 +508341,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -509310,13 +509685,14 @@
         3,
         3,
         3,
+        3,
         3
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/read-cmd-shim/actions/runs/52792277424",
+      "url": "https://github.com/npm/read-cmd-shim/actions/runs/53000037147",
       "checks": [
         {
           "branch": "main",
@@ -509324,9 +509700,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T16:30:59Z",
+            "date": "2026-12-31T16:30:58Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/read-cmd-shim/actions/runs/52792277424"
+            "url": "https://github.com/npm/read-cmd-shim/actions/runs/53000037147"
           }
         }
       ],
@@ -509370,7 +509746,7 @@
     "size": 8695,
     "pkgUrl": "https://www.npmjs.com/package/read-package-json-fast",
     "deprecated": false,
-    "downloads": 41550494,
+    "downloads": 40590118,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/read-package-json-fast/discussions?discussions_q=",
@@ -510717,6 +511093,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -510725,6 +511102,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -513409,6 +513787,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -514741,6 +515120,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -516102,6 +516482,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -516109,6 +516490,7 @@
         "count": 0,
         "url": "https://github.com/npm/read-package-json-fast/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -518794,6 +519176,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -520137,13 +520520,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/read-package-json-fast/actions/runs/52916334249",
+      "url": "https://github.com/npm/read-package-json-fast/actions/runs/53103399324",
       "checks": [
         {
           "branch": "main",
@@ -520151,9 +520535,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:30:57Z",
+            "date": "2027-01-01T06:54:18Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/read-package-json-fast/actions/runs/52916334249"
+            "url": "https://github.com/npm/read-package-json-fast/actions/runs/53103399324"
           }
         }
       ],
@@ -520197,7 +520581,7 @@
     "size": 16860,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/redact",
     "deprecated": false,
-    "downloads": 65276005,
+    "downloads": 63680327,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/redact/discussions?discussions_q=",
@@ -521101,10 +521485,12 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
       "history": [
+        0,
         0,
         0,
         0,
@@ -522907,6 +523293,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -523800,6 +524187,7 @@
         2,
         2,
         3,
+        4,
         4,
         4,
         4,
@@ -524714,6 +525102,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -524721,6 +525110,7 @@
         "count": 0,
         "url": "https://github.com/npm/redact/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -526520,6 +526910,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -527420,13 +527811,14 @@
         3,
         3,
         3,
+        3,
         3
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/redact/actions/runs/52753716882",
+      "url": "https://github.com/npm/redact/actions/runs/52967865074",
       "checks": [
         {
           "branch": "main",
@@ -527434,9 +527826,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T12:51:20Z",
+            "date": "2026-12-31T12:51:19Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/redact/actions/runs/52753716882"
+            "url": "https://github.com/npm/redact/actions/runs/52967865074"
           }
         }
       ],
@@ -527444,7 +527836,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 9,
+          "age": 10,
           "url": "https://github.com/npm/redact/pull/60"
         }
       }
@@ -528700,6 +529092,7 @@
           37,
           37,
           37,
+          22,
           22,
           22,
           22,
@@ -530173,6 +530566,7 @@
         155,
         155,
         155,
+        155,
         155
       ]
     },
@@ -531502,6 +531896,7 @@
           null,
           null,
           null,
+          50,
           50,
           50,
           50,
@@ -532866,6 +533261,7 @@
         52,
         52,
         52,
+        52,
         52
       ]
     },
@@ -534215,6 +534611,7 @@
           129,
           129,
           129,
+          129,
           129
         ]
       },
@@ -534222,6 +534619,7 @@
         "count": 0,
         "url": "https://github.com/npm/rfcs/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -536907,6 +537305,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -538250,13 +538649,14 @@
         133,
         133,
         133,
+        133,
         133
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/rfcs/actions/runs/52906846660",
+      "url": "https://github.com/npm/rfcs/actions/runs/53095014346",
       "checks": [
         {
           "branch": "main",
@@ -538264,9 +538664,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T05:12:52Z",
+            "date": "2027-01-01T05:32:36Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/rfcs/actions/runs/52906846660"
+            "url": "https://github.com/npm/rfcs/actions/runs/53095014346"
           }
         }
       ],
@@ -538274,7 +538674,7 @@
       "backlog": {
         "count": 2,
         "oldest": {
-          "age": 61,
+          "age": 62,
           "url": "https://github.com/npm/rfcs/pull/927"
         }
       }
@@ -538313,7 +538713,7 @@
     "size": 18343,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/run-script",
     "deprecated": false,
-    "downloads": 64121187,
+    "downloads": 62491775,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/run-script/discussions?discussions_q=",
@@ -539660,6 +540060,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -539668,6 +540069,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -542352,6 +542754,7 @@
           4,
           4,
           4,
+          4,
           4
         ]
       },
@@ -543682,6 +544085,7 @@
         5,
         5,
         5,
+        4,
         4,
         4,
         4,
@@ -545045,6 +545449,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -545052,6 +545457,7 @@
         "count": 0,
         "url": "https://github.com/npm/run-script/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -547737,6 +548143,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -549080,13 +549487,14 @@
         3,
         3,
         3,
+        3,
         3
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/run-script/actions/runs/52775877792",
+      "url": "https://github.com/npm/run-script/actions/runs/52986574128",
       "checks": [
         {
           "branch": "main",
@@ -549094,9 +549502,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T15:00:57Z",
+            "date": "2026-12-31T15:00:58Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/run-script/actions/runs/52775877792"
+            "url": "https://github.com/npm/run-script/actions/runs/52986574128"
           }
         }
       ],
@@ -549140,7 +549548,7 @@
     "size": 118657,
     "pkgUrl": "https://www.npmjs.com/package/semver",
     "deprecated": false,
-    "downloads": 5403228240,
+    "downloads": 5332019128,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/node-semver/discussions?discussions_q=",
@@ -549152,6 +549560,7 @@
           null,
           null,
           null,
+          0,
           0,
           0,
           0,
@@ -551830,14 +552239,15 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "prs": {
-      "count": 61,
+      "count": 65,
       "url": "https://github.com/npm/node-semver/pulls?q=is%3Aopen",
       "nonDependency": {
-        "count": 61,
+        "count": 65,
         "url": "https://github.com/npm/node-semver/pulls?q=is%3Aopen+is%3Apr+-author%3Aapp%2Fdependabot+-label%3ADependencies+-label%3Adeps",
         "history": [
           null,
@@ -553179,7 +553589,8 @@
           60,
           60,
           61,
-          61
+          61,
+          65
         ]
       },
       "release": null,
@@ -554523,7 +554934,8 @@
         60,
         60,
         61,
-        61
+        61,
+        65
       ]
     },
     "issues": {
@@ -555872,6 +556284,7 @@
           17,
           17,
           17,
+          17,
           17
         ]
       },
@@ -556129,6 +556542,7 @@
           1,
           1,
           1,
+          0,
           0,
           0,
           0,
@@ -558564,6 +558978,7 @@
           8,
           8,
           8,
+          8,
           8
         ]
       },
@@ -559907,13 +560322,14 @@
         52,
         52,
         52,
+        52,
         52
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/node-semver/actions/runs/52915133248",
+      "url": "https://github.com/npm/node-semver/actions/runs/53102568383",
       "checks": [
         {
           "branch": "main",
@@ -559921,9 +560337,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:21:16Z",
+            "date": "2027-01-01T06:46:17Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/node-semver/actions/runs/52915133248"
+            "url": "https://github.com/npm/node-semver/actions/runs/53102568383"
           }
         },
         {
@@ -559932,9 +560348,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:21:16Z",
+            "date": "2027-01-01T06:46:17Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/node-semver/actions/runs/52915133300"
+            "url": "https://github.com/npm/node-semver/actions/runs/53102568456"
           }
         },
         {
@@ -559943,9 +560359,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:21:16Z",
+            "date": "2027-01-01T06:46:17Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/node-semver/actions/runs/52915133118"
+            "url": "https://github.com/npm/node-semver/actions/runs/53102568375"
           }
         }
       ],
@@ -559989,7 +560405,7 @@
     "size": 38519,
     "pkgUrl": "https://www.npmjs.com/package/ssri",
     "deprecated": false,
-    "downloads": 196760553,
+    "downloads": 191915865,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/ssri/discussions?discussions_q=",
@@ -561336,6 +561752,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -561344,6 +561761,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -564028,6 +564446,7 @@
           3,
           3,
           3,
+          4,
           4
         ]
       },
@@ -565372,6 +565791,7 @@
         3,
         3,
         3,
+        4,
         4
       ]
     },
@@ -566721,6 +567141,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -566728,6 +567149,7 @@
         "count": 0,
         "url": "https://github.com/npm/ssri/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -569413,6 +569835,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -570756,13 +571179,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/ssri/actions/runs/52808334172",
+      "url": "https://github.com/npm/ssri/actions/runs/53013117070",
       "checks": [
         {
           "branch": "main",
@@ -570770,9 +571194,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T18:00:57Z",
+            "date": "2026-12-31T18:00:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/ssri/actions/runs/52808334172"
+            "url": "https://github.com/npm/ssri/actions/runs/53013117070"
           }
         }
       ],
@@ -572162,6 +572586,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -572170,6 +572595,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -574852,6 +575278,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -576187,6 +576614,7 @@
         0,
         0,
         0,
+        1,
         1,
         1,
         1,
@@ -577543,6 +577971,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -577550,6 +577979,7 @@
         "count": 0,
         "url": "https://github.com/npm/stafftools/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -580233,6 +580663,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -581575,13 +582006,14 @@
         1,
         1,
         1,
+        1,
         1
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/stafftools/actions/runs/52799507821",
+      "url": "https://github.com/npm/stafftools/actions/runs/53005940901",
       "checks": [
         {
           "branch": "main",
@@ -581589,9 +582021,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T17:11:04Z",
+            "date": "2026-12-31T17:11:03Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/stafftools/actions/runs/52799507821"
+            "url": "https://github.com/npm/stafftools/actions/runs/53005940901"
           }
         }
       ],
@@ -581599,7 +582031,7 @@
       "backlog": {
         "count": 1,
         "oldest": {
-          "age": 8,
+          "age": 9,
           "url": "https://github.com/npm/stafftools/pull/206"
         }
       }
@@ -581613,12 +582045,12 @@
     "defaultBranch": "main",
     "url": "https://github.com/npm/statusboard",
     "lastPush": {
-      "date": "2026-12-30T12:37:58Z",
-      "url": "https://github.com/npm/statusboard/commit/00d9dc76ab67ffe46671ae360340b8a8537837c4"
+      "date": "2026-12-31T12:38:13Z",
+      "url": "https://github.com/npm/statusboard/commit/4dd59a3a974b1119bb0e152781e12f418a1b79d7"
     },
     "archived": false,
     "status": {
-      "url": "https://github.com/npm/statusboard/actions/runs/52961797262/job/163976167788",
+      "url": "https://github.com/npm/statusboard/actions/runs/53136245225/job/164543627446",
       "conclusion": "failure",
       "disabledWorkflows": []
     },
@@ -582985,6 +583417,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -582993,6 +583426,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -585677,6 +586111,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -587013,6 +587448,7 @@
         2,
         2,
         2,
+        3,
         3,
         3,
         3,
@@ -588370,6 +588806,7 @@
           32,
           32,
           32,
+          32,
           32
         ]
       },
@@ -588377,6 +588814,7 @@
         "count": 0,
         "url": "https://github.com/npm/statusboard/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -591062,6 +591500,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -592405,11 +592844,12 @@
         69,
         69,
         69,
+        69,
         69
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
       "url": "https://github.com/npm/statusboard/actions/runs/52491699699",
       "checks": [
@@ -592429,7 +592869,7 @@
       "backlog": {
         "count": 3,
         "oldest": {
-          "age": 9,
+          "age": 10,
           "url": "https://github.com/npm/statusboard/pull/1154"
         }
       }
@@ -592468,7 +592908,7 @@
     "size": 172841,
     "pkgUrl": "https://www.npmjs.com/package/@npmcli/template-oss",
     "deprecated": false,
-    "downloads": 74570,
+    "downloads": 71899,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/template-oss/discussions?discussions_q=",
@@ -593814,6 +594254,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -593822,6 +594263,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -596504,6 +596946,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -597831,6 +598274,7 @@
         10,
         10,
         10,
+        11,
         11,
         11,
         11,
@@ -599195,6 +599639,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -599202,6 +599647,7 @@
         "count": 0,
         "url": "https://github.com/npm/template-oss/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -601885,6 +602331,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -603227,13 +603674,14 @@
         6,
         6,
         6,
+        6,
         6
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/template-oss/actions/runs/52774128159",
+      "url": "https://github.com/npm/template-oss/actions/runs/52985137433",
       "checks": [
         {
           "branch": "main",
@@ -603241,9 +603689,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T14:51:02Z",
+            "date": "2026-12-31T14:51:02Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/template-oss/actions/runs/52774128159"
+            "url": "https://github.com/npm/template-oss/actions/runs/52985137433"
           }
         }
       ],
@@ -603251,7 +603699,7 @@
       "backlog": {
         "count": 9,
         "oldest": {
-          "age": 252,
+          "age": 253,
           "url": "https://github.com/npm/template-oss/pull/556"
         }
       }
@@ -603290,7 +603738,7 @@
     "size": 9675,
     "pkgUrl": "https://www.npmjs.com/package/@npm/types",
     "deprecated": false,
-    "downloads": 2165758,
+    "downloads": 2157428,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/types/discussions?discussions_q=",
@@ -604336,10 +604784,12 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
       "history": [
+        0,
         0,
         0,
         0,
@@ -606426,6 +606876,7 @@
           6,
           6,
           6,
+          6,
           6
         ]
       },
@@ -607457,6 +607908,7 @@
         11,
         10,
         11,
+        10,
         10,
         10,
         10,
@@ -608517,6 +608969,7 @@
           3,
           3,
           3,
+          3,
           3
         ]
       },
@@ -608524,6 +608977,7 @@
         "count": 0,
         "url": "https://github.com/npm/types/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -610607,6 +611061,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -611649,13 +612104,14 @@
         4,
         4,
         4,
+        4,
         4
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/types/actions/runs/52917583054",
+      "url": "https://github.com/npm/types/actions/runs/53104294588",
       "checks": [
         {
           "branch": "main",
@@ -611663,9 +612119,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T06:40:57Z",
+            "date": "2027-01-01T07:03:00Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/types/actions/runs/52917583054"
+            "url": "https://github.com/npm/types/actions/runs/53104294588"
           }
         }
       ],
@@ -611673,7 +612129,7 @@
       "backlog": {
         "count": 4,
         "oldest": {
-          "age": 227,
+          "age": 228,
           "url": "https://github.com/npm/types/pull/205"
         }
       }
@@ -611712,7 +612168,7 @@
     "size": 3744,
     "pkgUrl": "https://www.npmjs.com/package/unique-filename",
     "deprecated": false,
-    "downloads": 112769418,
+    "downloads": 109655145,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/unique-filename/discussions?discussions_q=",
@@ -613059,6 +613515,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -613067,6 +613524,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -615751,6 +616209,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -617082,6 +617541,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -618444,6 +618904,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -618451,6 +618912,7 @@
         "count": 0,
         "url": "https://github.com/npm/unique-filename/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -621136,6 +621598,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -622479,13 +622942,14 @@
         2,
         2,
         2,
+        2,
         2
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/unique-filename/actions/runs/52783212098",
+      "url": "https://github.com/npm/unique-filename/actions/runs/52992603847",
       "checks": [
         {
           "branch": "main",
@@ -622493,9 +622957,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T15:41:08Z",
+            "date": "2026-12-31T15:41:06Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/unique-filename/actions/runs/52783212098"
+            "url": "https://github.com/npm/unique-filename/actions/runs/52992603847"
           }
         }
       ],
@@ -622539,7 +623003,7 @@
     "size": 2909,
     "pkgUrl": "https://www.npmjs.com/package/unique-slug",
     "deprecated": false,
-    "downloads": 112947008,
+    "downloads": 109828514,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/unique-slug/discussions?discussions_q=",
@@ -623886,6 +624350,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -623894,6 +624359,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -626578,6 +627044,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -627909,6 +628376,7 @@
         1,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -629271,6 +629739,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -629278,6 +629747,7 @@
         "count": 0,
         "url": "https://github.com/npm/unique-slug/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -631963,6 +632433,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -633306,13 +633777,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/unique-slug/actions/runs/52808331394",
+      "url": "https://github.com/npm/unique-slug/actions/runs/53013118406",
       "checks": [
         {
           "branch": "main",
@@ -633320,9 +633792,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-30T18:00:56Z",
+            "date": "2026-12-31T18:00:56Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/unique-slug/actions/runs/52808331394"
+            "url": "https://github.com/npm/unique-slug/actions/runs/53013118406"
           }
         }
       ],
@@ -633366,7 +633838,7 @@
     "size": 9256,
     "pkgUrl": "https://www.npmjs.com/package/validate-npm-package-name",
     "deprecated": false,
-    "downloads": 334200402,
+    "downloads": 329173464,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/validate-npm-package-name/discussions?discussions_q=",
@@ -634713,6 +635185,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -634721,6 +635194,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -637405,6 +637879,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -638737,6 +639212,7 @@
         3,
         3,
         3,
+        2,
         2,
         2,
         2,
@@ -640098,6 +640574,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -640105,6 +640582,7 @@
         "count": 0,
         "url": "https://github.com/npm/validate-npm-package-name/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -642790,6 +643268,7 @@
           1,
           1,
           1,
+          1,
           1
         ]
       },
@@ -644133,13 +644612,14 @@
         2,
         2,
         2,
+        2,
         2
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/validate-npm-package-name/actions/runs/52871006366",
+      "url": "https://github.com/npm/validate-npm-package-name/actions/runs/53063558853",
       "checks": [
         {
           "branch": "main",
@@ -644147,9 +644627,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T00:31:03Z",
+            "date": "2027-01-01T00:39:07Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/validate-npm-package-name/actions/runs/52871006366"
+            "url": "https://github.com/npm/validate-npm-package-name/actions/runs/53063558853"
           }
         }
       ],
@@ -644193,7 +644673,7 @@
     "size": 7487,
     "pkgUrl": "https://www.npmjs.com/package/which",
     "deprecated": false,
-    "downloads": 2182726546,
+    "downloads": 2154268081,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/node-which/discussions?discussions_q=",
@@ -645540,6 +646020,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -645548,6 +646029,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -648232,6 +648714,7 @@
           4,
           4,
           4,
+          4,
           4
         ]
       },
@@ -649567,6 +650050,7 @@
         3,
         3,
         3,
+        4,
         4,
         4,
         4,
@@ -650925,6 +651409,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -650932,6 +651417,7 @@
         "count": 0,
         "url": "https://github.com/npm/node-which/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -653617,6 +654103,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -654960,13 +655447,14 @@
         6,
         6,
         6,
+        6,
         6
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/node-which/actions/runs/52894388369",
+      "url": "https://github.com/npm/node-which/actions/runs/53082970230",
       "checks": [
         {
           "branch": "main",
@@ -654974,9 +655462,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T03:30:56Z",
+            "date": "2027-01-01T03:34:50Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/node-which/actions/runs/52894388369"
+            "url": "https://github.com/npm/node-which/actions/runs/53082970230"
           }
         }
       ],
@@ -655020,7 +655508,7 @@
     "size": 12235,
     "pkgUrl": "https://www.npmjs.com/package/write-file-atomic",
     "deprecated": false,
-    "downloads": 616264052,
+    "downloads": 604824731,
     "discussions": {
       "count": 0,
       "url": "https://github.com/npm/write-file-atomic/discussions?discussions_q=",
@@ -656366,6 +656854,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       },
@@ -656374,6 +656863,7 @@
         null,
         null,
         null,
+        0,
         0,
         0,
         0,
@@ -659056,6 +659546,7 @@
           5,
           5,
           5,
+          5,
           5
         ]
       },
@@ -660395,6 +660886,7 @@
         4,
         4,
         4,
+        5,
         5,
         5,
         5,
@@ -661747,6 +662239,7 @@
           9,
           9,
           9,
+          9,
           9
         ]
       },
@@ -661754,6 +662247,7 @@
         "count": 0,
         "url": "https://github.com/npm/write-file-atomic/issues?q=is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+0",
         "history": [
+          0,
           0,
           0,
           0,
@@ -664437,6 +664931,7 @@
           2,
           2,
           2,
+          2,
           2
         ]
       },
@@ -665779,13 +666274,14 @@
         15,
         15,
         15,
+        15,
         15
       ]
     },
     "dependabot": {
-      "checkedAt": "2026-12-31T12:08:48.227Z",
+      "checkedAt": "2027-01-01T12:08:54.899Z",
       "status": "current",
-      "url": "https://github.com/npm/write-file-atomic/actions/runs/52940109578",
+      "url": "https://github.com/npm/write-file-atomic/actions/runs/53122301888",
       "checks": [
         {
           "branch": "main",
@@ -665793,9 +666289,9 @@
           "directory": "/",
           "status": "current",
           "run": {
-            "date": "2026-12-31T09:30:57Z",
+            "date": "2027-01-01T09:56:27Z",
             "conclusion": "success",
-            "url": "https://github.com/npm/write-file-atomic/actions/runs/52940109578"
+            "url": "https://github.com/npm/write-file-atomic/actions/runs/53122301888"
           }
         }
       ],
